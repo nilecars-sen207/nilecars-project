@@ -12,5 +12,5 @@ The system serves as a digital platform for managing campus carpooling activitie
 ## 4.2 User Classes and Characteristics
 1. Drivers
 
--**     Register and verify their accounts using approved Nile University credentials.
+ . Register and verify their accounts using approved Nile University credentials.
 ## 4.3 Operating Environment and Assumptions
