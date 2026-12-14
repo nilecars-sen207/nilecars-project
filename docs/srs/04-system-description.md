@@ -10,6 +10,8 @@ NileCars is designed to make transportation within and around Nile University mo
 The system serves as a digital platform for managing campus carpooling activities, replacing informal arrangements with a more organized and reliable process.
 
 ## 4.2 User Classes and Characteristics
+The NileCars application has three major categories of users:
+
 1. Drivers
 
 -  Register and verify their accounts using approved Nile University credentials.
