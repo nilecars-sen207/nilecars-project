@@ -88,3 +88,5 @@ The NileCars application will operate under the following constraints:
 7. The system must protect users’ personal information and prevent unauthorized access.
 
 8. Trip availability depends on drivers creating and publishing available trips.
+
+These operating requirements and constraints are intended to ensure that NileCars provides a secure, reliable and convenient carpooling service for the Nile University community.
