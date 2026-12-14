@@ -53,3 +53,7 @@ The NileCars application has three major categories of users:
 -  Ensure that only authorized Nile University community members can access the platform.
 
 ## 4.3 Operating Environment and Assumptions
+Operating Environment
+
+The NileCars application is expected to operate in the following environments:
+
