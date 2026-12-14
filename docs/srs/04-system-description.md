@@ -59,4 +59,12 @@ The NileCars application is expected to operate in the following environments:
 
 -  **Hardware:** Smartphones, laptops, tablets and desktop computers.
 
--  **Operating System:** 
+-  **Operating System:** Windows, macOS, Android and iOS.
+
+-  **Web Browsers:** Google Chrome, Mozilla Firefox, Microsoft Edge and Safari.
+
+-  **Internet Connection:** An active internet connection is required to access the web application.
+
+-  **Database:** A database is required to store user details, verification information, vehicle details, trip records, routes and seat reservations.
+
+-  **Platform:** The system will operate as a web-based application accessible through supported web browsers.
