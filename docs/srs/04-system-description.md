@@ -1,9 +1,13 @@
 # 4. Overall System Description
 
 ## 4.1 Product Perspective
-The Student Attendance Management System is a computerized system designed to help educational institutions record, monitor and manage students’ attendance. It provides an organized alternative to the traditional manual method of taking attendance using paper registers.
+NileCars is a web-based carpooling and commuter application designed specifically for verified members of the Nile University community. The system aims to connect students and other approved campus commuters who need transportation with vehicle owners travelling along similar routes.
 
-The system is designed to improve accuracy, save time, reduce paperwork and make attendance records easily accessible. It can operate as a standalone application or as part of a larger school management system.
+The application provides a platform where verified users can register, create trips, search for available rides, identify common routes and landmarks, and reserve available seats.
+
+NileCars is designed to make transportation within and around Nile University more convenient, affordable and accessible. It also aims to reduce transportation difficulties, encourage ride-sharing and improve communication between drivers and passengers.
+
+The system serves as a digital platform for managing campus carpooling activities, replacing informal arrangements with a more organized and reliable process.
 
 ## 4.2 User Classes and Characteristics
 
