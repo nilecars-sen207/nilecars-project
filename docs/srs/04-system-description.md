@@ -57,4 +57,6 @@ Operating Environment
 
 The NileCars application is expected to operate in the following environments:
 
--  **Hardware:**
+-  **Hardware:** Smartphones, laptops, tablets and desktop computers.
+
+-  **Operating System:** 
