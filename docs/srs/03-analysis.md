@@ -60,7 +60,7 @@ The conceptual data model defines the primary domain entities, key attributes an
 ### Entity Definitions & Key Attributes
 
 - **User:** Represents any registered member of the Nile University community.
- - *Key Attributes:* 'user_id', 'full_name', 'nile_email' ('@nileuniversity.edu.ng'), 'matric_or_staff_id', 'phone_number', 'role_status', 'verification_status', 'created_at'.
+ - *Key Attributes:* `user_id`, `full_name`, `nile_email` (`@nileuniversity.edu.ng`), `matric_or_staff_id`, `phone_number`, `role_status`, `verification_status`, `created_at`.
 
 - **Driver:** Represents a verified 'User' who offers available seats on campus commuters.
   - *Key Attributes:* 'driver_id', 'user_id', 'license_verified', 'average_rating', 'total_completed_rides'.
@@ -78,3 +78,33 @@ The conceptual data model defines the primary domain entities, key attributes an
   - *Key Attributes:* 'booking_id', 'ride_id', 'passenger_id', 'seats_reserved', 'booking_status', ('Pending', 'Confirmed', 'Cancelled', 'Completed'), 'booked_at'.
  
 - **Review:** Represents post-trip feedback and rating submitted after a completed ride.
+  - *Key Attributes:* 'review_id', 'ride_id', 'reviewer_user_id', 'reviewee_user_id', 'rating' (1-5), 'comment', 'created_at'.
+
+- **Notification:** Represents an alert sent to a 'User' regarding booking requests, confirmations, cancellations, or trip updates.
+  - *Key Atributes:* 'notification_id', 'recepient_user_id', 'related_ride_id', 'related_booking_id', 'message', 'is_read', 'created_at'.
+
+
+### Key Conceptual Relationships
+
+| Relationship | Cardinality | Description |
+| :--- | :--- | :--- |
+| **User -> Driver / Passenger** | `1 : 0..1` (each) | A `User` account can hold a `Driver` profile, a `Passenger` profile, or both. |
+| **Driver -> Vehicle** | `1 : N` | A `Driver` can register one or more `Vehicle`s. |
+| **Driver / Vehicle -> Ride** |`1 : N` | A `Driver` posts one or more `Ride`s, each associated with a `Vehicle`. |
+| **Ride -> Booking** | `1 : N` | A `Ride` can receive multiple `Booking`s up to its available seat capacity. |
+| **Passenger -> Booking** | `1 : N` | A `Passenger` can make multiple `Booking`s across different rides/dates. |
+| **Ride / User -> Review** | `1 : N` | Completed rides allow participants to submit `Review`s for one another. |
+| **User -> Notifications** | `1 : N` | A `User` receives `Notification`s for relevant booking and ride events. |
+
+```mermaid
+erDiagram
+    USER ||--o| DRIVER : "can be"
+    USER ||--o| PASSENGER : "can be"
+    DRIVER ||--O{ VEHICLE : "registers"
+    DRIVER ||--o{ RIDE : "posts"
+    VEHICLE ||--o{ RIDE : "used for"
+    RIDE ||--o{ BOOKING : "receives"
+    PASSENGER ||--o{ BOOKING : "makes"
+    RIDE ||--o{ REVIEW : "has"
+    USER ||--o{ NOTIFICATION : "receives"
+```
