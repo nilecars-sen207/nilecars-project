@@ -52,7 +52,7 @@ The NileCars application has three major categories of users:
 
 -  Ensure that only authorized Nile University community members can access the platform.
 
-## 4.3 Operating Environment and Assumptions
+## 4.3 Operating Environment and System Constraints 
 Operating Environment
 
 The NileCars application is expected to operate in the following environments:
@@ -80,3 +80,11 @@ The NileCars application will operate under the following constraints:
 3. Drivers must provide valid vehicle and trip information before publishing a ride.
 
 4. Passengers can only reserve seats that are available.
+
+5. Trips must include essential information such as departure location, destination, date and time.
+
+6. Users require an active internet connection to access the application.
+
+7. The system must protect users’ personal information and prevent unauthorized access.
+
+8. Trip availability depends on drivers creating and publishing available trips.
