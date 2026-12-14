@@ -55,20 +55,18 @@
   
 ## 3.3 Core Data Entities (Conceptual Model)
 
-**The Data Entities:**
+The conceptual data model defines the primary domain entities, key attributes and relationships that support **NileCars**'s ride-sharing, seat-reservation, trust and notification workflows.
 
-  a.User; The individuals using the platform,system enables them to book rides and maintains user info
-  
-  b.Driver; A user who offers transportation in the system and publishing their availability.
-  
-  c.Passengers; A user picked up and carried by drivers and searches for available rides.
-  
-  d.Vehicle; Mode of transportation utilized by drivers.
-  
-  e.Ride; The established journey between current and location and destination.
-  
-  f.Booking; The act of establishing a ride by the passenger and accepting it by the driver.
-  
-  g.Review; Represents the users opinions and feedback after utilizing and having the ride.
-  
-  h.Notification; Small but noticeable popups of useful info concerning the ride.
+### Entity Definitions & Key Attributes
+
+- **User:** Represents any registered member of the Nile University community.
+ - *Key Attributes:* 'user_id', 'full_name', 'nile_email' ('@nileuniversity.edu.ng'), 'matric_or_staff_id', 'phone_number', 'role_status', 'verification_status', 'created_at'.
+
+- **Driver:** Represents a verified 'User' who offers available seats on campus commuters.
+  - *Key Attributes:* 'driver_id', 'user_id', 'license_verified', 'average_rating', 'total_completed_rides'.
+ 
+- **Passenger:** Represents a verified 'User' who searches for and reserves seats on available rides.
+  - *Key Attributes:* 'passenger_id', 'user_id', 'preferred_pickup_area', 'average_rating', 'total_completed_trips'.
+ 
+- **Vehicle:** Represents a car registered by a 'Driver' for sharing rides.
+  - *Key Attributes:* 'vehicle_id', 
