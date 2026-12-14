@@ -53,10 +53,48 @@
 
 ## 5.3 Seat Search and Reservation
 
+• NFR-3.1: The system shall let a passenger search for rides by origin, destination, date and number of seats needed.
 
+• NFR-3.2: The system shall display for each result the driver's name, departure time, pickup point, price.
+
+• NFR-3.3: The system shall let a passenger filter results by time and price, and sort them by time, price or driver rating.
+
+• NFR-3.4: The system shall let a passenger view the full details of a ride and the driver's profile.
+
+• NFR-3.5: The system shall let a passenger request a seat on a ride.
+
+• NFR-3.6: The system shall prevent a booking when no seats are left.
+
+• NFR-3.7: The system shall prevent a passenger from booking the same ride twice.
+
+• NFR-3.8: The system shall show each booking's status as pending, confirmed, declined or cancelled.
+
+• NFR-3.9: The system shall let a passenger cancel a booking before departure.
+
+• NFR-3.10: The system shall let a passenger and a driver rate each other after a completed trip.
 
 
 
 ## 5.4 Notification and Trip History
 
+• NFR-4.1: The system shall notify a driver when a passenger requests a seat on their ride.
 
+• NFR-4.2: The system shall notify a passenger when their booking is confirmed, declined or cancelled.
+
+• NFR-4.3: The system shall notify all booked passengers when a driver edits or cancels a ride.
+
+• NFR-4.4: The system shall send a reminder to the driver and passengers before a ride departs.
+
+• NFR-4.5: The system shall deliver notifications in the app and by email.
+
+• NFR-4.6: The system shall let a user choose which notifications they receive.
+
+• NFR-4.7: The system shall let a user mark notifications as read.
+
+• NFR-4.8: The system shall keep a trip history for each user, listing upcoming and past trips.
+
+• NFR-4.9: The system shall record for each trip the date, route, status and participants.
+
+• NFR-4.10: The system shall let a user filter their trip history by date and status.
+
+• NFR-4.11: The system shall let a user report another user or a trip from the trip history page.
