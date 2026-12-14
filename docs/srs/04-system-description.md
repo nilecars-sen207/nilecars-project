@@ -40,4 +40,14 @@ The system serves as a digital platform for managing campus carpooling activitie
 
 3. Administrator
 
+-  Manage user accounts and verification records.
+
+-  Monitor drivers, passengers and trip activities.
+
+-  Manage reported issues and complaints.
+
+-  Monitor the overall performance of the application.
+
+-  Ensure that only authorized Nile University community members can access the platform.
+
 ## 4.3 Operating Environment and Assumptions
