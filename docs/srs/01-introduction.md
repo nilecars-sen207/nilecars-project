@@ -40,7 +40,7 @@ This SRS is organized into seven modular sections:
 
 5. **Functional Requirements:** Specifies core system behaviors ('FR-01' through 'FR-12').
 
-6. **Non-Functional Requirements:** Defines performance, security, usability and reliability benchmarks ('NFR-01' through 'NFR-06').
+6. **Non-Functional Requirements:** Defines performance, security, usability and reliability benchmarks ('NFR-01' through 'NFR-15').
 
 7. **Requirements Validation & Traceability:** Provides validation criteria, a Requirements Traceability Matrix, and team sign-off.
 
