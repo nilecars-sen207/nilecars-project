@@ -13,4 +13,15 @@ The system serves as a digital platform for managing campus carpooling activitie
 1. Drivers
 
 -  Register and verify their accounts using approved Nile University credentials.
+
+-  Provide necessary personal and vehicle information.
+
+-  Create and publish trips.
+
+-  Specify departure locations, destinations, corridors and landmarks.
+
+-  Indicate available seats and trip details.
+
+-  Manage their trips and view passenger reservations.
+
 ## 4.3 Operating Environment and Assumptions
