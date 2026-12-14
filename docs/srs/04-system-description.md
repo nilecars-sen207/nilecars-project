@@ -74,3 +74,9 @@ System Constraints
 The NileCars application will operate under the following constraints:
 
 1. Only verified members of the Nile University community are permitted to use the platform.
+
+2. Users must register and complete the required verification process before accessing restricted features.
+
+3. Drivers must provide valid vehicle and trip information before publishing a ride.
+
+4. Passengers can only reserve seats that are available.
