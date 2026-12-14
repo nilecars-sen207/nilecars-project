@@ -11,6 +11,6 @@ Before finalizing the SRS and beginning full-scale implementation, the project t
 - **Verifiability:** Each requirement maps directly to an observable UI behavior or measurable benchmark ('FR-01'-'FR-12', 'NFR-01'-'NFR-06').
 
 ## 7.2 Validation Methods Applied
-1. Peer Requirements Walkthrough: All 
+1. Peer Requirements Walkthrough: All six team members reviewed every FR and NFR against an IEEE quality checklist (unambiguous, testable, complete, consistent, feasible)
 ## 7.3 Requirements Traceability Matrix (RTM)
 ## 7.4 Team Contribution & Sign-Off
