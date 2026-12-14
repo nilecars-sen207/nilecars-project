@@ -72,3 +72,5 @@ The NileCars application is expected to operate in the following environments:
 System Constraints
 
 The NileCars application will operate under the following constraints:
+
+1. Only verified members of the Nile University community are permitted to use the platform.
