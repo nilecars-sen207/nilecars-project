@@ -8,7 +8,7 @@ Before finalizing the SRS and beginning full-scale implementation, the project t
 
 - **Unambiguity:** Every functional and non-functional requirement uses clear, verifiable *"shall"* statements without vague qualifiers.
 
-- **Verifiability:**  Each requirement maps directly to an observable UI behavior or measurable benchmark ('FR-01'-'FR-12', 'NFR-01'-'NFR-15').
+- **Verifiability:** Each requirement maps directly to an observable UI behavior or measurable benchmark ('FR-01'-'FR-12', 'NFR-01'-'NFR-15').
 
 ## 7.2 Validation Methods Applied
 1. **Peer Requirements Walkthrough:** All six team members reviewed every FR and NFR against an IEEE quality checklist (unambiguous, testable, complete, consistent, feasible).
