@@ -26,4 +26,4 @@ Before finalizing the SRS and beginning full-scale implementation, the project t
 | 3 | Fortune Denis-Egbe | 252120188 | fortden-debug | Section 3 |
 | 4 | Godspower Ivan | 252120239 | Ivan35-stack | Section 4 |
 | 5 | Rhema Nwaguru | 252120068 | Rhema1454 | Section 5 |
-| 6 | Nicholas Ilenikhena | 252120216 | Nicho09 | Section 6 |
+| 6 | Nicholas Ilenikhena | 252120216 | nicho2009 | Section 6 |
