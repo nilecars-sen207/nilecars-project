@@ -24,4 +24,20 @@ The system serves as a digital platform for managing campus carpooling activitie
 
 -  Manage their trips and view passenger reservations.
 
+2. Passengers
+
+-  Register and verify their accounts.
+
+-  Search for available rides based on their preferred routes and destinations.
+
+-  View trip details, including departure time, landmarks and available seats.
+
+-  Reserve available seats.
+
+-  View and manage their trip reservations.
+
+-  Access relevant driver and trip information.
+
+3. Administrator
+
 ## 4.3 Operating Environment and Assumptions
