@@ -68,3 +68,7 @@ The NileCars application is expected to operate in the following environments:
 -  **Database:** A database is required to store user details, verification information, vehicle details, trip records, routes and seat reservations.
 
 -  **Platform:** The system will operate as a web-based application accessible through supported web browsers.
+
+System Constraints
+
+The NileCars application will operate under the following constraints:
