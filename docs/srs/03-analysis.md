@@ -69,4 +69,12 @@ The conceptual data model defines the primary domain entities, key attributes an
   - *Key Attributes:* 'passenger_id', 'user_id', 'preferred_pickup_area', 'average_rating', 'total_completed_trips'.
  
 - **Vehicle:** Represents a car registered by a 'Driver' for sharing rides.
-  - *Key Attributes:* 'vehicle_id', 
+  - *Key Attributes:* 'vehicle_id', 'driver_id', 'make', 'model', 'color', 'plate_number', 'seat_capacity'.
+ 
+- **Ride:** Represents a scheduled trip posted by a 'Driver' using a specific 'Vehicle'.
+  - *Key Attributes:* 'ride_id', 'driver_id', 'vehicle_id', 'direction' (To Campus / From Campus), 'origin_landmark', 'destination_landmark', 'departure_datetime', 'total_seats', 'available_seats', 'fuel_contribution', 'status' ('Open', 'Full', 'In Progress', 'Completed', 'Cancelled').
+ 
+- **Booking:** Represents a 'Passenger''s seat reservation on a specific 'Ride'.
+  - *Key Attributes:* 'booking_id', 'ride_id', 'passenger_id', 'seats_reserved', 'booking_status', ('Pending', 'Confirmed', 'Cancelled', 'Completed'), 'booked_at'.
+ 
+- **Review:** Represents post-trip feedback and rating submitted after a completed ride.
