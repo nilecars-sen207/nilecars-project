@@ -3,55 +3,55 @@
 ## 3.1 Prioritization (MoSCoW Method)
   **The Must Have:**
   
-    A Profile Management System
-    A way to register and login for the profiles
-    Distinction between Driver and Customer profile
-    Ride Searching for passengers
-    Seat Booking Availability
-    Display for Ride details and qualities
-    Management system for Booking requests
-    Booking Cancellation Service
+   - A Profile Management System
+   - A way to register and login for the profiles
+   - Distinction between Driver and Customer profile
+   - Ride Searching for passengers
+   - Seat Booking Availability
+   - Display for Ride details and qualities
+   - Management system for Booking requests
+   - Booking Cancellation Service
     
  **Should Have:**
  
-    Messaging feature between Driver and passengers
-    Booking Cancellation
-    User Review systems
-    Message/E-mail Notification
-    Refund Service System
+   - Messaging feature between Driver and passengers
+   - Booking Cancellation
+   - User Review systems
+   - Message/E-mail Notification
+   - Refund Service System
     
  **Could Have:**
  
-    Cash/Online payment Availability
-    Google Maps Integration
-    Favorite Drivers Saves
-    Real Time Notifications
+   - Cash/Online payment Availability
+   - Google Maps Integration
+   - Favorite Drivers Saves
+   - Real Time Notifications
     
  **Won't Have:**
  
-    Automatic Vehicle tracking
-    Repetition of incompatible Drivers
-    Poor/Inefficient Routing Networks
-    Leniency on out of business payments
-    Capabilities of users to book multiple riders at once
+   - Automatic Vehicle tracking
+   - Repetition of incompatible Drivers
+   - Poor/Inefficient Routing Networks
+   - Leniency on out of business payments
+   - Capabilities of users to book multiple riders at once
 
 ## 3.2 Resolved Conflicts and Business Rules
 **Resolved Conflicts;**
 
-  **Problem 1;** Drivers wanting to accept multiple passengers, passengers needing guaranteed
+ - **Problem 1:** Drivers wanting to accept multiple passengers, passengers needing guaranteed
                   seats.
                   
-  **Solution;** After booking is confirmed the web app updates the seat availability in real time
+       Solution: After booking is confirmed the web app updates the seat availability in real time
 
-  **Problem 2;** Drivers want stable records on passengers whilst passengers may need to change
+ - **Problem 2:** Drivers want stable records on passengers whilst passengers may need to change
              booking details.
              
-  **Solution;** Booking changes require a fresh ride request.
+       Solution: Booking changes require a fresh ride request.
 
-  **Problem 3;** Drivers wanting manual passenger approval,while passengers may want instant 
+-  **Problem 3:** Drivers wanting manual passenger approval,while passengers may want instant 
              confirmation of booking.
              
-  **Solution;** System allows drivers to reject or accept booking requests.
+       Solution: System allows drivers to reject or accept booking requests.
   
 ## 3.3 Core Data Entities (Conceptual Model)
 
