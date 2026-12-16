@@ -15,4 +15,11 @@
 
 * Establish concrete facts around commuter verification, fixed routes, landmarks, departure times, seat availability, and cost-sharing without inventing numbers or assuming institutional authority.
 
-### 1.2 
+### 1.2 Target Stakeholder Groups & Confirmed Access
+
+| Stakeholder ID | Role | Access Confirmed? | Confirmation Reference | Planned Sessions |
+| :--- | :--- | :--- | :--- | :--- |
+|        |        |        |        |        |
+|        |        |        |        |        |
+
+### 1.3 Schedule & Methods
