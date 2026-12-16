@@ -11,9 +11,13 @@
 My group is working on the following: Nile University of Nigeria is a private university in Abuja whose students and staff commute daily along fixed routes between surrounding residential districts and the campus. Currently, commuters rely on informal word-of-mouth and messaging channels to coordinate shared rides, resulting in unconfirmed identities, buried messages, double bookings, high commercial transport expenses, and empty seats in private vehicles.
 Help me frame this as a requirements problem rather than a software problem.
 (a) State the business problem in two sentences, with no mention of software.
+
 (b) List the business goals a system would serve here, and for each one state how the organisation would know it had been achieved.
+
 (c) Draw the system boundary: what is inside the system, what is outside but interacts with it, and what is outside and irrelevant.
+
 (d) List everything I have told you that is actually a solution decision rather than a need, and restate each as the need underneath it.
+
 (e) List every question you would need answered before this framing could be trusted.
 
 **AI Response:**
