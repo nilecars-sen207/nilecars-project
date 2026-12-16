@@ -10,6 +10,7 @@
 >
 My group is working on the following: Nile University of Nigeria is a private university in Abuja whose students and staff commute daily along fixed routes between surrounding residential districts and the campus. Currently, commuters rely on informal word-of-mouth and messaging channels to coordinate shared rides, resulting in unconfirmed identities, buried messages, double bookings, high commercial transport expenses, and empty seats in private vehicles.
 Help me frame this as a requirements problem rather than a software problem.
+
 (a) State the business problem in two sentences, with no mention of software.
 
 (b) List the business goals a system would serve here, and for each one state how the organisation would know it had been achieved.
@@ -301,21 +302,6 @@ Underlying need: Better use of existing commuter vehicle capacity to lower per-p
 
 ---
 
-## Prompt #16
-* **Date & Time:**
-* **Stage & Role:**
-* **Group Member:**
-* **AI Tool Used:**
-* **Status:**
-
-**Prompt Issued:**
->
-
-**AI Response:**
->
-
----
-
 ## Prompt #17
 * **Date & Time:**
 * **Stage & Role:**
@@ -347,6 +333,21 @@ Underlying need: Better use of existing commuter vehicle capacity to lower per-p
 ---
 
 ## Prompt #19
+* **Date & Time:**
+* **Stage & Role:**
+* **Group Member:**
+* **AI Tool Used:**
+* **Status:**
+
+**Prompt Issued:**
+>
+
+**AI Response:**
+>
+
+---
+
+## Prompt #20
 * **Date & Time:**
 * **Stage & Role:**
 * **Group Member:**
