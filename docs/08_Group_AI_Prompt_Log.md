@@ -559,10 +559,7 @@ This ensures that the requirements specification remains comprehensive and suita
 Do not summarise or characterise the contents of any document you have not seen. You have seen none of these.
 
 **AI Response:**
->Document 1: Nile University Student ID Card
-Document type: Student Identity Card
-Purpose: Identifies a student and displays their university affiliation and academic details.
-What it reliably provides:
+>
 
 ---
 
@@ -577,7 +574,138 @@ What it reliably provides:
 >
 
 **AI Response:**
->
+>STAGE 3: READ BEFORE YOU ASK
+
+Project Title: Nilecars – Nile University Verified Campus Carpool & Commuter Web Application
+
+Role: Domain & Documents Analyst
+
+1. Documents Obtained
+
+The following documents have been obtained and examined:
+
+1. Nile University Student Identity Card: A university-issued identification card containing a student’s name, faculty, department, student identification number and expiry date.
+2. Nile University Lecture Timetable: A timetable showing scheduled lectures, course codes, lecture days, times, class sections and lecture venues for the 2026/2027 first semester.
+
+2. Reliable and Unreliable Evidence Analysis
+
+Document 1: Student Identity Card
+
+Reliable Evidence:
+
+* The displayed identity of the student.
+* The university associated with the card.
+* The student’s faculty and department as printed.
+* The identification number displayed on the card.
+* The printed expiry date.
+
+Unreliable Evidence:
+
+* Whether the student is currently registered for the semester.
+* Whether the person presenting the card is its rightful owner.
+* Whether the student is eligible to participate in a carpooling service.
+* Whether the student currently attends the university.
+* Whether the student owns or is authorised to use a vehicle.
+
+Document 2: Lecture Timetable
+
+Reliable Evidence:
+
+* Scheduled lecture days.
+* Listed lecture times.
+* Course codes and course names where displayed.
+* Lecture venues.
+* Class sections and batches where indicated.
+* The academic session and semester stated on the timetable.
+
+Unreliable Evidence:
+
+* Whether students actually attend their scheduled lectures.
+* Whether lectures take place exactly as scheduled.
+* Whether the timetable has been updated to reflect recent changes.
+* Whether students are available for carpooling before or after lectures.
+* Students’ actual commuting arrangements.
+* Students’ home addresses and travel routes.
+
+3. Reading Checklist
+
+Document 1: Student Identity Card
+
+The following information should be extracted:
+
+* Student identification details.
+* University name.
+* Faculty and department.
+* Identification number.
+* Expiry date.
+* Any visible verification features.
+* Any stated conditions or restrictions on card usage.
+
+Items requiring further verification:
+
+* Whether the card is accepted as sufficient proof of current student status.
+* Whether additional verification is required.
+* Whether expired cards can be renewed or replaced.
+
+Document 2: Lecture Timetable
+
+The following information should be extracted:
+
+* Academic session.
+* Semester.
+* Days of the week.
+* Lecture starting and ending times.
+* Course codes.
+* Course sections and batches.
+* Lecture venues.
+* Any scheduling overlaps.
+* Any visible timetable changes or special arrangements.
+
+Items requiring further verification:
+
+* Whether the timetable is the latest approved version.
+* How timetable changes are communicated.
+* Whether students have different schedules from those displayed.
+
+4. Three Categories of Additional Documents to Request
+
+The following are document categories worth requesting from relevant university stakeholders. Their existence and availability have not yet been confirmed.
+
+1. Student Registration and Verification Documents
+
+Documents explaining how the university confirms student registration and verifies student identity.
+
+2. Transport and Vehicle Regulations
+
+Documents explaining university transport policies, vehicle access, parking regulations and any applicable safety requirements.
+
+3. Existing Transport Records and Complaint Documents
+
+Documents that may contain information about existing transportation arrangements, student transport complaints and reported commuting difficulties.
+
+5. Documents and Information That Require Physical Verification
+
+Some information may not accurately reflect actual practice when obtained from documents alone.
+
+The following should therefore be verified through observation or interviews:
+
+1. Student attendance: A lecture timetable shows scheduled classes but does not prove that students attend them.
+2. Actual commuting patterns: Documents may not accurately reflect how students travel to and from the university.
+3. Vehicle availability: A document may list a vehicle or its owner without proving that the vehicle is currently available.
+4. Transport arrangements: Written procedures may differ from the way transportation is actually organised.
+5. Complaints and exceptions: Official records may not contain every complaint or unusual situation experienced by students.
+
+6. Conclusion
+
+The two documents examined provide useful preliminary information for understanding student identification and academic scheduling at Nile University.
+
+The student identity card provides identification-related information, while the lecture timetable provides information about scheduled academic activities.
+
+However, neither document independently establishes students’ commuting needs, carpooling arrangements or eligibility requirements for the proposed Nilecars application.
+
+Further information must be obtained from relevant stakeholders through interviews, observation and additional document collection before drawing conclusions about the actual transportation needs and requirements.
+
+Evidence Limitation: Only the two documents provided have been examined. The additional document categories are recommendations for further investigation, not confirmed documents obtained from the university.
 
 ---
 
