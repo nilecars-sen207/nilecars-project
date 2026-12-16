@@ -23,73 +23,119 @@ Help me frame this as a requirements problem rather than a software problem.
 
 **AI Response:**
 >
-(a) Business Problem
-Students and staff commuting daily along fixed residential-to-campus routes at Nile University of Nigeria coordinate shared rides through informal word-of-mouth and scattered messaging channels, causing unconfirmed identities, missed or buried arrangements, and double bookings. This ad-hoc coordination leaves private vehicle seats empty while commuters face high commercial transport costs and avoidable friction on regular trips.
 
-(b) Business Goals and Success Indicators
-Improve commuter safety and accountability: Verify who is traveling with whom on campus-linked trips so riders and drivers can trust ride arrangements.
-How to know it is achieved: A high share of completed rides involve verified university community members, and commuter safety or identity-mismatch incidents drop to zero or near zero over a term.
-Reduce ride coordination failures: Eliminate lost messages, ambiguous pickup plans, and double bookings along recurring routes.
-How to know it is achieved: Double-booking rates and last-minute coordination cancellations fall sharply in post-trip commuter surveys and trip logs.
-Lower daily commuting costs for students and staff: Increase seat utilization in existing private vehicles so riders spend less on commercial transit.
-How to know it is achieved: Participating riders report lower average weekly transport spend compared to baseline commercial fares, and average occupancy per participating car rises across peak routes.
-Support campus traffic and parking efficiency: Consolidate individual trips along fixed residential corridors without adding outside traffic congestion.
-How to know it is achieved: Fewer individual cars enter campus per commuter headcount along major residential routes during peak arrival and departure windows.
+(a) Business Problem
+
+Students and staff at Nile University of Nigeria who commute along fixed routes between residential districts and campus experience coordination failures—including unconfirmed identities, buried messages, and double bookings—when arranging shared rides informally. Consequently, commuters face high commercial transport costs while available seats in private vehicles go unused.
+
+(b) Business Goals and Verification
+
+* Reduce commuter transport expenditure: Lower the out-of-pocket daily transport costs paid by students and staff using shared rides. 
+
+Verification: Compare average daily or monthly commute costs reported by participating students and staff against baseline commercial transport costs before the change is introduced.
+
+* Increase vehicle seat occupancy: Make better use of available seats in private vehicles traveling along campus commute routes. 
+
+Verification: Measure the average number of occupied seats per private commute trip along fixed routes compared to baseline seat occupancy.
+
+* Improve ride coordination reliability and safety assurance: Reduce coordination errors (such as double bookings and missed or buried ride arrangements) and ensure commuter identities are confirmed prior to travel. 
+
+Verification: Track the rate of scheduling conflicts/double bookings, unfulfilled ride arrangements, and trips taken without confirmed participant identity against current informal coordination baselines.
 
 (c) System Boundary
-Inside the system (in scope of the coordination system):
-Commuter and driver profiles, university affiliation status, and role selection (rider, driver, or both).
-Route, schedule, and seat-availability matching along fixed residential-to-campus corridors.
-Ride requests, confirmations, seat allocation (preventing double bookings), cancellations, and trip status updates.
-Basic coordination records and operational metrics (completed trips, seat fill rates, dispute or incident flags).
-Outside the system, but interacts with it (external interfaces and actors):
-Students, faculty, and staff: People creating schedules, requesting or offering seats, and showing up for rides.
-University identity and directory records: Authority that confirms whether an individual is an active student or staff member.
-University security, transport administration, and safety policies: Stakeholders who handle escalations, enforce campus rules, and review incident reports.
-Physical road network, vehicles, and payment/cost-sharing arrangements: Real-world travel, traffic, vehicle condition, and any agreed fare-splitting outside or alongside coordination.
-Outside and irrelevant (out of scope):
-Academic grading, course registration, library lending, and hostel room assignment.
-General public ride-hailing or intercity commercial bus dispatch unrelated to Nile University commuters.
-Vehicle mechanical maintenance, fuel refining, and Abuja municipal road construction.
+
+Inside the system [ASSUMPTION: refers to the planned coordination mechanism/system to be defined in requirements, not yet specifying software]: 
+
+* Matching and scheduling shared rides along fixed routes between residential districts and the Nile University of Nigeria campus.
+
+* Recording and verifying commuter identities and seat allocations/bookings for those rides.
+
+* Managing route and schedule visibility so ride details are not lost or double-booked.
+
+Outside the system, but interacts with it: 
+
+* Commuters (students and staff): Drivers offering seats and riders seeking shared rides along campus routes.
+
+* Nile University of Nigeria administration / campus authorities: [ASSUMPTION: may govern campus access, commuter eligibility, safety/vetting rules, or institutional policies; confirmed or refuted by stakeholder/policy interviews with university leadership.]
+
+* Existing external communication channels: [ASSUMPTION: external messaging tools previously used informally may still exist outside the boundary even if replaced or supplemented; confirmed or refuted by observing how commuters interact with external tools during or after rollout.]
+
+Outside the system and irrelevant: 
+
+* Commercial public transport operators' internal business operations and pricing models outside campus ride-sharing.
+
+* Residential district municipal infrastructure, road maintenance, and traffic engineering.
+
+* Academic curriculum, grading, and non-commute campus operations.
 
 (d) Solution Decisions vs. Underlying Needs
-"Shared rides" / "carpooling" (matching drivers and riders on shared trips):
-Underlying need: Affordable, reliable daily transport along fixed residential-to-campus routes with available seat capacity.
-"Informal word-of-mouth and messaging channels" (the current coordination mechanism):
-Underlying need: A dependable, searchable, and timely way for commuters on the same route and schedule to find each other and lock in clear trip plans.
-"Unconfirmed identities" (a symptom tied to informal peer-to-peer matching):
-Underlying need: Trust and verifiable member accountability so commuters know riders and drivers belong to the trusted campus community.
-"Buried messages" (a failure mode of chat threads):
-Underlying need: Clear, persistent visibility of active ride plans, changes, and seat availability without losing details in conversation noise.
-"Double bookings" (a failure mode of uncoordinated seat allocation):
-Underlying need: Accurate, conflict-free seat assignment so a single seat or rider is not committed to overlapping trips.
-"Empty seats in private vehicles" (an underutilized asset):
-Underlying need: Better use of existing commuter vehicle capacity to lower per-person travel cost and reduce redundant vehicle trips.
+
+Solution decision: Coordinating shared rides through "messaging channels" (and replacing informal word-of-mouth/messaging coordination). 
+
+* Underlying need: Commuters need a reliable, structured way to discover available rides, communicate trip details without losing information, and confirm seat availability without double bookings.
+
+Solution decision: Structuring rides around "fixed routes" between residential districts and campus. 
+
+* Underlying need: Commuters need predictable, repeatable travel arrangements that match regular origin-destination patterns between home districts and campus.
+
+Solution decision: Relying on "private vehicles" with empty seats. 
+
+* Underlying need: Commuters need sufficient seating capacity along commute paths at lower cost than current commercial options.
+
+(Note: "Unconfirmed identities," "buried messages," "double bookings," "high commercial transport expenses," and "empty seats in private vehicles" are problem symptoms/conditions rather than solution decisions.)
 
 (e) Questions Needed Before Trusting This Framing
-1. Institutional sponsorship and governance: Does Nile University of Nigeria endorse or oversee this initiative, or is it strictly peer-led—and who owns safety rules and dispute resolution?
-2. Scope of "fixed routes" and schedules: Which residential districts generate the highest volume, are schedules fixed by class/shift timetables, and does the need cover one-way, round-trip, or return-home trips?
-3. Cost-sharing rules: Do commuters expect rides to be free, split fuel/toll costs informally, or follow a policy—and do university or Nigerian transport regulations restrict charging fees on campus rides?
-4. Verification and eligibility: What counts as a "confirmed identity" (active university ID, institutional email, staff/student registry check), and are non-university household members or guests ever allowed?
-5. Pain-point severity and frequency: How often do double bookings, buried messages, and high commercial fares actually happen per week, and which problem hurts commuters most?
-6. Driver willingness and incentives: How many private-car commuters actually have spare seats at matching times, and what stops them from sharing rides today (detours, schedule rigidity, liability concerns, awkwardness)?
-7. Safety and accountability expectations: Beyond identity checks, what safety measures do students and staff expect (emergency contacts, check-ins, pickup points on or off campus, reporting channels)?
 
+* Who are the exact stakeholder groups involved (e.g., undergraduates, postgraduates, faculty, administrative staff, security/transport office), and what are their respective priorities and constraints?
+
+* What constitutes a "confirmed identity" in this context, and what business rules or institutional policies govern who may offer or take a shared ride?
+
+* Which surrounding residential districts and fixed routes are in scope, and how do commute schedules vary across days, semesters, or arrival/departure times?
+
+* What financial model or business rules apply to shared rides (e.g., free carpooling, cost-splitting, or payment caps), and are there legal or university rules affecting cost-sharing?
+
+* What current baseline metrics exist (e.g., how many students/staff commute daily, average current commercial transport spend, current seat utilization, and frequency of double bookings or unconfirmed riders)?
+
+* What constraints (such as budget, institutional policy, safety/liability rules, or operational ownership) bound what the university or group can put in place?
+
+* What are the target quality attributes (such as reliability, availability during peak commute hours, security/privacy of commuter data, and ease of use) that matter most to stakeholders?
+
+Items From General Knowledge [NOT FROM YOUR EVIDENCE]
+
+* The framing of system boundary categories (inside the system, outside interacting, outside irrelevant) and the distinction between problem symptoms, solution decisions, and underlying needs come from general requirements engineering practice rather than your provided text.
 ---
 
 ## Prompt #02
-* **Date & Time:**
-* **Stage & Role:**
-* **Group Member:**
-* **AI Tool Used:**
+* **Date & Time:** 2026-12-16, 11:04 AM
+* **Stage & Role:** Stage 1, Projects & Requirements Manager
+* **Group Member:** NDIOKWELU CHUKWUEBUKA
+* **AI Tool Used:** Gemini
 * **Status:**
 
 **Prompt Issued:**
 >
+Your response contains three [ASSUMPTION] tags (and additional unverified claims about university authority and baseline metrics). Following Stage 1 rules, which three statements across your entire response are you least sure of, and why? Do not guess or fill the gaps—just identify the three weakest statements so we can verify them with our Nile University stakeholders.
 
 **AI Response:**
 >
 
+Here are the three statements from my previous response that I am least sure of, along with why they are weak:
+
+​1. Nile University of Nigeria administration / campus authorities as an external interacting actor [ASSUMPTION: whether campus authorities will govern eligibility, safety rules, or institutional policies for shared rides; confirmed or refuted by stakeholder interviews and institutional policy records with Nile University leadership].
+
+​* Why it is weak: Your prompt mentions the university and its students and staff, but does not state whether university administration or campus authorities play any formal role or impose a constraint on ride coordination.
+
+​2. Framing "fixed routes" and "private vehicles" solely as solution decisions rather than potential constraints or business rules [ASSUMPTION: whether fixed routes or private-vehicle participation are design choices or fixed constraints set by the domain or stakeholders; confirmed or refuted by stakeholder requirements and university or group scope definitions].
+
+​* Why it is weak: Without stakeholder input, it is unclear whether a fixed route structure or private vehicle use is an chosen design decision, a business rule, or a constraint imposed from outside the system.
+
+​3. Treating "improving ride coordination reliability and safety assurance" as a single combined business goal [ASSUMPTION: whether Nile University stakeholders treat coordination reliability and safety assurance as one shared business goal or separate goals with different priorities; confirmed or refuted by stakeholder goal prioritization and validation criteria].
+
+​* Why it is weak: Your prompt lists unconfirmed identities, buried messages, and double bookings together, so grouping reliability and safety into one goal is an unverified interpretation of stakeholder intent rather than confirmed business goals.
+
+​Items From General Knowledge [NOT FROM YOUR EVIDENCE]
+
+* Distinguishing whether a statement reflects a design decision, a business rule or a constraint, and separating combined goals based on stakeholder priority, comes from general requirements engineering practice rather than your provided evidence
 ---
 
 ## Prompt #03
