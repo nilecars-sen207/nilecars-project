@@ -139,17 +139,402 @@ Here are the three statements from my previous response that I am least sure of,
 ---
 
 ## Prompt #03
-* **Date & Time:**
-* **Stage & Role:**
-* **Group Member:**
-* **AI Tool Used:**
+* **Date & Time:** 2026-12-16, 5:38PM
+* **Stage & Role:** Stage 2, Elicitation Lead
+* **Group Member:** Jedidiah Obi-Nwankwo
+* **AI Tool Used:** ChatGPT
 * **Status:**
 
 **Prompt Issued:**
->
+> Here is my domain framing:
+Nile University of Nigeria is a private university in Abuja whose students and staff commute daily along fixed routes between surrounding residential districts and the campus. Currently, commuters rely on informal word-of-mouth and messaging channels to coordinate shared rides, resulting in unconfirmed identities, buried messages, double bookings, high commercial transport expenses, and empty seats in private vehicles.
+Business Goals:
+1. Reduce commuter transport expenditure compared to baseline commercial transport costs.
+2. Increase vehicle seat occupancy along campus commute routes.
+3. Improve ride coordination reliability (reducing double bookings and buried arrangements) and ensure commuter identity confirmation prior to travel.
+System Boundary:
+Inside the system: Coordinating shared rides along fixed routes between surrounding Abuja residential districts and Nile University campus; verifying commuter identities within the service; managing route schedules, landmarks, costs, and seat reservations.
+Outside the system, interacting: Student and staff drivers, student and staff riders, and any institutional rules/policies governing campus access or student/staff verification.
+Outside the system and irrelevant: Commercial transport operators' internal pricing/operations, municipal road/traffic infrastructure, and non-commute academic/campus administration.(a) Identify the stakeholders under each of these categories: users; customer or sponsor; operators and support; maintainers; regulators; domain experts; negative stakeholders (those whose interests the system damages); and those affected but unlikely to be consulted. (b) For each stakeholder state what they want from the system, what they fear about it, and one requirement they would supply that no other stakeholder would. (c) Place each on an influence–interest grid and give the engagement strategy for each quadrant. (d) Tell me which categories I am most likely to be unable to reach in four weeks, and what I should do about that rather than simply omitting them. Use role descriptions only. Do not invent names or job titles, and mark any role you are not certain exists in a Nigerian organisation of this kind with [ASSUMPTION].
 
 **AI Response:**
->
+> # 3.3 STAKEHOLDER IDENTIFICATION AND ANALYSIS
+
+## 3.3.1 Identification of Stakeholders
+
+Stakeholders are individuals or groups who interact with, influence, maintain, regulate or are affected by the proposed Nile Campus Carpool and Computer Web Application.
+
+Based on the project's objectives and system boundary, stakeholders are classified into eight categories.
+
+### 1. Users
+- Student drivers: Students who offer available vehicle seats to other university commuters.
+- Staff drivers: Academic and non-academic staff who offer available vehicle seats.
+- Student riders: Students seeking affordable shared transportation to and from campus.
+- Staff riders: Academic and non-academic staff seeking shared transportation.
+
+### 2. Customer or Sponsor
+- University management: Provides institutional approval and potential support.
+- Student affairs administration: Represents student welfare interests.
+- University ICT administration: Oversees technology-related policies and infrastructure.
+
+### 3. Operators and Support
+- System administrators [ASSUMPTION]: Manage user accounts and application activities.
+- User support personnel [ASSUMPTION]: Assist users with registration, reservations and complaints.
+- User verification personnel [ASSUMPTION]: Confirm users' university affiliation.
+- Transportation coordination personnel [ASSUMPTION]: Handle reported transportation-related issues.
+
+### 4. Maintainers
+- Software developers: Develop, correct and improve the application.
+- Database administrators [ASSUMPTION]: Maintain commuter, vehicle, route and reservation records.
+- Technical infrastructure support personnel [ASSUMPTION]: Maintain hosting and network infrastructure.
+- Information security personnel [ASSUMPTION]: Protect user information and application security.
+
+### 5. Regulators
+- Nigerian Data Protection Commission (NDPC): Oversees compliance with applicable data protection requirements.
+- University policy and compliance function [ASSUMPTION]: Ensures compliance with institutional verification and access policies.
+- Relevant transport regulatory authorities [ASSUMPTION]: Oversee applicable transportation and road safety requirements.
+
+### 6. Domain Experts
+- Transportation and mobility experts: Advise on commuting patterns, routes and vehicle occupancy.
+- Software engineering experts: Advise on system design and requirements.
+- Information security and data protection experts: Advise on privacy and identity verification.
+- University administrative personnel: Provide knowledge of institutional procedures.
+- Accessibility experts [ASSUMPTION]: Advise on inclusive application design.
+
+### 7. Negative Stakeholders
+- Independent commercial transport operators: May lose customers as carpooling becomes more popular.
+- Informal transport service providers [ASSUMPTION]: May experience reduced demand.
+- Individuals benefiting from existing informal ride-coordination arrangements: May lose some influence as coordination becomes centralised.
+
+### 8. Those Affected but Unlikely to Be Consulted
+- Individuals without reliable internet access: May experience difficulty accessing the application.
+- Individuals with disabilities: May encounter accessibility barriers.
+- Nearby residential community members: May be affected by increased pickup and drop-off activities.
+- University security personnel: May experience changes in vehicle and commuter identification procedures.
+
+---
+
+## 3.3.2 Stakeholder Wants, Fears and Unique Requirements
+
+### 1. Users
+
+**Student drivers**
+- Wants: To share available seats and reduce commuting expenses.
+- Fears: Unverified passengers and last-minute cancellations.
+- Unique requirement: Ability to specify available seats for each journey.
+
+**Staff drivers**
+- Wants: Reliable passengers and predictable commuting arrangements.
+- Fears: Delays and disruptions to work schedules.
+- Unique requirement: Ability to create recurring ride schedules.
+
+**Student riders**
+- Wants: Affordable rides, verified drivers and confirmed reservations.
+- Fears: Double bookings and unreliable transportation arrangements.
+- Unique requirement: Search for rides using residential districts, landmarks and departure times.
+
+**Staff riders**
+- Wants: Reliable transportation that accommodates working schedules.
+- Fears: Unavailable seats and inconsistent departure times.
+- Unique requirement: Filter available rides according to preferred commuting schedules.
+
+### 2. Customer or Sponsor
+
+**University management**
+- Wants: Improved commuting coordination and better university community welfare.
+- Fears: Poor adoption and reputational damage.
+- Unique requirement: Access to reports showing ride participation and vehicle occupancy.
+
+**Student affairs administration**
+- Wants: Improved student commuting experiences.
+- Fears: Student complaints and exclusion.
+- Unique requirement: A mechanism for submitting transportation-related complaints.
+
+**University ICT administration**
+- Wants: A secure and technically reliable application.
+- Fears: Security weaknesses and infrastructure incompatibility.
+- Unique requirement: Controlled administrative access that complies with university ICT policies.
+
+### 3. Operators and Support
+
+**System administrators [ASSUMPTION]**
+- Wants: Effective user and application management.
+- Fears: Unauthorised access and inaccurate records.
+- Unique requirement: An administrative dashboard for monitoring users and reservations.
+
+**User support personnel [ASSUMPTION]**
+- Wants: Tools for resolving user complaints.
+- Fears: Inability to resolve reservation and verification problems.
+- Unique requirement: A complaint tracking mechanism.
+
+**User verification personnel [ASSUMPTION]**
+- Wants: Reliable confirmation of university affiliation.
+- Fears: Fake accounts and impersonation.
+- Unique requirement: University identity verification before access to carpooling features.
+
+**Transportation coordination personnel [ASSUMPTION]**
+- Wants: Visibility into transportation-related complaints.
+- Fears: Unresolved disputes between drivers and riders.
+- Unique requirement: Ability to review reported ride-related incidents.
+
+### 4. Maintainers
+
+**Software developers**
+- Wants: Clear requirements and maintainable software.
+- Fears: Poor documentation and frequent requirement changes.
+- Unique requirement: Documented software components and requirement traceability.
+
+**Database administrators [ASSUMPTION]**
+- Wants: Accurate and consistent records.
+- Fears: Data loss and duplication.
+- Unique requirement: Scheduled database backups and recovery.
+
+**Technical infrastructure support personnel [ASSUMPTION]**
+- Wants: Reliable application hosting.
+- Fears: Server failures and service interruptions.
+- Unique requirement: Infrastructure monitoring.
+
+**Information security personnel [ASSUMPTION]**
+- Wants: Protection of user accounts and personal information.
+- Fears: Data breaches and unauthorised access.
+- Unique requirement: Role-based access controls.
+
+### 5. Regulators
+
+**NDPC**
+- Wants: Compliance with Nigerian data protection requirements.
+- Fears: Unlawful processing and misuse of personal information.
+- Unique requirement: Mechanisms for handling applicable data subject rights.
+
+**University policy and compliance function [ASSUMPTION]**
+- Wants: Compliance with institutional policies.
+- Fears: Unauthorised access and policy violations.
+- Unique requirement: Application of university-approved user eligibility criteria.
+
+**Relevant transport regulatory authorities [ASSUMPTION]**
+- Wants: Compliance with applicable transportation safety requirements.
+- Fears: Unsafe transportation practices.
+- Unique requirement: Communication of relevant transportation safety rules to drivers.
+
+### 6. Domain Experts
+
+**Transportation and mobility experts**
+- Wants: Efficient routes and increased vehicle occupancy.
+- Fears: Poor route matching.
+- Unique requirement: Matching rides according to route and landmark compatibility.
+
+**Software engineering experts**
+- Wants: Proper software development practices.
+- Fears: Poor system architecture and inadequate testing.
+- Unique requirement: Traceability between requirements and implemented features.
+
+**Information security and data protection experts**
+- Wants: Responsible handling of personal information.
+- Fears: Weak authentication and excessive data collection.
+- Unique requirement: Data minimisation.
+
+**University administrative personnel**
+- Wants: Accurate representation of university procedures.
+- Fears: Incorrect verification processes.
+- Unique requirement: Use of institutionally recognised verification methods.
+
+**Accessibility experts [ASSUMPTION]**
+- Wants: An inclusive application.
+- Fears: Digital exclusion.
+- Unique requirement: Accessible navigation and readable interface elements.
+
+### 7. Negative Stakeholders
+
+**Independent commercial transport operators**
+- Wants: Continued customer demand.
+- Fears: Reduced income due to increased carpool adoption.
+- Unique requirement: Carpooling should remain voluntary rather than compulsory.
+
+**Informal transport service providers [ASSUMPTION]**
+- Wants: Continued transportation opportunities.
+- Fears: Reduced patronage.
+- Unique requirement: Clear distinction between private cost-sharing and commercial transportation.
+
+**Individuals benefiting from existing informal arrangements**
+- Wants: Continued participation in existing commuting networks.
+- Fears: Losing their existing influence.
+- Unique requirement: Ability to transition existing commuting arrangements into organised ride listings.
+
+### 8. Those Affected but Unlikely to Be Consulted
+
+**Individuals without reliable internet**
+- Wants: Continued access to transportation opportunities.
+- Fears: Digital exclusion.
+- Unique requirement: A low-bandwidth application.
+
+**Individuals with disabilities**
+- Wants: Equal access to transportation.
+- Fears: Inaccessible interfaces and unsuitable rides.
+- Unique requirement: Ability to communicate accessibility requirements when requesting rides.
+
+**Nearby residential community members**
+- Wants: Minimal disruption to their environment.
+- Fears: Congestion and inappropriate parking.
+- Unique requirement: Clearly identified pickup and drop-off landmarks.
+
+**University security personnel**
+- Wants: Better awareness of organised transportation arrangements.
+- Fears: Unidentified individuals and vehicles.
+- Unique requirement: Authorised verification of commuter university affiliation.
+
+---
+
+## 3.3.3 Influence–Interest Grid
+
+The influence–interest grid classifies stakeholders according to their ability to influence the project and their level of interest in its success.
+
+### Quadrant 1: High Influence, High Interest — Manage Closely
+
+**Stakeholders:**
+- University management.
+- Student affairs administration.
+- University ICT administration.
+- Student and staff drivers.
+- Student and staff riders.
+
+**Engagement strategy:**
+- Conduct interviews and questionnaires.
+- Organise focus group discussions.
+- Involve representatives in requirements validation.
+- Obtain regular feedback on proposed functionality.
+
+### Quadrant 2: High Influence, Low Interest — Keep Satisfied
+
+**Stakeholders:**
+- NDPC.
+- University policy and compliance function [ASSUMPTION].
+- Relevant transport regulatory authorities [ASSUMPTION].
+
+**Engagement strategy:**
+- Review applicable laws and regulations.
+- Examine university verification policies.
+- Seek clarification where necessary.
+- Document relevant compliance requirements.
+
+### Quadrant 3: Low Influence, High Interest — Keep Informed
+
+**Stakeholders:**
+- Individuals with disabilities.
+- Individuals without reliable internet access.
+- Nearby residential community members.
+- University security personnel.
+- Commercial transport operators.
+- Informal transport service providers [ASSUMPTION].
+
+**Engagement strategy:**
+- Conduct targeted consultations where possible.
+- Include accessibility and connectivity questions in questionnaires.
+- Document potential negative impacts.
+- Provide opportunities for feedback.
+
+### Quadrant 4: Low Influence, Low Interest — Monitor
+
+**Stakeholders:**
+- University community members who do not regularly commute along the routes covered by the application.
+- Individuals who neither offer nor require shared transportation.
+- Community members whose activities are not significantly affected by the application.
+
+**Engagement strategy:**
+- Monitor changes in their interests.
+- Provide general project information.
+- Maintain an avenue for submitting feedback.
+- Reassess their relevance if the project scope changes.
+
+---
+
+## 3.3.4 Stakeholders Likely to Be Difficult to Reach Within Four Weeks
+
+Given the four-week duration and the absence of preliminary project evidence, some stakeholders may be difficult to contact directly.
+
+However, their requirements should not simply be omitted.
+
+### 1. Regulators
+
+**Challenge:** External regulatory authorities may not be available for individual student project consultations.
+
+**Recommended approach:**
+- Review publicly available Nigerian data protection legislation and regulatory guidance.
+- Examine applicable university policies.
+- Document relevant compliance requirements.
+- Mark unverified interpretations for further validation.
+
+### 2. Negative Stakeholders
+
+**Challenge:** Commercial transport operators may be unwilling to participate because carpooling could affect their income.
+
+**Recommended approach:**
+- Conduct voluntary consultations where possible.
+- Document their potential economic concerns.
+- Review existing transportation arrangements.
+- Avoid assuming their actual reactions without evidence.
+
+### 3. Indirectly Affected Stakeholders
+
+**Challenge:** Individuals with disabilities, commuters with limited internet access and nearby residents may not be represented in ordinary student and staff questionnaires.
+
+**Recommended approach:**
+- Include accessibility and connectivity questions in questionnaires.
+- Seek available representatives.
+- Consider low-bandwidth and accessibility requirements during design.
+- Document unverified requirements for future validation.
+
+### 4. Operators and Support Personnel
+
+**Challenge:** Dedicated carpool administrators and verification personnel may not currently exist.
+
+**Recommended approach:**
+- Identify the operational responsibilities the application will require.
+- Consult existing university ICT personnel where appropriate.
+- Document proposed operational processes.
+- Mark unconfirmed roles as assumptions.
+
+### 5. Domain Experts
+
+**Challenge:** Specialists in transportation, cybersecurity and accessibility may be difficult to reach within the available period.
+
+**Recommended approach:**
+- Consult available lecturers with relevant expertise.
+- Review academic and technical publications.
+- Use established software engineering principles.
+- Recommend further expert consultation before deployment.
+
+### Summary of the Four-Week Engagement Priorities
+
+The project team should prioritise stakeholders according to their accessibility and importance.
+
+**Priority 1 – Direct consultation:**
+- Student drivers and riders.
+- Staff drivers and riders.
+- Relevant university administrative representatives.
+- Available university ICT personnel.
+
+**Priority 2 – Targeted consultation:**
+- University security personnel.
+- Individuals with accessibility requirements.
+- Transportation experts.
+- Information security and data protection experts.
+
+**Priority 3 – Secondary research and documented assumptions:**
+- External regulatory authorities.
+- Commercial transport operators.
+- Informal transport providers.
+- Nearby residential community members.
+- Proposed operational and maintenance personnel.
+
+### Conclusion
+
+The stakeholder analysis demonstrates that successful requirements elicitation must consider more than the application's immediate users.
+
+Although students and staff drivers and riders are the primary sources of functional requirements, university administrative functions, regulators, technical experts and indirectly affected individuals provide important requirements concerning verification, security, reliability and accessibility.
+
+Given the four-week timeframe, direct consultations should prioritise commuters, while secondary research and documented assumptions should account for stakeholders who cannot be reached.
+
+This ensures that the requirements specification remains comprehensive and suitable for further validation before implementation.
 
 ---
 
