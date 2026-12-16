@@ -559,7 +559,10 @@ This ensures that the requirements specification remains comprehensive and suita
 Do not summarise or characterise the contents of any document you have not seen. You have seen none of these.
 
 **AI Response:**
->
+>Document 1: Nile University Student ID Card
+Document type: Student Identity Card
+Purpose: Identifies a student and displays their university affiliation and academic details.
+What it reliably provides:
 
 ---
 
