@@ -27,9 +27,9 @@
 | Quadrant | Stakeholders | Engagement Strategy |
 | :--- | :--- | :--- |
 | **High Influence, High Interest** *(Manage Closely)* | Student/Staff Private Car Drivers, Daily Commuter Riders | Interview directly, validate route/cost rules, and walk through prototype. |
-| **High Influence, Low Interest** *(Keep Satisfied)* | Campus Security, Transport Gate Personnel | Observe gate procedures and confirm campus access rules without disrupting operations. |
-| **Low Influence, High Interest** *(Keep Informed)* | Occasional Student Riders | Gather feedback via brief structured questions and share confirmed route schedules. |
-| **Low Influence, Low Interest** *(Monitor)* |
+| **High Influence, Low Interest** *(Keep Satisfied)* | NDPC | Document relevant compliance requirements, review applicable laws and regulations. |
+| **Low Influence, High Interest** *(Keep Informed)* | University security personnel, nearby residential community members | Conduct targeted consultations (where possible), document potential negative feedback. |
+| **Low Influence, Low Interest** *(Monitor)* | University community members who do not regularly commute along the routes covered by the application | Monitor changes in their interest, Reassess their relevance if the project scope changes. |
 
 
 
