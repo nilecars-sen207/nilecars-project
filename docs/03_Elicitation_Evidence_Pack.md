@@ -15,12 +15,21 @@
 
 * Establish concrete facts around commuter verification, fixed routes, landmarks, departure times, seat availability, and cost-sharing without inventing numbers or assuming institutional authority.
 
-### 1.2 Target Stakeholder Groups & Confirmed Access
+### 1.2 Stakeholder Register & Influence-Interest Grid
 
-| Stakeholder ID | Role | Access Confirmed? | Channel & Confirmation Reference | Planned Sessions |
+#### Named list of stakeholders selected for interview
+| Stakeholder ID | Role | Category | Access Confirmed? | Channel & Confirmation Reference | Planned Sessions |
 | :--- | :--- | :--- | :--- | :--- |
-| SH-01 | Student Rider | YES |        | Interview#1 |
-| SH-02 | Staff Driver |  YES |        | Interview#2 |
+| SH-01 | Student Rider | User | YES |        | Interview#1 |
+| SH-02 | Staff Driver | Negative Stakeholder | YES |       | Interview#2 |
+
+#### Influence-Interest Grid & Engagement Strategy
+| Quadrant | Stakeholders | Engagement Strategy |
+| :--- | :--- | :--- |
+| **High Influence, High Interest** *(Manage Closely)* | 
+
+
+
 
 ### 1.3 Methods
 * **Interviews (Semi-structured)**
