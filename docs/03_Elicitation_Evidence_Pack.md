@@ -17,16 +17,19 @@
 
 ### 1.2 Stakeholder Register & Influence-Interest Grid
 
-#### Named list of stakeholders selected for interview
-| Stakeholder ID | Role | Category | Access Confirmed? | Channel & Confirmation Reference | Planned Sessions |
-| :--- | :--- | :--- | :--- | :--- |
-| SH-01 | Student Rider | User | YES |        | Interview#1 |
-| SH-02 | Staff Driver | Negative Stakeholder | YES |       | Interview#2 |
+#### Stakeholder Register
+| Stakeholder Role | Category | Wants / Needs | Fears / Risks | Unique Requirement Supplied | Reachable (YES/NO) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Undergraduate Commuter Rider | User | Affordable, predictable seat to campus | Being stranded or riding with unverified drivers | View verified driver status and remaining seats | YES |
+| Bolt Driver | Negative Stakeholder | Retain daily study passenger fares | Loss of regular campus riders to carpooling | Informs scope/conflict risks | YES |
 
 #### Influence-Interest Grid & Engagement Strategy
 | Quadrant | Stakeholders | Engagement Strategy |
 | :--- | :--- | :--- |
-| **High Influence, High Interest** *(Manage Closely)* | 
+| **High Influence, High Interest** *(Manage Closely)* | Student/Staff Private Car Drivers, Daily Commuter Riders | Interview directly, validate route/cost rules, and walk through prototype. |
+| **High Influence, Low Interest** *(Keep Satisfied)* | Campus Security, Transport Gate Personnel | Observe gate procedures and confirm campus access rules without disrupting operations. |
+| **Low Influence, High Interest** *(Keep Informed)* | Occasional Student Riders | Gather feedback via brief structured questions and share confirmed route schedules. |
+| **Low Influence, Low Interest** *(Monitor)* |
 
 
 
