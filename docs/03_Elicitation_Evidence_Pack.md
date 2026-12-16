@@ -17,9 +17,15 @@
 
 ### 1.2 Target Stakeholder Groups & Confirmed Access
 
-| Stakeholder ID | Role | Access Confirmed? | Confirmation Reference | Planned Sessions |
+| Stakeholder ID | Role | Access Confirmed? | Channel & Confirmation Reference | Planned Sessions |
 | :--- | :--- | :--- | :--- | :--- |
-|        |        |        |        |        |
-|        |        |        |        |        |
+| SH-01 | Student Rider | YES |        | Interview#1 |
+| SH-02 | Staff Driver |  YES |        | Interview#2 |
 
-### 1.3 Schedule & Methods
+### 1.3 Methods
+* **Interviews (Semi-structured)**
+* **Direct Observation**
+* **Document & Message Evidence Collection**
+
+### 1.4 Ethical & Privacy Guardrails
+* Obtain explicit consent before recording notes, capturing 
