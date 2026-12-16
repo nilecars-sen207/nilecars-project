@@ -559,28 +559,7 @@ This ensures that the requirements specification remains comprehensive and suita
 Do not summarise or characterise the contents of any document you have not seen. You have seen none of these.
 
 **AI Response:**
->
-
----
-
-## Prompt #05
-* **Date & Time:**
-* **Stage & Role:**
-* **Group Member:**
-* **AI Tool Used:**
-* **Status:**
-
-**Prompt Issued:**
->
-
-**AI Response:**
->STAGE 3: READ BEFORE YOU ASK
-
-Project Title: Nilecars – Nile University Verified Campus Carpool & Commuter Web Application
-
-Role: Domain & Documents Analyst
-
-1. Documents Obtained
+>1. Documents Obtained 
 
 The following documents have been obtained and examined:
 
@@ -706,6 +685,21 @@ However, neither document independently establishes students’ commuting needs,
 Further information must be obtained from relevant stakeholders through interviews, observation and additional document collection before drawing conclusions about the actual transportation needs and requirements.
 
 Evidence Limitation: Only the two documents provided have been examined. The additional document categories are recommendations for further investigation, not confirmed documents obtained from the university.
+
+---
+
+## Prompt #05
+* **Date & Time:**
+* **Stage & Role:**
+* **Group Member:**
+* **AI Tool Used:**
+* **Status:**
+
+**Prompt Issued:**
+>
+
+**AI Response:**
+>
 
 ---
 
