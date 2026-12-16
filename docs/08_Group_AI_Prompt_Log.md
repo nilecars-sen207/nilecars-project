@@ -546,7 +546,17 @@ This ensures that the requirements specification remains comprehensive and suita
 * **Status:**
 
 **Prompt Issued:**
->
+>Before I interview anyone I am going to read. Here are the documents I can actually obtain: list them, with one line each on what they are.
+
+(a) For each document, tell me what it is RELIABLE evidence about and what it is UNRELIABLE evidence about.
+
+(b) Give me a reading checklist for each one: the specific things to extract — obligations, decisions, structure, data items, business rules, exceptions.
+
+(c) Name three categories of document I would expect to exist in an organisation of this kind and would be worth asking for.
+
+(d) Tell me what documents in this domain typically misrepresent, so I know what to verify by watching rather than by reading.
+
+Do not summarise or characterise the contents of any document you have not seen. You have seen none of these.
 
 **AI Response:**
 >
