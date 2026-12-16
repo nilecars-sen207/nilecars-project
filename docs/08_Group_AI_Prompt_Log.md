@@ -21,8 +21,8 @@
 * **AI Tool Used:**
 * **Status:**
 
-* **Prompt Issued:**
+**Prompt Issued:**
 >
 
-* **AI Response:**
+**AI Response:**
 >
