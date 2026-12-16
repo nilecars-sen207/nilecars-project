@@ -31,8 +31,11 @@
 | **Low Influence, High Interest** *(Keep Informed)* | University security personnel, nearby residential community members | Conduct targeted consultations (where possible), document potential negative feedback. |
 | **Low Influence, Low Interest** *(Monitor)* | University community members who do not regularly commute along the routes covered by the application | Monitor changes in their interest, Reassess their relevance if the project scope changes. |
 
-
-
+#### Named List of Stakeholders Selected for Interview
+| Interview ID | Real Name | Role (Category) | Confirmed Access Method | Target Interview Date |
+| :--- | :--- | :--- | :--- | :--- |
+| INT-01 |    | Student Rider (User) |     | 2026-12-18 |
+| INT-02 |    | Student Driver |    | 2026-12-19 |
 
 ### 1.3 Methods
 * **Interviews (Semi-structured)**
