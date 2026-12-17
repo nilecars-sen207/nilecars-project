@@ -580,12 +580,6 @@ Do not summarise or characterise the contents of any document you have not seen.
 
 The following documents were obtained and examined for the Nilecars project:
 
-S/N
-
-Document
-
-What it is
-
 1
 
 Student Identity Card
@@ -603,6 +597,129 @@ A document showing scheduled lectures, days, times, courses, sections and classr
 Nile University Parking Policy (Section 27)
 
 A policy document describing campus parking arrangements, vehicle registration, parking permits and parking violations.
+
+2. RELIABLE AND UNRELIABLE EVIDENCE ANALYSIS
+
+DOCUMENT 1: STUDENT IDENTITY CARD
+
+A. Reliable evidence
+
+* The university issues student identity cards.
+* The card contains the student’s name and identification number.
+* It displays the student’s photograph.
+* It identifies the student’s faculty and department.
+* It contains an expiry date.
+
+Unreliable evidence
+
+* Whether every student carries their identity card regularly.
+* Whether security personnel check every student’s identity card.
+* Whether the identity card is used for electronic verification.
+* Whether possession of an identity card automatically grants access to all university facilities.
+
+B. Reading checklist
+
+* Obligations: Identify any stated obligations relating to possession or presentation of the card. No such obligation is established by the visible card.
+* Decisions: Identify the identity information selected for display.
+* Structure: University, faculty, department and student identification.
+* Data items: Student name, identification number, photograph, faculty, department and expiry date.
+* Business rules: The card displays an expiry date.
+* Exceptions: Expired, damaged, lost or invalid identity cards require further investigation.
+
+DOCUMENT 2: LECTURE TIMETABLE
+
+A. Reliable evidence
+
+* The timetable covers the 2026/2027 academic session.
+* It is for the first semester.
+* It identifies the Department of Software Engineering, 200 Level.
+* It contains lecture days from Monday to Friday.
+* It displays lecture times, course codes and classroom locations.
+* It identifies different course sections and batches.
+
+Unreliable evidence
+
+* Whether all students attend every scheduled lecture.
+* Whether lecturers always follow the published timetable.
+* Whether lectures are cancelled or rescheduled.
+* Whether every student has exactly the same timetable.
+* Whether the timetable is updated immediately when changes occur.
+
+B. Reading checklist
+
+* Obligations: Identify any stated attendance or scheduling obligations. The timetable alone does not establish them.
+* Decisions: Scheduled lecture periods, course allocations and classroom assignments.
+* Structure: Academic session, semester, department, level, days and time periods.
+* Data items: Course codes, course sections, batch, day, start time, end time and classroom.
+* Business rules: Lectures are allocated to specified days, times and locations.
+* Exceptions: Cancelled lectures, timetable clashes, rescheduled lectures and changes of classroom require verification.
+
+DOCUMENT 3: NILE UNIVERSITY PARKING POLICY (SECTION 27)
+
+A. Reliable evidence
+
+* Vehicles must follow orderly traffic arrangements on campus and around residential halls.
+* Motorcars, motorbikes and bicycles must be parked in designated areas.
+* Parking is at the vehicle owner’s risk.
+* Vehicles used on campus or in hostels must be registered with the Security Department.
+* Valid parking permits must be displayed inside vehicles.
+* Vehicles are subject to university parking and traffic regulations.
+* Serious or repeated violations may result in towing or vehicle locking at the owner’s expense.
+
+Unreliable evidence
+
+* Whether all students currently comply with the parking policy.
+* Whether security personnel inspect every parked vehicle.
+* Whether all designated parking areas are consistently enforced.
+* Whether every parking violation results in a penalty.
+* Whether the stated penalties are applied consistently.
+
+B. Reading checklist
+
+* Obligations: Vehicle registration, display of valid parking permits and compliance with parking regulations.
+* Decisions: Designated parking areas and the consequences of serious or repeated violations.
+* Structure: Security Department, vehicle owners, campus parking areas and residential halls.
+* Data items: Vehicle type, vehicle registration status, parking permit status, parking location and parking violation.
+* Business rules: Vehicles must be registered, valid permits displayed and vehicles parked in designated areas.
+* Exceptions: Serious or repeated violations may result in towing or vehicle locking at the owner’s expense.
+
+3. THREE OTHER CATEGORIES OF DOCUMENTS THAT MAY EXIST IN THE ORGANISATION
+
+The following are suggested document categories to investigate. They have not yet been obtained or examined.
+
+1. Vehicle Registration Records: Records that may contain information about vehicles registered for use on university premises.
+2. Security Incident Reports: Records that may document reported security incidents, vehicle-related complaints and parking violations.
+3. Student Attendance Registers: Records that may contain student attendance information for scheduled lectures.
+
+[NOT FROM YOUR EVIDENCE] These are suggested categories based on common organisational record-keeping practices. Their existence at Nile University has not been confirmed.
+
+4. DOCUMENTS THAT MAY MISREPRESENT ACTUAL PRACTICE
+
+Documents can describe official arrangements without necessarily reflecting what happens in everyday practice.
+
+Document
+
+What it may misrepresent
+
+What to verify by observing
+
+Student Identity Card
+
+It may suggest that student identification is straightforward, but may not show how identity checks happen in practice.
+
+Observe how students present their cards and how security personnel verify identities.
+
+Lecture Timetable
+
+It may show scheduled lecture times that differ from actual lecture activities.
+
+Observe actual lecture commencement, cancellations, classroom changes and timetable adjustments.
+
+Parking Policy
+
+It may describe parking rules that are not consistently followed or enforced.
+
+Observe where vehicles are parked, how permits are checked and how parking violations are handled.
 
 ---
 
