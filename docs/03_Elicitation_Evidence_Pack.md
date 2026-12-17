@@ -63,15 +63,24 @@
 
 ### 2.2 NileCars Core Domain Question Set (Drivers & Riders)
 * **Routes & Landmarks:**
+  
   1. Which Abuja residential districts/areas do you commute from or toward regularly?
+  
   2. Which specific landmarks along those routes serve as practical, recognizable pickup or drop-off points?
+  
 * **Schedules & Seat Availability:**
-  3. What are your typical departure times to campus in the morning and leaving campus in the afternoon/evening? Do they change on specific days or exam/lectuure periods?
+
+  3. What are your typical departure times to campus in the morning and leaving campus in the afternoon/evening? Do they       change on specific days or exam/lectuure periods?
+  
   4. How many seats are typically open in your vehicle (for drivers), or how many seats do you usually need (for riders)?
-  5. How often do last-minute schedule changes, no-shows, or double bookings happen in current group chats or word-of-mouth coordination?
+     
+  5. How often do last-minute schedule changes, no-shows, or double bookings happen in current group chats or word-of-mouth     coordination?
+
 * **Costs & Verification:**
-6. How are trip costs or fare contributions currently discussed or agreed upon, and what cost information do you need to see before committing?
-7. What verification details would make you feel comfortable sharing a ride with another student or staff member?
+  
+    6. How are trip costs or fare contributions currently discussed or agreed upon, and what cost information do you need to     see before committing?
+  
+    7. What verification details would make you feel comfortable sharing a ride with another student or staff member?
 
  ---
 
