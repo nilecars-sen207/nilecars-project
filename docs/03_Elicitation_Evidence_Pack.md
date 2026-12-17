@@ -88,10 +88,17 @@
 
  ---
 
- ## 4. Confirmation Emails & Messages
+ ## 4. Documents
+
+ ### 4.1 Document Inventory (Reliable vs. Unreliable Evidence)
+ | Doc ID | Document Name | Source | Reliable Evidence About | Unreliable Evidence About |
+ | :--- | :--- | :--- | :--- | :--- |
+ | DOC-01 | Nile University Academic Timetable | PDF File | Official lecture start/end hours | Informal arrival habits / cancelled classes |
+ | DOC-02 | Nile University Parking Policy | PDF File | Official vehicle access & parking rules | How strictly rules are enforced at the gate |
+ | DOC-03 | Student & Staff ID Card Layout | Persons | Official identity fields (matric/staff ID, name) | 
 
  ---
-
+ 
  ## 5. Observation Notes
 
  ---
