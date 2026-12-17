@@ -580,6 +580,30 @@ Do not summarise or characterise the contents of any document you have not seen.
 
 The following documents were obtained and examined for the Nilecars project:
 
+S/N
+
+Document
+
+What it is
+
+1
+
+Student Identity Card
+
+A university-issued identification document containing student identity and academic information.
+
+2
+
+Lecture Timetable
+
+A document showing scheduled lectures, days, times, courses, sections and classroom locations for the 2026/2027 first semester.
+
+3
+
+Nile University Parking Policy (Section 27)
+
+A policy document describing campus parking arrangements, vehicle registration, parking permits and parking violations.
+
 ---
 
 ## Prompt #05
