@@ -562,7 +562,8 @@ This ensures that the requirements specification remains comprehensive and suita
 * **Status:**
 
 **Prompt Issued:**
->Before I interview anyone I am going to read. Here are the documents I can actually obtain: list them, with one line each on what they are.
+>
+Before I interview anyone I am going to read. Here are the documents I can actually obtain: list them, with one line each on what they are.
 
 (a) For each document, tell me what it is RELIABLE evidence about and what it is UNRELIABLE evidence about.
 
@@ -575,14 +576,15 @@ This ensures that the requirements specification remains comprehensive and suita
 Do not summarise or characterise the contents of any document you have not seen. You have seen none of these.
 
 **AI Response:**
->1. Documents Obtained 
+>
+**1. Documents Obtained** 
 
 The following documents have been obtained and examined:
 
 1. Nile University Student Identity Card: A university-issued identification card containing a student’s name, faculty, department, student identification number and expiry date.
 2. Nile University Lecture Timetable: A timetable showing scheduled lectures, course codes, lecture days, times, class sections and lecture venues for the 2026/2027 first semester.
 
-2. Reliable and Unreliable Evidence Analysis
+**2. Reliable and Unreliable Evidence Analysis**
 
 Document 1: Student Identity Card
 
@@ -622,7 +624,7 @@ Unreliable Evidence:
 * Students’ actual commuting arrangements.
 * Students’ home addresses and travel routes.
 
-3. Reading Checklist
+**3. Reading Checklist**
 
 Document 1: Student Identity Card
 
@@ -662,7 +664,7 @@ Items requiring further verification:
 * How timetable changes are communicated.
 * Whether students have different schedules from those displayed.
 
-4. Three Categories of Additional Documents to Request
+**4. Three Categories of Additional Documents to Request**
 
 The following are document categories worth requesting from relevant university stakeholders. Their existence and availability have not yet been confirmed.
 
@@ -678,7 +680,7 @@ Documents explaining university transport policies, vehicle access, parking regu
 
 Documents that may contain information about existing transportation arrangements, student transport complaints and reported commuting difficulties.
 
-5. Documents and Information That Require Physical Verification
+**5. Documents and Information That Require Physical Verification**
 
 Some information may not accurately reflect actual practice when obtained from documents alone.
 
@@ -690,7 +692,7 @@ The following should therefore be verified through observation or interviews:
 4. Transport arrangements: Written procedures may differ from the way transportation is actually organised.
 5. Complaints and exceptions: Official records may not contain every complaint or unusual situation experienced by students.
 
-6. Conclusion
+**6. Conclusion**
 
 The two documents examined provide useful preliminary information for understanding student identification and academic scheduling at Nile University.
 
@@ -700,7 +702,7 @@ However, neither document independently establishes students’ commuting needs,
 
 Further information must be obtained from relevant stakeholders through interviews, observation and additional document collection before drawing conclusions about the actual transportation needs and requirements.
 
-Evidence Limitation: Only the two documents provided have been examined. The additional document categories are recommendations for further investigation, not confirmed documents obtained from the university.
+***Evidence Limitation:*** Only the two documents provided have been examined. The additional document categories are recommendations for further investigation, not confirmed documents obtained from the university.
 
 ---
 
