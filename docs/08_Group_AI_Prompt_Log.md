@@ -1489,18 +1489,576 @@ The final outcome will be a structured set of requirements that reflects the nee
 ---
 
 ## Prompt #06
-* **Date & Time:**
-* **Stage & Role:**  
-* **Group Member:** 
-* **AI Tool Used:** 
+* **Date & Time:** 2026-12-17, 8:03PM
+* **Stage & Role:** Stage 6, Elicitation Lead
+* **Group Member:** Jedidiah Obi-Nwankwo
+* **AI Tool Used:** ChatGPT 
 * **Status:**
 
 **Prompt Issued:**
->
+> I am interviewing «students, student drivers and staff drivers» for «10-15» minutes about «Nile Campus Carpool and Computer Web Application». Here is what I already learned from documents: «1. DOCUMENT INVENTORY
+
+The following documents were obtained and examined for the Nilecars project:
+
+1
+
+Student Identity Card
+
+A university-issued identification document containing student identity and academic information.
+
+2
+
+Lecture Timetable
+
+A document showing scheduled lectures, days, times, courses, sections and classroom locations for the 2026/2027 first semester.
+
+3
+
+Nile University Parking Policy (Section 27)
+
+A policy document describing campus parking arrangements, vehicle registration, parking permits and parking violations.
+
+2. RELIABLE AND UNRELIABLE EVIDENCE ANALYSIS
+
+DOCUMENT 1: STUDENT IDENTITY CARD
+
+A. Reliable evidence
+
+* The university issues student identity cards.
+* The card contains the student’s name and identification number.
+* It displays the student’s photograph.
+* It identifies the student’s faculty and department.
+* It contains an expiry date.
+
+Unreliable evidence
+
+* Whether every student carries their identity card regularly.
+* Whether security personnel check every student’s identity card.
+* Whether the identity card is used for electronic verification.
+* Whether possession of an identity card automatically grants access to all university facilities.
+
+B. Reading checklist
+
+* Obligations: Identify any stated obligations relating to possession or presentation of the card. No such obligation is established by the visible card.
+* Decisions: Identify the identity information selected for display.
+* Structure: University, faculty, department and student identification.
+* Data items: Student name, identification number, photograph, faculty, department and expiry date.
+* Business rules: The card displays an expiry date.
+* Exceptions: Expired, damaged, lost or invalid identity cards require further investigation.
+
+DOCUMENT 2: LECTURE TIMETABLE
+
+A. Reliable evidence
+
+* The timetable covers the 2026/2027 academic session.
+* It is for the first semester.
+* It identifies the Department of Software Engineering, 200 Level.
+* It contains lecture days from Monday to Friday.
+* It displays lecture times, course codes and classroom locations.
+* It identifies different course sections and batches.
+
+Unreliable evidence
+
+* Whether all students attend every scheduled lecture.
+* Whether lecturers always follow the published timetable.
+* Whether lectures are cancelled or rescheduled.
+* Whether every student has exactly the same timetable.
+* Whether the timetable is updated immediately when changes occur.
+
+B. Reading checklist
+
+* Obligations: Identify any stated attendance or scheduling obligations. The timetable alone does not establish them.
+* Decisions: Scheduled lecture periods, course allocations and classroom assignments.
+* Structure: Academic session, semester, department, level, days and time periods.
+* Data items: Course codes, course sections, batch, day, start time, end time and classroom.
+* Business rules: Lectures are allocated to specified days, times and locations.
+* Exceptions: Cancelled lectures, timetable clashes, rescheduled lectures and changes of classroom require verification.
+
+DOCUMENT 3: NILE UNIVERSITY PARKING POLICY (SECTION 27)
+
+A. Reliable evidence
+
+* Vehicles must follow orderly traffic arrangements on campus and around residential halls.
+* Motorcars, motorbikes and bicycles must be parked in designated areas.
+* Parking is at the vehicle owner’s risk.
+* Vehicles used on campus or in hostels must be registered with the Security Department.
+* Valid parking permits must be displayed inside vehicles.
+* Vehicles are subject to university parking and traffic regulations.
+* Serious or repeated violations may result in towing or vehicle locking at the owner’s expense.
+
+Unreliable evidence
+
+* Whether all students currently comply with the parking policy.
+* Whether security personnel inspect every parked vehicle.
+* Whether all designated parking areas are consistently enforced.
+* Whether every parking violation results in a penalty.
+* Whether the stated penalties are applied consistently.
+
+B. Reading checklist
+
+* Obligations: Vehicle registration, display of valid parking permits and compliance with parking regulations.
+* Decisions: Designated parking areas and the consequences of serious or repeated violations.
+* Structure: Security Department, vehicle owners, campus parking areas and residential halls.
+* Data items: Vehicle type, vehicle registration status, parking permit status, parking location and parking violation.
+* Business rules: Vehicles must be registered, valid permits displayed and vehicles parked in designated areas.
+* Exceptions: Serious or repeated violations may result in towing or vehicle locking at the owner’s expense.
+
+3. THREE OTHER CATEGORIES OF DOCUMENTS THAT MAY EXIST IN THE ORGANISATION
+
+The following are suggested document categories to investigate. They have not yet been obtained or examined.
+
+1. Vehicle Registration Records: Records that may contain information about vehicles registered for use on university premises.
+2. Security Incident Reports: Records that may document reported security incidents, vehicle-related complaints and parking violations.
+3. Student Attendance Registers: Records that may contain student attendance information for scheduled lectures.
+
+[NOT FROM YOUR EVIDENCE] These are suggested categories based on common organisational record-keeping practices. Their existence at Nile University has not been confirmed.
+
+4. DOCUMENTS THAT MAY MISREPRESENT ACTUAL PRACTICE
+
+Documents can describe official arrangements without necessarily reflecting what happens in everyday practice.
+
+Document
+
+What it may misrepresent
+
+What to verify by observing
+
+Student Identity Card
+
+It may suggest that student identification is straightforward, but may not show how identity checks happen in practice.
+
+Observe how students present their cards and how security personnel verify identities.
+
+Lecture Timetable
+
+It may show scheduled lecture times that differ from actual lecture activities.
+
+Observe actual lecture commencement, cancellations, classroom changes and timetable adjustments.
+
+Parking Policy
+
+It may describe parking rules that are not consistently followed or enforced.
+
+Observe where vehicles are parked, how permits are checked and how parking violations are handled.
+
+5. INFORMATION REQUIRING FURTHER INVESTIGATION
+
+The following questions must be directed to the appropriate university stakeholders:
+
+1. How does the university verify that a student identity card is valid?
+2. How are changes to lecture timetables communicated to students?
+3. How does the Security Department register vehicles?
+4. How are parking permits issued and verified?
+5. Which areas are officially designated for student parking?
+6. Are there designated locations for passenger pickup and drop-off?
+7. Are students permitted to share vehicles when travelling to and from campus?
+
+6. CONCLUSION
+
+The three examined documents provide useful information about student identification, lecture scheduling and campus parking arrangements.
+
+The Student Identity Card provides evidence of student identification information, the Lecture Timetable provides evidence of scheduled academic activities, and the Parking Policy provides evidence of official parking obligations and restrictions.
+
+However, these documents do not independently establish how the procedures are carried out in everyday practice.
+
+Further observation and stakeholder interviews are therefore necessary to verify actual practices, identify exceptions and understand how the existing arrangements relate to the Nilecars project.». (a) Write a semi-structured question set: themes first, questions under each theme. (b) Label every question by type: open, probing, contrast, exception-seeking, hypothetical, or closing. (c) For each question, state what it is designed to reach that a direct question would not. (d) Identify what ONLY this person can tell me, and place those questions before anything a document or another person could answer. (e) Now review your own question set and flag every question that is leading, compound, or a false dichotomy — then fix each one. (f) Give me my opening (who I am, why I am here, what I will do with what they say) and my closing question.
 
 
 **AI Response:**
->
+> # SEMI-STRUCTURED INTERVIEW GUIDE
+## Nile Campus Carpool and Computer Web Application
+
+**Interviewees:** Students, Student Drivers and Staff Drivers  
+**Interview Duration:** 10–15 Minutes  
+**Purpose:** To understand the transportation experiences, challenges, expectations and requirements of students and drivers who may use the proposed Nile Campus Carpool and Computer Web Application (Nilecars).
+
+## 1. INTRODUCTION
+
+Good day. My name is [Jedidiah Obi-Nwankwo], and I am a Software Engineering student at Nile University.
+
+I am conducting this interview as part of a group project titled Nile Campus Carpool and Computer Web Application (Nilecars).
+
+The purpose of this interview is to understand how students and staff currently travel to and from the university, how they arrange transportation, and the challenges they experience.
+
+We also want to understand what features would make a carpooling platform useful, reliable and convenient for the university community.
+
+The interview will take approximately 10–15 minutes. Your responses will be used strictly for academic project research and requirements gathering. I will take notes to ensure your contributions are accurately represented.
+
+There are no right or wrong answers. We are interested in your honest experiences and opinions.
+
+## 2. INTERVIEW THEMES AND QUESTIONS
+
+### THEME 1: CURRENT TRANSPORTATION EXPERIENCE
+
+**Purpose:** To understand how students and drivers currently travel to and from the university.
+
+**Question 1:** Can you describe how you normally travel to and from Nile University?
+
+Type: Open.
+
+Purpose: To understand the interviewee's usual transportation arrangements without suggesting a particular mode of transportation.
+
+**Question 2:** Can you walk me through how you arrange your transportation on a typical university day?
+
+Type: Probing.
+
+Purpose: To uncover the actual steps involved in arranging transportation, including planning, communication and payment.
+
+**Question 3:** How does your transportation arrangement change on days when your normal plans cannot be followed?
+
+Type: Exception-seeking.
+
+Purpose: To identify alternative transportation arrangements and unexpected situations that may affect commuting.
+
+**Question 4:** What difficulties, if any, do you experience when travelling to or from the university?
+
+Type: Open.
+
+Purpose: To identify transportation challenges such as cost, availability, delays, coordination and accessibility without assuming that the interviewee experiences problems.
+
+### THEME 2: CURRENT CARPOOLING AND RIDE COORDINATION
+
+**Purpose:** To understand whether students and staff currently share rides and how those arrangements are made.
+
+**Question 5:** Have you ever shared a ride with another student or staff member when travelling to or from the university? Can you describe the experience?
+
+Type: Open.
+
+Purpose: To discover previous carpooling experiences and understand how shared rides currently operate.
+
+**Question 6:** How do you normally find someone to share a ride with, or how do passengers find you if you offer rides?
+
+Type: Probing.
+
+Purpose: To identify the communication channels and methods currently used to connect drivers and passengers.
+
+**Question 7:** What usually happens when a ride arrangement changes or someone cancels?
+
+Type: Exception-seeking.
+
+Purpose: To understand how cancellations, delays and unexpected changes are handled.
+
+**Question 8:** How does arranging a shared ride compare with travelling alone or using commercial transportation?
+
+Type: Contrast.
+
+Purpose: To understand the perceived differences in cost, convenience, flexibility and reliability between transportation options.
+
+### THEME 3: ROUTES, SCHEDULES AND PICKUP LOCATIONS
+
+**Purpose:** To identify the routes, schedules and meeting points that should be considered when developing the application.
+
+**Question 9:** Which areas or locations do you commonly travel from when coming to the university?
+
+Type: Open.
+
+Purpose: To identify common residential areas and possible commuting routes.
+
+**Question 10:** How do you normally decide where and when to meet someone when arranging a shared ride?
+
+Type: Probing.
+
+Purpose: To understand how pickup locations and departure times are selected and communicated.
+
+**Question 11:** What difficulties, if any, have you experienced when trying to agree on a pickup location or departure time?
+
+Type: Exception-seeking.
+
+Purpose: To uncover coordination problems such as unclear meeting points, schedule conflicts and communication delays.
+
+**Question 12:** How would your transportation arrangements differ between days when you have early lectures and days when you have later lectures?
+
+Type: Contrast.
+
+Purpose: To understand how academic schedules influence transportation needs and ride availability.
+
+### THEME 4: TRUST, SAFETY AND IDENTITY VERIFICATION
+
+**Purpose:** To understand the concerns students and drivers may have when sharing rides with other members of the university community.
+
+**Question 13:** What would you normally want to know about someone before agreeing to share a ride with them?
+
+Type: Open.
+
+Purpose: To identify the personal information and assurances that influence trust between drivers and passengers.
+
+**Question 14:** How do you currently establish whether someone offering or requesting a ride is genuinely a member of the university community?
+
+Type: Probing.
+
+Purpose: To understand existing identity verification practices and identify gaps that the proposed application could address.
+
+**Question 15:** Can you describe any circumstances that would make you uncomfortable accepting or offering a shared ride?
+
+Type: Exception-seeking.
+
+Purpose: To identify specific situations, risks and concerns that may prevent people from participating in carpooling.
+
+**Question 16:** What would make you feel more confident about sharing a ride with another student or staff member?
+
+Type: Open.
+
+Purpose: To identify trust-building features such as verified profiles, university identification, vehicle details and confirmed bookings.
+
+### THEME 5: EXPECTATIONS FOR THE PROPOSED APPLICATION
+
+**Purpose:** To understand what students and drivers expect from the proposed Nilecars application.
+
+**Question 17:** Imagine there is an application that allows students and staff to offer and request shared rides. How would you expect such an application to work?
+
+Type: Hypothetical.
+
+Purpose: To discover user expectations about the general operation of the system without presenting a predetermined design.
+
+**Question 18:** What information would you expect to see before deciding to accept or request a ride?
+
+Type: Open.
+
+Purpose: To identify important information that should be displayed, such as driver details, vehicle information, route, departure time, available seats and estimated cost.
+
+**Question 19:** How would you prefer to receive information when a driver changes a departure time or cancels a ride?
+
+Type: Open.
+
+Purpose: To identify notification and communication preferences.
+
+**Question 20:** What problems do you think might arise when using an application to arrange shared rides?
+
+Type: Open.
+
+Purpose: To identify possible usability, technical, security and coordination challenges.
+
+### THEME 6: COST, SEAT AVAILABILITY AND BOOKING
+
+**Purpose:** To understand how users expect ride costs, available seats and reservations to be managed.
+
+**Question 21:** How do you think the cost of a shared ride should be determined and communicated to passengers?
+
+Type: Open.
+
+Purpose: To identify expectations about cost calculation, cost transparency and payment arrangements.
+
+**Question 22:** What information would a driver need to know before accepting a passenger's booking?
+
+Type: Open.
+
+Purpose: To identify the information required for drivers to make informed booking decisions.
+
+**Question 23:** What would you expect to happen if more passengers request a ride than the driver has available seats?
+
+Type: Hypothetical.
+
+Purpose: To identify expectations about seat limits, booking restrictions and availability management.
+
+**Question 24:** What would you expect to happen after a driver accepts your ride request?
+
+Type: Hypothetical.
+
+Purpose: To identify the expected booking confirmation process and the information users should receive.
+
+## 3. QUESTIONS THAT ONLY STUDENTS AND DRIVERS CAN ANSWER
+
+The following questions should receive priority because they concern personal experiences and expectations that cannot be fully established through documents or interviews with university administrators.
+
+1. How do you normally travel to and from Nile University?
+2. What difficulties do you experience when travelling to or from the university?
+3. Have you previously shared a ride with another student or staff member?
+4. How do you currently find someone to share a ride with?
+5. What happens when a ride arrangement changes or someone cancels?
+6. Which locations do you commonly travel from?
+7. How do you decide where and when to meet someone?
+8. What would you want to know about someone before agreeing to share a ride?
+9. What would make you feel confident about sharing a ride?
+10. What features would make the proposed application useful to you?
+
+These questions are important because students and drivers directly experience the transportation and coordination problems that the proposed application intends to address.
+
+University documents may establish official rules and schedules, but they cannot fully explain individual commuting experiences, preferences and expectations.
+
+## 4. ADDITIONAL QUESTIONS FOR STUDENT DRIVERS
+
+These questions should only be asked when interviewing someone who owns or regularly drives a vehicle and may offer rides through the application.
+
+**Question 25:** What factors would influence your decision to offer available seats in your vehicle to other students or staff?
+
+Type: Open.
+
+Purpose: To understand the driver's motivations and concerns about participating in carpooling.
+
+**Question 26:** How do you currently manage the available seats in your vehicle when travelling with passengers?
+
+Type: Probing.
+
+Purpose: To understand existing seat management practices and identify requirements for displaying available seats.
+
+**Question 27:** What information would you need about a passenger before accepting their request?
+
+Type: Open.
+
+Purpose: To identify driver requirements for passenger information and verification.
+
+**Question 28:** What would you expect the application to do if a passenger cancels after you have accepted their booking?
+
+Type: Hypothetical.
+
+Purpose: To identify cancellation management and notification requirements from the driver's perspective.
+
+## 5. ADDITIONAL QUESTIONS FOR STUDENT RIDERS
+
+These questions should only be asked when interviewing someone who may request rides through the application.
+
+**Question 29:** What factors would influence your decision to request a ride from another student or staff member?
+
+Type: Open.
+
+Purpose: To understand the factors that influence a passenger's decision to use the carpool service.
+
+**Question 30:** What information would you need before confirming a ride request?
+
+Type: Open.
+
+Purpose: To identify the information passengers require before making a booking decision.
+
+**Question 31:** What would you do if your confirmed ride became unavailable shortly before the agreed departure time?
+
+Type: Hypothetical.
+
+Purpose: To understand passenger expectations for cancellation notifications and alternative arrangements.
+
+**Question 32:** What have I not asked you about?
+
+Type: Open
+
+Purpose: To get additional knowledge and answers that we have not gotten before.
+## 6. REVIEW OF QUESTIONS FOR POSSIBLE BIAS
+
+Before conducting the interviews, the questions were reviewed to identify possible leading, compound and false-dichotomy questions.
+
+### A. Leading Questions
+
+A leading question suggests the answer the interviewer expects.
+
+Original question:
+
+"Would you agree that transportation costs are too high for students?"
+
+Problem:
+
+It assumes that transportation costs are too high and encourages the interviewee to agree.
+
+Improved question:
+
+"How would you describe the cost of your usual transportation to and from the university?"
+
+### B. Compound Questions
+
+A compound question asks two or more things at once.
+
+Original question:
+
+"How do you find someone to share a ride with, and how do you agree on the pickup location?"
+
+Problem:
+
+It asks about finding a person and selecting a pickup location in the same question.
+
+Improved questions:
+
+1. How do you find someone to share a ride with?
+2. How do you agree on a pickup location?
+
+### C. False-Dichotomy Questions
+
+A false-dichotomy question presents only two possible answers when other possibilities may exist.
+
+Original question:
+
+"Would you prefer to receive booking notifications through email or SMS?"
+
+Problem:
+
+It assumes that only two notification methods are available.
+
+Improved question:
+
+"How would you prefer to receive booking notifications?"
+
+### D. Final Question Review
+
+The final interview questions are designed to minimise bias and confusion.
+
+During the interview, the interviewer should:
+
+1. Avoid suggesting that every student experiences transportation difficulties.
+2. Avoid assuming that everyone has previously participated in carpooling.
+3. Allow participants to explain their experiences in their own words.
+4. Ask one main question at a time.
+5. Use follow-up questions when clarification is necessary.
+6. Avoid assuming that every student is willing to share a ride.
+
+## 7. CLOSING QUESTION
+
+**Question 32:** Is there anything about your transportation experiences or expectations for the proposed carpool application that you think we should understand but have not discussed?
+
+Type: Closing.
+
+Purpose: To uncover additional information, overlooked requirements and concerns that were not covered by the prepared questions.
+
+## 8. CLOSING STATEMENT
+
+Thank you for taking the time to speak with us and share your experiences.
+
+Your responses will help us understand the transportation needs of the university community and identify the requirements that should be considered when developing the Nile Campus Carpool and Computer Web Application.
+
+We appreciate your contribution to our academic project.
+
+## 9. INTERVIEW TIME ALLOCATION
+
+The interview will be organised as follows:
+
+1. Introduction – 1 minute.
+2. Current transportation experience – 2 minutes.
+3. Carpooling and ride coordination – 2 minutes.
+4. Routes, schedules and pickup locations – 2 minutes.
+5. Trust, safety and identity verification – 2 minutes.
+6. Proposed application features – 2 minutes.
+7. Cost, seat availability and booking – 2 minutes.
+8. Closing question – 1 minute.
+
+Total estimated duration: 14 minutes.
+
+The interviewer should select the questions most relevant to the interviewee. Questions 25–28 should be used for drivers, while Questions 29–31 should be used for riders.
+
+Not every question needs to be asked during one interview. The questions should serve as a guide for a natural conversation.
+
+## 10. INFORMATION TO RECORD AFTER THE INTERVIEW
+
+Immediately after the interview, the group should document:
+
+1. Stakeholder category: Student, student driver or staff driver.
+2. Interview date and duration.
+3. Current transportation arrangements.
+4. Transportation challenges identified.
+5. Existing carpooling experiences.
+6. Common routes and pickup locations.
+7. Trust and safety concerns.
+8. Expected application features.
+9. Cost and booking expectations.
+10. Information requiring further investigation.
+11. Requirements derived from the interview.
+
+It is important to distinguish between what the interviewee currently experiences, what they expect from the proposed application and what they merely suggest.
+
+## 11. CONCLUSION
+
+The interviews with students and drivers are important because they provide direct information about the transportation needs and experiences of the university community.
+
+The information gathered will help identify functional requirements such as ride creation, ride searching, seat availability, booking, cancellation, route selection and booking confirmation.
+
+It will also help identify non-functional requirements relating to security, privacy, usability, reliability and accessibility.
+
+The findings will be used to ensure that the Nile Campus Carpool and Computer Web Application addresses the actual needs of its intended users.
+
 
 
 ---
