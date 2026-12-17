@@ -1490,7 +1490,7 @@ The final outcome will be a structured set of requirements that reflects the nee
 
 ## Prompt #06
 * **Date & Time:** 2026-12-17, 8:03PM
-* **Stage & Role:** Stage 6, Elicitation Lead
+* **Stage & Role:** Stage 5, Elicitation Lead
 * **Group Member:** Jedidiah Obi-Nwankwo
 * **AI Tool Used:** ChatGPT 
 * **Status:**
