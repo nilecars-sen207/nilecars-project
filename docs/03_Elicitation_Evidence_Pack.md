@@ -61,26 +61,22 @@
 | Q6 | What constraints (such as budget, institutional policy, safety, liability rules, or operational ownership) bound what the university or group can put in place? |    |    |    |
 | Q7 | What are the target quality attributes (such as reliability, availability during peak commute hours, security/privacy of commuter data, and ease of use) that matter most to stakeholders? |    |    |    |
 
-### 2.2 NileCars Core Domain Question Set (Drivers & Riders)
-* **Routes & Landmarks:**
-  
-  1. Which Abuja residential districts/areas do you commute from or toward regularly?
-  
-  2. Which specific landmarks along those routes serve as practical, recognizable pickup or drop-off points?
-  
-* **Schedules & Seat Availability:**
+### 2.2 Semi-Structured Interview Question Set
 
-  3. What are your typical departure times to campus in the morning and leaving campus in the afternoon/evening? Do they       change on specific days or exam/lectuure periods?
-  
-  4. How many seats are typically open in your vehicle (for drivers), or how many seats do you usually need (for riders)?
-     
-  5. How often do last-minute schedule changes, no-shows, or double bookings happen in current group chats or word-of-mouth     coordination?
+* **Target Interviewees:** Student riders, Student drivers
+* **Planned Duration:** 10-15 minutes per remote call
+* **Purpose:** To understand real daily commuting experiences, route/landmark habits, safety/verification concerns, and cost/booking expectations for the **Nile Campus Carpool and Commuter Web Application (NileCars)**.
 
-* **Costs & Verification:**
-  
-    6. How are trip costs or fare contributions currently discussed or agreed upon, and what cost information do you need to     see before committing?
-  
-    7. What verification details would make you feel comfortable sharing a ride with another student or staff member?
+#### Opening Script
+>
+ Good day. My name is Jedidiah Obi-Nwankwo, and I am a Software Engineering student at Nile University. I am conducting this interview as part of our SEN 207 group project, **NileCars**. The interview will take about 10-15 minutes. Your answer will be used strictly for academic requirements gathering, and I will take notes so your points are accurately represented. There are no right or wrong answers - we are interested in your honest experiences.
+
+#### Final Question Set
+
+| Final # | Original AI Draft (Trimmed / Flagged) | Corrected Questions | Type |
+| :--- | :--- | :--- | :--- |
+| **1** | Q1: Can you describe how you normally travel to and from Nile University? | Can you describe how you normally travel to and from Nile University? | Open |
+
 
  ---
 
