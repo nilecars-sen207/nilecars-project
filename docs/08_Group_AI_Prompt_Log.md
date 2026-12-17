@@ -146,19 +146,35 @@ Here are the three statements from my previous response that I am least sure of,
 * **Status:**
 
 **Prompt Issued:**
-> Here is my domain framing:
+>
+Here is my domain framing:
 Nile University of Nigeria is a private university in Abuja whose students and staff commute daily along fixed routes between surrounding residential districts and the campus. Currently, commuters rely on informal word-of-mouth and messaging channels to coordinate shared rides, resulting in unconfirmed identities, buried messages, double bookings, high commercial transport expenses, and empty seats in private vehicles.
+
 Business Goals:
 1. Reduce commuter transport expenditure compared to baseline commercial transport costs.
+  
 2. Increase vehicle seat occupancy along campus commute routes.
+
 3. Improve ride coordination reliability (reducing double bookings and buried arrangements) and ensure commuter identity confirmation prior to travel.
+   
 System Boundary:
 Inside the system: Coordinating shared rides along fixed routes between surrounding Abuja residential districts and Nile University campus; verifying commuter identities within the service; managing route schedules, landmarks, costs, and seat reservations.
+
 Outside the system, interacting: Student and staff drivers, student and staff riders, and any institutional rules/policies governing campus access or student/staff verification.
-Outside the system and irrelevant: Commercial transport operators' internal pricing/operations, municipal road/traffic infrastructure, and non-commute academic/campus administration.(a) Identify the stakeholders under each of these categories: users; customer or sponsor; operators and support; maintainers; regulators; domain experts; negative stakeholders (those whose interests the system damages); and those affected but unlikely to be consulted. (b) For each stakeholder state what they want from the system, what they fear about it, and one requirement they would supply that no other stakeholder would. (c) Place each on an influence–interest grid and give the engagement strategy for each quadrant. (d) Tell me which categories I am most likely to be unable to reach in four weeks, and what I should do about that rather than simply omitting them. Use role descriptions only. Do not invent names or job titles, and mark any role you are not certain exists in a Nigerian organisation of this kind with [ASSUMPTION].
+
+Outside the system and irrelevant: Commercial transport operators' internal pricing/operations, municipal road/traffic infrastructure, and non-commute academic/campus administration.
+(a) Identify the stakeholders under each of these categories: users; customer or sponsor; operators and support; maintainers; regulators; domain experts; negative stakeholders (those whose interests the system damages); and those affected but unlikely to be consulted. 
+
+(b) For each stakeholder state what they want from the system, what they fear about it, and one requirement they would supply that no other stakeholder would. 
+
+(c) Place each on an influence–interest grid and give the engagement strategy for each quadrant. 
+
+(d) Tell me which categories I am most likely to be unable to reach in four weeks, and what I should do about that rather than simply omitting them. Use role descriptions only. 
+
+Do not invent names or job titles, and mark any role you are not certain exists in a Nigerian organisation of this kind with [ASSUMPTION].
 
 **AI Response:**
-> # 3.3 STAKEHOLDER IDENTIFICATION AND ANALYSIS
+ STAKEHOLDER IDENTIFICATION AND ANALYSIS
 
 ## 3.3.1 Identification of Stakeholders
 
