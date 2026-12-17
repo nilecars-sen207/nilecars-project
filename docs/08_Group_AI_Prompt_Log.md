@@ -733,7 +733,7 @@ The following questions must be directed to the appropriate university stakehold
 6. Are there designated locations for passenger pickup and drop-off?
 7. Are students permitted to share vehicles when travelling to and from campus?
 
-8. CONCLUSION
+6. CONCLUSION
 
 The three examined documents provide useful information about student identification, lecture scheduling and campus parking arrangements.
 
