@@ -721,6 +721,28 @@ It may describe parking rules that are not consistently followed or enforced.
 
 Observe where vehicles are parked, how permits are checked and how parking violations are handled.
 
+5. INFORMATION REQUIRING FURTHER INVESTIGATION
+
+The following questions must be directed to the appropriate university stakeholders:
+
+1. How does the university verify that a student identity card is valid?
+2. How are changes to lecture timetables communicated to students?
+3. How does the Security Department register vehicles?
+4. How are parking permits issued and verified?
+5. Which areas are officially designated for student parking?
+6. Are there designated locations for passenger pickup and drop-off?
+7. Are students permitted to share vehicles when travelling to and from campus?
+
+6. CONCLUSION
+
+The three examined documents provide useful information about student identification, lecture scheduling and campus parking arrangements.
+
+The Student Identity Card provides evidence of student identification information, the Lecture Timetable provides evidence of scheduled academic activities, and the Parking Policy provides evidence of official parking obligations and restrictions.
+
+However, these documents do not independently establish how the procedures are carried out in everyday practice.
+
+Further observation and stakeholder interviews are therefore necessary to verify actual practices, identify exceptions and understand how the existing arrangements relate to the Nilecars project.
+
 ---
 
 ## Prompt #05
