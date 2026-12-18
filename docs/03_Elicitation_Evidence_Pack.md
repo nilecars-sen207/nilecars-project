@@ -76,6 +76,29 @@
 | Final # | Original AI Draft (Trimmed / Flagged) | Corrected Questions | Type |
 | :--- | :--- | :--- | :--- |
 | **1** | Q1: Can you describe how you normally travel to and from Nile University? | Can you describe how you normally travel to and from Nile University? | Open |
+| **2** | Q4: What difficulties, if any, do you experience when travelling to or from the university? | What difficulties, if any, do you experience when travelling to and from the university? | Open |
+| **3** | Q5: ~~Have you ever shared a ride with another student or staff member when travelling to and from the university? Can you describe the experience?~~ *(Closed opener + compound)* | Tell me about any experience you have had sharing a ride with another student or staff member to or from campus. | Open |
+| **4** | Q6: ~~How do you normally find someone to share a ride with, or how do passengers find you if you offer rides?~~ *(Compound)* | *(For Riders):* How do you normally find someone to share a ride with?<br>*(For Drivers):* How do passengers normally find you when you offer rides? | Probing |
+| **5** | Q7: What usually happens when a ride arrangement changes or someone cancels? | What usually happens when a ride arrangement changes or someone cancels? | Exception-seeking |
+| **6** | Q9: Which areas or locations do you normally travel from when coming to the university? | Which areas or landmarks do you commonly travel from when coming to the university? | Open |
+| **7** | Q10: ~~How do you normally decide where and when to meet someone when arranging a shared ride?~~ *(Compound)* | How do you normally decide **where** to meet someone? *(Follow-up: And how do you decide **when** to leave?)* | Probing |
+| **8** | Q14: ~~How do you currently establish whether someone offering or requesting a ride is genuinely a member of the university community?~~ *(Leading)* | How do you currently know who the other person is before agreeing to share a ride? | Probing |
+| **9** | Q16: ~~What would make you feel more confident about sharing a ride with another student or staff member?~~ *(Assumes low confidence)* | What affects your confidence when deciding whether to share a ride with another student or staff member? | Open |
+| **10** | Q21: ~~How do you think the cost of a shared ride should be determined and communicated to passengers?~~ *(Compound)* | How do you think the cost of a shared ride should be determined? *(Follow-up: How should it be communicated before a trip?)* | Open |
+| **11** | *(Role-specific - merged duplicate Q22/Q27 for Drivers and Q18/Q30 for Riders)* | *(For Drivers):* How do you manage available seats, and what do you need to know about a passenger before accepting them?<br>*(For Riders):* What information do you need to see before confirming a seat request? | Probing / Open |
+| **12** | Q32: ~~Is there anything about your transportation experiences or expectations for the proposed carpool application that you think we should understand but have not discussed?~~ | **What have I not asked you about?** | Closing |
+
+#### Summary of Changes Made from the AI Draft
+* **Removed duplicates:** Merged overlapping questions (Q22/Q27 for drivers, Q18/Q30 for riders, and the duplicate Q32 closing question).
+
+* **Fixed bias & structure issues missed by the AI in part (e):** Reworded the closed opener (Q5), split compound questions (Q5, Q6, Q10, Q21), and softened leading/presumptive wording (Q14, Q16).
+
+* **Right-sized for time:** Trimmed the original 32-question list down to 12 core questions to fit comfortably inside a 10-15 minute remote interview.
+
+* **Preserved closing standard:** Kept the exact closing question *"What have I not asked you about?"*.
+
+#### Closing Script
+Thank you for taking the time to speak with us and share your experiences. Within 24 hours, I will send you a brief written summary of what we understood from our conversation so you can confirm everything is accurate.
 
 
  ---
@@ -91,7 +114,18 @@
  | :--- | :--- | :--- | :--- | :--- |
  | DOC-01 | Nile University Academic Timetable | PDF File | Official lecture start/end hours | Informal arrival habits / cancelled classes |
  | DOC-02 | Nile University Parking Policy | PDF File | Official vehicle access & parking rules | How strictly rules are enforced at the gate |
- | DOC-03 | Student & Staff ID Card Layout | Persons | Official identity fields (matric/staff ID, name) | 
+ | DOC-03 | Student & Staff ID Card Layout | Persons | Official identity fields (matric/staff ID, name) | Whether someone is currently allowed to drive |
+
+ ### 4.2 Completed Reading Notes & Extracted Business Rules
+ * **BR-01 (DOC-01):** Peak Lecture hours are between 9AM and 5PM.
+ * **BR-02 (DOC-02):** All motor vehicles parked at the hostel or on campus must be registered with the security department and have a valid parking permit displayed from inside the vehicle.
+
+### 4.3 Extracted Data Items
+| Data Item | Source Document | Notes |
+| :--- | :--- | :--- |
+| Matric / Staff ID Number | DOC-03 | Used to verify university affiliation |
+| Lecture Block Start/End Time | DOC-01 | Informs peak morning/evening commute windows |
+| Vehicle Parking Permit Status | DOC-02 | Confirms whether a car is cleared for campus entry |
 
  ---
  
