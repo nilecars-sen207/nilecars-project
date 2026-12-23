@@ -2162,144 +2162,379 @@ Work ONLY from this transcript.
 Any requirement you cannot quote a source for must be labelled [NOT FROM YOUR EVIDENCE] and placed in a separate list at the end.
 
 **AI Response:**
->Stage 6: Conduct the Interviews and Analyse the Transcripts
-Interview Role: Student Rider (SH-01)
-Transcript Details
+>Interview Role: Student Rider (SH-01)
+
 Transcript ID: TR-01 – SH-01 (Student Rider)
+
 Date: 18 December 2026
+
 Time: 19:44 WAT
+
 Platform: WhatsApp Voice Call
+
 Interviewer: Godspower Ivan
+
 Notetaker: Jedidiah Obi-Nwankwo
+
 Permission Given: Yes
-(a) Extract every candidate requirement
-The following candidate requirements were identified from the interview with SH-01.
+
+Linked Evidence: Call Screenshot
+
+⸻
+
+(a) Extract Every Candidate Requirement
+
+The following candidate requirements were identified from the interview conducted with SH-01. Each requirement is supported by an exact statement from the interviewee.
+
 CR-01: Support different transportation options.
-Exact words: "I travel using the bus from my off-campus going and coming back, but I also use Bolt, bike or keke to come back as well."
-Classification: Implied.
-CR-02: Help users deal with traffic-related travel difficulties.
-Exact words: "I experience traffics."
-Classification: Implied.
+
+* Exact words: “I travel using the bus from my off-campus going and coming back, but I also use Bolt, bike or keke to come back as well.”
+* Classification: Implied.
+* Explanation: The interviewee uses different means of transportation, suggesting that different commuting preferences should be considered.
+
+CR-02: Help users manage traffic-related travel difficulties.
+
+* Exact words: “I experience traffics.”
+* Classification: Inferred.
+* Explanation: Traffic is one of the difficulties experienced by the interviewee. The system could consider ways of helping users coordinate their journeys.
+
 CR-03: Allow users to coordinate departure times with other passengers.
-Exact words: "I have to wait extra in the bus because every other persons closing time for their lectures is different."
-Classification: Implied.
+
+* Exact words: “I have to wait extra in the bus because every other persons closing time for their lectures is different.”
+* Classification: Implied.
+* Explanation: Different lecture closing times affect passengers’ ability to travel together. The system should consider flexible departure arrangements.
+
 CR-04: Allow students to find and share rides with friends or familiar people.
-Exact words: "I go with my friends."
-Classification: Explicitly stated.
-CR-05: Provide a way to handle ride cancellations or changes.
-Exact words: "Personally, I find my own ride if something happens with the person I'm suppose to share with."
-Classification: Implied.
-CR-06: Allow users to identify pickup locations or landmarks.
-Exact words: "Nile Flyover."
-Classification: Explicitly stated.
+
+* Exact words: “I go with my friends.”
+* Classification: Explicitly stated.
+* Explanation: The interviewee normally finds people to share rides with through existing friendships.
+
+CR-05: Provide a way to handle ride cancellations or unexpected changes.
+
+* Exact words: “Personally, I find my own ride if something happens with the person I’m suppose to share with.”
+* Classification: Implied.
+* Explanation: Passengers may need alternative transportation arrangements when a planned ride becomes unavailable.
+
+CR-06: Allow users to identify pickup locations using landmarks.
+
+* Exact words: “Nile Flyover.”
+* Classification: Explicitly stated.
+* Explanation: The interviewee identifies Nile Flyover as a commonly used travel landmark.
+
 CR-07: Allow passengers and drivers to agree on meeting points.
-Exact words: "We'll meet up where the driver said we should after we've discussed how to split the bill."
-Classification: Explicitly stated.
+
+* Exact words: “We’ll meet up where the driver said we should after we’ve discussed how to split the bill.”
+* Classification: Explicitly stated.
+* Explanation: Passengers and drivers should be able to communicate and agree on suitable meeting points before a journey.
+
 CR-08: Allow flexible departure arrangements.
-Exact words: "It depends."
-Classification: Implied.
+
+* Exact words: “It depends.”
+* Classification: Implied.
+* Explanation: Departure times may depend on different circumstances, although the exact conditions were not established.
+
 CR-09: Allow users to identify other passengers before sharing a ride.
-Exact words: "Most of the time, it's people in my department who are in the same off-campus as me."
-Classification: Implied.
-CR-10: Provide safety and trust information before accepting a ride.
-Exact words: "They have to feel trustworthy and I have to feel safe."
-Classification: Explicitly stated.
-CR-11: Calculate shared transportation costs by dividing the total cost among passengers.
-Exact words: "If it's two people you divide by 2, if it's three people, divide by 3. Quite simple."
-Classification: Explicitly stated.
-CR-12: Allow users to agree on how trip costs will be communicated.
-Exact words: "Anyhow both sides agree on."
-Classification: Explicitly stated.
+
+* Exact words: “Most of the time, it’s people in my department who are in the same off-campus as me.”
+* Classification: Implied.
+* Explanation: The interviewee prefers sharing rides with familiar people from the same department and residential area.
+
+CR-10: Provide information that helps users establish trust and safety before sharing rides.
+
+* Exact words: “It’s not everyone you enter the car with. They have to feel trustworthy and I have to feel safe.”
+* Classification: Explicitly stated.
+* Explanation: Trust and personal safety are important considerations when choosing someone to share a ride with.
+
+CR-11: Calculate shared transportation costs based on the number of passengers.
+
+* Exact words: “If it’s two people you divide by 2, if it’s three people, divide by 3. Quite simple.”
+* Classification: Explicitly stated.
+* Explanation: The interviewee expects the total transportation cost to be divided equally among passengers.
+
+CR-12: Allow passengers and drivers to agree on how transportation costs are communicated.
+
+* Exact words: “Anyhow both sides agree on.”
+* Classification: Explicitly stated.
+* Explanation: The method of communicating transportation costs should be acceptable to both parties.
+
 CR-13: Display the vehicle registration plate number before confirming a seat request.
-Exact words: "The plate number."
-Classification: Explicitly stated.
+
+* Exact words: “The plate number.”
+* Classification: Explicitly stated.
+* Explanation: Passengers want to see the vehicle’s registration plate number before accepting a ride.
+
 CR-14: Display the vehicle colour before confirming a seat request.
-Exact words: "color."
-Classification: Explicitly stated.
+
+* Exact words: “color.”
+* Classification: Explicitly stated.
+* Explanation: Passengers want to know the colour of the vehicle they will be travelling in.
+
 CR-15: Display the vehicle type before confirming a seat request.
-Exact words: "type of car."
-Classification: Explicitly stated.
-CR-16: Display the driver's profile picture.
-Exact words: "driver's profile picture."
-Classification: Explicitly stated.
-CR-17: Display reviews about the driver's driving quality.
-Exact words: "reviews from other people on how good of a driver he is."
-Classification: Explicitly stated.
-(b) Classification of requirements
-The candidate requirements are classified into three categories:
-Explicitly stated: Requirements directly mentioned by the interviewee during the interview.
-Implied: Requirements suggested by the interviewee's experiences, problems or answers.
-Inferred: Requirements interpreted from the interview but not directly stated by the interviewee.
-The requirements identified in this interview are mainly explicit and implied. No additional inferred requirements have been treated as confirmed requirements.
-(c) Compressed language and hidden rules
-The interviewee used some expressions that may contain hidden rules or assumptions.
-1. "Normally" – This suggests that the interviewee has a regular way of travelling, although other transportation arrangements may sometimes be used.
-2. "Every other persons" – This suggests that different lecture closing times affect the ability of passengers to travel together.
-3. "Personally" – This suggests that the interviewee handles unexpected ride changes independently.
-4. "Most of the time" – This suggests that the interviewee usually shares rides with people from the same department or off-campus location, but there may be exceptions.
-5. "It depends" – This suggests that departure time is determined by different circumstances that were not explained during the interview.
-6. "Quite simple" – This suggests that the interviewee expects transportation costs to be divided equally among passengers.
-7. "Anyhow both sides agree on" – This suggests that both the driver and passenger should agree on how the transportation cost is communicated.
-8. "Trustworthy" – This suggests that users need confidence in the identity and behaviour of the people they share rides with.
-9. "Safe" – This suggests that personal safety is an important consideration before accepting a ride.
-10. "Good of a driver" – This suggests that users want information about the driver's reputation and driving ability before confirming a ride.
+
+* Exact words: “type of car.”
+* Classification: Explicitly stated.
+* Explanation: Passengers want to know the type of vehicle being used for the journey.
+
+CR-16: Display the driver’s profile picture before confirming a seat request.
+
+* Exact words: “driver’s profile picture.”
+* Classification: Explicitly stated.
+* Explanation: Passengers want to see the driver’s photograph before agreeing to share a ride.
+
+CR-17: Display reviews about the driver’s driving quality.
+
+* Exact words: “reviews from other people on how good of a driver he is.”
+* Classification: Explicitly stated.
+* Explanation: Passengers want to read reviews from other users to assess the driver’s driving ability and reliability.
+
+⸻
+
+(b) Classification of Requirements
+
+The candidate requirements are classified into three categories based on how they were expressed during the interview.
+
+Explicitly Stated Requirements
+
+These are requirements directly mentioned by the interviewee.
+
+* CR-04: Finding and sharing rides with friends or familiar people.
+* CR-06: Identifying pickup locations using landmarks.
+* CR-07: Agreeing on meeting points.
+* CR-10: Providing trust and safety information.
+* CR-11: Dividing transportation costs among passengers.
+* CR-12: Agreeing on how transportation costs are communicated.
+* CR-13: Displaying vehicle registration plate numbers.
+* CR-14: Displaying vehicle colours.
+* CR-15: Displaying vehicle types.
+* CR-16: Displaying driver’s profile pictures.
+* CR-17: Displaying driver reviews.
+
+Implied Requirements
+
+These are requirements suggested by the interviewee’s experiences and responses.
+
+* CR-01: Supporting different transportation options.
+* CR-03: Coordinating departure times.
+* CR-05: Handling ride cancellations and unexpected changes.
+* CR-08: Supporting flexible departure arrangements.
+* CR-09: Identifying familiar passengers before sharing rides.
+
+Inferred Requirements
+
+These are possible requirements interpreted from the interview but not directly requested.
+
+* CR-02: Helping users manage traffic-related travel difficulties.
+
+⸻
+
+(c) Compressed Language and Hidden Rules
+
+The interviewee used expressions that may contain additional meanings, expectations or rules that were not fully explained.
+
+1. “Normally”
+    * Context: “Can you describe how you normally travel to and from Nile University?”
+    * Possible hidden rule: The interviewee has a regular commuting pattern but may sometimes use alternative transportation methods.
+2. “If any”
+    * Context: “What difficulties, if any, do you experience when travelling to or from the university?”
+    * Possible hidden rule: The interviewee may experience different commuting difficulties depending on the situation.
+3. “Extra”
+    * Context: “I have to wait extra in the bus…”
+    * Possible hidden rule: Passengers may experience additional waiting time when coordinating their departure with other students.
+4. “Every other persons”
+    * Context: “Every other persons closing time for their lectures is different.”
+    * Possible hidden rule: Different lecture schedules can affect the availability of passengers and their departure times.
+5. “Personally”
+    * Context: “Personally, I find my own ride…”
+    * Possible hidden rule: When a ride arrangement fails, the interviewee takes responsibility for finding alternative transportation.
+6. “If something happens”
+    * Context: “If something happens with the person I’m suppose to share with.”
+    * Possible hidden rule: Unexpected situations, including cancellations or changes, can affect planned journeys.
+7. “My own ride”
+    * Context: “I find my own ride…”
+    * Possible hidden rule: Passengers should be able to make alternative transportation arrangements when their original ride becomes unavailable.
+8. “Most of the time”
+    * Context: “Most of the time, it’s people in my department who are in the same off-campus as me.”
+    * Possible hidden rule: The interviewee generally prefers sharing rides with people from the same department and residential area.
+9. “It depends”
+    * Context: “It depends.”
+    * Possible hidden rule: Departure time may depend on lecture schedules, passenger availability, driver arrangements or other circumstances.
+10. “Trustworthy”
+    * Context: “They have to feel trustworthy…”
+    * Possible hidden rule: Users need confidence in another person’s identity and behaviour before agreeing to share a ride.
+11. “Safe”
+    * Context: “I have to feel safe.”
+    * Possible hidden rule: Personal safety must be considered before a passenger confirms a ride.
+12. “Quite simple”
+    * Context: “If it’s two people you divide by 2, if it’s three people, divide by 3. Quite simple.”
+    * Possible hidden rule: The interviewee expects the total transportation cost to be shared equally among passengers.
+13. “Anyhow both sides agree on”
+    * Context: “Anyhow both sides agree on.”
+    * Possible hidden rule: There should be flexibility in how drivers and passengers communicate and agree on transportation costs.
+14. “Good of a driver”
+    * Context: “Reviews from other people on how good of a driver he is.”
+    * Possible hidden rule: Passengers want access to previous reviews or feedback to assess a driver’s reliability and driving ability.
+
+These expressions should be investigated further during subsequent interviews because they may reveal additional system requirements and business rules.
+
+⸻
+
 (d) Contradictions
-Contradictions within the interview
+
+1. Contradictions Within the Interview
+
 No direct contradictions were identified in the interview. However, some responses require further clarification.
-1. The interviewee mentioned using buses, Bolt, bikes and keke, but did not clearly state which transportation options should be supported by the Nilecars application.
-2. The interviewee usually shares rides with friends and familiar people, but did not explain whether they would be comfortable sharing rides with unfamiliar verified university members.
-3. The interviewee allows the driver to suggest the meeting point, but did not explain what happens if the passenger disagrees with the suggested location.
-4. The interviewee stated that departure time depends on certain conditions but did not explain what those conditions are.
-Contradictions against earlier document findings
-The earlier project document findings are not included in the supplied interview material, so specific contradictions between the interview and those findings cannot be reliably established here.
-The points above should therefore be treated as areas requiring clarification rather than confirmed contradictions.
-(e) What I failed to ask
-The following questions could have provided more information during the interview:
-How frequently do you need shared transportation to and from the university?
-What specific destinations do you normally travel to from Nile Flyover?
-How much are you normally willing to pay for a shared ride?
-Should passengers be allowed to choose their preferred drivers?
-Should passengers be able to cancel a confirmed ride?
-What should happen when a driver cancels a ride?
-Should passengers be able to track the driver's location?
-How should the system verify students' identities?
-What should happen if a passenger arrives late at the meeting point?
-Should passengers be able to report drivers or other passengers?
-What information should be displayed on a user's profile?
-Should passengers be allowed to rate drivers after completing a trip?
-How should payments be made?
-Should passengers be able to reserve seats in advance?
-What should happen during an emergency or unexpected situation?
-(f) Everything I could NOT establish from this transcript
-The following information could not be established from the interview and must not be treated as confirmed requirements.
-The exact method of verifying students' identities.
-Whether users must register with their Nile University email addresses.
-Whether drivers must upload their driving licences.
-Whether vehicle roadworthiness must be verified.
-Whether users must provide phone numbers during registration.
-Whether the system should include live GPS tracking.
-Whether payments should be made directly through the platform.
-Whether passengers can reserve seats in advance.
-Whether the system should automatically match passengers with drivers.
-Whether users should receive notifications about ride changes.
-Whether the system should provide an emergency or SOS feature.
-Whether users should be able to rate both drivers and passengers.
-Whether users should be able to report inappropriate behaviour.
-The exact geographical areas the platform should cover.
-The maximum number of passengers allowed per vehicle.
-The exact rules for cancelling rides and handling refunds.
-The system's performance, security and availability requirements.
-These items are labelled [NOT FROM YOUR EVIDENCE] because the interviewee did not provide enough information to establish them.
-Documents to include in the project bundle
-The original interview transcript (TR-01).
-Evidence of permission to conduct the interview.
-The written confirmation sent to the interviewee within 24 hours.
-The candidate requirement list with exact quotations.
-The compressed-language analysis.
-The contradiction findings.
-The missing interview questions.
-The findings that could not be established from the transcript.
-Note: This analysis is based on the actual SH-01 interview transcript. No answers have been invented for questions the interviewee did not answer.
+
+* Transportation options: The interviewee mentioned using buses, Bolt, bikes and keke. However, the interview does not establish which transportation options should be supported by the Nilecars application.
+* Familiar passengers: The interviewee normally shares rides with friends and people from the same department. However, it is unclear whether the interviewee would be comfortable sharing rides with unfamiliar but verified university members.
+* Meeting arrangements: The interviewee allows the driver to suggest the meeting point after discussing the bill. However, the interview does not explain what happens if the passenger disagrees with the suggested meeting point.
+* Departure time: The interviewee stated that departure time depends on certain circumstances but did not explain what those circumstances are.
+
+2. Contradictions Against Earlier Document Findings
+
+The following earlier project assumptions and constraints were compared with the interview findings.
+
+A. Verified Nile University Members
+
+Earlier finding: Only verified Nile University members are allowed to use the platform.
+
+Interview finding: The interviewee prefers sharing rides with people from the same department and off-campus location.
+
+Result: No contradiction. Both findings support the importance of identifying other users before sharing rides.
+
+B. Internet Access
+
+Earlier finding: Users must have internet access to use the platform.
+
+Interview finding: The interviewee did not discuss internet access or connectivity.
+
+Result: No contradiction. The interview does not provide evidence to confirm or reject this constraint.
+
+C. Valid Vehicle Information
+
+Earlier finding: Drivers must provide valid vehicle information.
+
+Interview finding: The interviewee wants to see the vehicle plate number, colour and type before confirming a seat request.
+
+Result: No contradiction. The interview supports the importance of displaying vehicle information to passengers.
+
+D. Valid Driver’s Licence
+
+Earlier finding: Drivers must possess valid driving licences.
+
+Interview finding: The interviewee requested the driver’s profile picture and reviews about the driver’s driving ability but did not mention driving licences.
+
+Result: No contradiction. The interview does not establish whether passengers want to see the driver’s licence.
+
+E. Roadworthy Vehicles
+
+Earlier finding: Drivers must use roadworthy vehicles.
+
+Interview finding: The interviewee requested the vehicle plate number, colour and type.
+
+Result: No contradiction. The interview does not establish whether passengers want information about vehicle roadworthiness.
+
+F. Occupied Seats Cannot Be Reserved
+
+Earlier finding: Occupied seats cannot be reserved.
+
+Interview finding: The interviewee discussed the information needed before confirming a seat request.
+
+Result: No direct contradiction. The interview does not explain the system’s seat reservation rules or whether a confirmed seat can be reserved by another passenger.
+
+Overall Conclusion: No direct contradictions were established between the interview and the earlier findings. However, the interview provides additional information about passenger safety, driver reviews, vehicle identification, cost sharing and ride coordination.
+
+⸻
+
+(e) What I Failed to Ask
+
+The following questions were not asked during the interview but could have provided additional information about the requirements of the Nilecars application.
+
+1. How frequently do you need shared transportation to and from the university?
+2. What specific destinations do you normally travel to from Nile Flyover?
+3. How much are you normally willing to pay for a shared ride?
+4. Should passengers be allowed to choose their preferred drivers?
+5. Should passengers be able to cancel a confirmed ride?
+6. What should happen when a driver cancels a ride?
+7. Should passengers be able to track the driver’s location?
+8. How should the system verify students’ identities?
+9. What should happen if a passenger arrives late at the agreed meeting point?
+10. Should passengers be able to report drivers or other passengers?
+11. What information should be displayed on a user’s profile?
+12. Should passengers be allowed to rate drivers after completing a trip?
+13. How should payments be made?
+14. Should passengers be able to reserve seats in advance?
+15. What should happen during an emergency or unexpected situation?
+16. Should passengers be able to see the number of available seats before requesting a ride?
+17. Would you be comfortable sharing a ride with a student you have never met before, provided the person is verified?
+18. Should the system allow passengers and drivers to communicate before confirming a ride?
+19. How much waiting time would you consider acceptable when waiting for another passenger?
+20. Should the system allow passengers to choose their preferred pickup and drop-off locations?
+
+These questions would help clarify the interviewee’s expectations and identify additional functional and non-functional requirements.
+
+⸻
+
+(f) Everything I Could NOT Establish From This Transcript
+
+The following information could not be established from the interview because the interviewee did not provide sufficient details.
+
+1. The exact method of verifying students’ identities.
+2. Whether users must register using their Nile University email addresses.
+3. Whether drivers must upload their driving licences.
+4. Whether vehicle roadworthiness must be verified.
+5. Whether users must provide phone numbers during registration.
+6. Whether the system should include live GPS tracking.
+7. Whether payments should be made directly through the platform.
+8. Whether passengers can reserve seats in advance.
+9. Whether the system should automatically match passengers with drivers.
+10. Whether users should receive notifications about ride changes or cancellations.
+11. Whether the system should provide an emergency or SOS feature.
+12. Whether users should be able to rate both drivers and passengers.
+13. Whether users should be able to report inappropriate behaviour.
+14. The exact geographical areas the platform should cover.
+15. The maximum number of passengers allowed per vehicle.
+16. The exact rules for cancelling rides and handling refunds.
+17. The system’s performance, security and availability requirements.
+18. Whether drivers should be able to reject passenger requests.
+19. Whether passengers should be able to see other passengers’ profiles.
+20. Whether the system should support advance trip scheduling.
+21. Whether the system should calculate transportation costs automatically.
+22. Whether the system should provide alternative drivers when a ride is cancelled.
+23. Whether passengers should be able to select their preferred departure times.
+24. Whether the system should support cash and electronic payment methods.
+25. Whether users should be able to contact drivers through the application.
+
+⸻
+
+Additional List: Requirements Not Supported by the Evidence
+
+The following are possible system requirements or features that cannot be directly established from SH-01’s interview. They should not be treated as confirmed requirements.
+
+1. The system shall provide GPS tracking for drivers.
+2. The system shall automatically verify students using their university email addresses.
+3. The system shall provide an SOS emergency button.
+4. The system shall support online payment.
+5. The system shall automatically match passengers with available drivers.
+6. The system shall send notifications when rides are cancelled.
+7. The system shall allow passengers to rate other passengers.
+8. The system shall provide automatic refunds for cancelled rides.
+9. The system shall allow users to report suspicious activities.
+10. The system shall provide real-time traffic updates.
+
+These features may be investigated during subsequent interviews, but they cannot be presented as requirements confirmed by this interview.
+
+⸻
+
+Conclusion
+
+The interview with SH-01 provided useful information about the transportation experiences, expectations and concerns of a Nile University student rider.
+
+The major findings include the importance of finding familiar passengers, agreeing on meeting points, coordinating departure times, sharing transportation costs equally and ensuring personal safety.
+
+The interviewee also emphasized the importance of seeing the vehicle’s registration plate number, colour, type, driver’s profile picture and reviews before confirming a seat request.
+
+These findings will help guide the development of the Nilecars application by ensuring that the system considers the actual needs and expectations of student riders.
 
 ---
 
