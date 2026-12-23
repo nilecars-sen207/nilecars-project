@@ -105,6 +105,82 @@ Thank you for taking the time to speak with us and share your experiences. Withi
 
  ## 3. Interview Transcripts
 
+ ### Transcript TR-01 - SH-01 (Student Rider)
+ * **Date & Time:** 2026-12-18, 19:44 WAT
+ * **Platform:** Whatsapp Voice Call
+ * **Interviewer:** Godspower Ivan
+ * **Notetaker:** Jedidiah Obi-Nwankwo
+ * **Permission Given:** Yes
+ * **Linked Evidence:** Call Screenshot
+
+   **Interviewer:** Can you describe how you normally travel to and from Nile University?
+   
+   **SH-01:** I travel using the bus from my off-campus going and coming back, but I also use Bolt, bike or keke to come back as well.
+
+   **Interviewer:** What difficulties, if any, do you experience when travelling to or from the university?
+   
+   **SH-01:** I experience traffics
+
+   **Interviewer:** Tell me about any experience you have had sharing a ride with another student or staff member to and from the campus?
+
+   **SH-01:** I have to wait extra in the bus because every other persons closing time for their lectures is different.
+
+   **Interviewer:** How do you normally find someone to share a ride with?
+
+   **SH-01:** I go with my friends.
+
+   **Interviewer:** What usually happens when a ride arrangement changes or someone cancels?
+
+   **SH-01:** Personally, I find my own ride if something happens with the person I'm suppose to share with.
+
+   **Interviewer:** Which areas or landmarks do you commonly travel from when coming to the university?
+
+   **SH-01:** Nile Flyover.
+
+   **Interviewer:** How do you normally decide where to meet someone?
+
+   **SH-01:** We'll meet up where the driver said we should after we've discussed how to split the bill.
+
+   **Interviewer:** And how do you decide when to leave?
+
+   **SH-01:** It depends.
+
+   **Interviewer:** How do you currently know who the other person is before agreeing to share a ride?
+
+   **SH-01:** Most of the time, it's people in my department who are in the same off-campus as me.
+
+   **Interviewer:** What affects your confidence when deciding whether to share a ride with another student  or staff member?
+
+   **SH-01:** It's not everyone you enter the car with. They have to feel trustworthy and I have to feel safe.
+
+   **Interviewer:** How do you think the cost of a shared ride should be determined?
+
+   **SH-01:** If it's two people you divide by 2, if it's three people, divide by 3. Quite simple.
+
+   **Interviewer:** How should it be communicated before a trip?
+
+   **SH-01:** Anyhow both sides agree on.
+
+   **Interviewer:** What information do you need to see before confirming a seat request?
+
+   **SH-01:** The plate number, color and type of car, driver's profile picture and reviews from other people on how good of a driver he is.
+
+   **Interviewer:** What have I not asked you about?
+
+   **SH-01:**
+
+   ### Transcript TR-02 - SH-02 (Driver)
+   * **Date & Time:** 2026-12-19, 19:08 WAT
+   * **Platform:** Whatsapp Voice Call
+   * **Interviewer:** Jedidiah Obi-Nwankwo
+   * **Note-Taker:** Jedidiah Obi-Nwankwo
+   * **Permission Given:** Yes
+   * **Linked Evidence:** Scheduling
+
+     **Interviewer:**
+
+     **SH-02:**
+
  ---
 
  ## 4. Documents
