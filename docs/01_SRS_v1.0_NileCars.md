@@ -59,8 +59,8 @@ NileCars coordinates shared rides along fixed routes between residential distric
  
 * **Outside the system, but interacts with it:**
   * **Commuters:** Verified students and daily commuters acting as drivers offering seats or riders reserving seats.
-  * **Nile University of Nigeria administration / campus authorities:**
-  * **External communication channels:**
+  * **Nile University of Nigeria administration / campus authorities**
+  * **External communication channels**
 
  * **Outside the system and irrelevant:**
    * Commercial public transport operators' internal business operations and pricing models outside campus ride-sharing.
@@ -75,7 +75,7 @@ NileCars coordinates shared rides along fixed routes between residential distric
 #### 1.3.3 User Characteristics
 * **Verified Driver:** A student or daily commuter driving along a fixed route to/from Nile University who offers available seats, sets departure details/landmarks/cost, and manages trip availability.
 * **Verified Rider:** A student or daily commuter traveling along a fixed route to/from Nile University who searches trips by route, landmark, departure time, seat availability, and cost, and reserves a seat.
-* **Administrator / Moderator:** GAP.
+* **Administrator / Moderator:** 
 
 #### 1.3.4 Limitations
 * NileCars does not have unilateral authority over Nile University students/staff records or campus security enforcement unless formally authorized.
