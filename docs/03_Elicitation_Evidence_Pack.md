@@ -21,7 +21,7 @@
 | Stakeholder Role | Category | Wants / Needs | Fears / Risks | Unique Requirement Supplied | Reachable (YES/NO) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Undergraduate Commuter Rider | User | Affordable, predictable seat to campus | Being stranded or riding with unverified drivers | View verified driver status and remaining seats | YES |
-| Bolt Driver | Negative Stakeholder | Retain daily study passenger fares | Loss of regular campus riders to carpooling | Informs scope/conflict risks | YES |
+| Private Car Driver | User | Offset high commute/fuel expenses by sharing rides | Liability and Accidents |   | YES |
 
 #### Influence-Interest Grid & Engagement Strategy
 | Quadrant | Stakeholders | Engagement Strategy |
@@ -168,69 +168,15 @@ Thank you for taking the time to speak with us and share your experiences. Withi
 
    **SH-01:**
 
-   ### Transcript TR-02 - SH-02 (Driver)
+   ### Transcript TR-02 - SH-02 (Private Car Driver)
    * **Date & Time:** 2026-12-19, 19:08 WAT
    * **Platform:** Phone Call
-   * **Interviewer:** Jedidiah Obi-Nwankwo
-   * **Note-Taker:** Jedidiah Obi-Nwankwo
+   * **Interviewer:** 
+   * **Note-Taker:** 
    * **Permission Given:** Yes
    
 
-   **Interviewer:** Can you describe how you normally travel to and from Nile University?
    
-   **SH-02:** I usually drive in through the main gate off the Airport Road corridor, mostly when I get an alert from my app or from a student or someone around the campus. Sometimes I wait around nearby for a few minutes to see if I'll catch another request heading back into town so I don't drive out empty.
-   
-   **​Interviewer:** What difficulties, if any, do you experience when travelling to or from the university?
-   
-   **SH-02:** The biggest headache is usually the traffic buildup around the Airport Road junction and the security checks at the gate can slow things down when there's a queue.
-   
-   **​Interviewer:** Tell me about any experience you have had sharing a ride with another student or staff member to or from campus.
-   
-   **SH-02:** I mostly do individual trips, but sometimes a student will book a ride for themselves and ask if a friend going the same way can hop in and split the fare on their side. It's usually smooth as long as both of them are ready at the same spot and the extra stop is clearly updated on the app so the pricing stays fair.
-   
-   ​**Interviewer:** How do passengers normally find you when you offer rides?
-   
-   **SH-02:** Almost all of them find me directly through the Bolt app. Once in a while, a regular student I've driven before might ask for my phone number to call me for a future trip, especially if they're worried about finding a driver early in the morning, though I prefer keeping things on the app when possible.
-   
-   **​Interviewer:** What usually happens when a ride arrangement changes or someone cancels?
-   
-   **SH-02:** If they cancel on the app while I'm still far away, I just move on to the next request. It's more frustrating when I've already driven halfway or I'm waiting at the gate and they suddenly cancel—that wastes fuel and time. When a destination changes mid-trip, I just ask them to update it in the app so the fare adjusts automatically.
-   
-   **​Interviewer:** Which areas or landmarks do you commonly travel from when coming to the university?
-   
-   **SH-02:** Most of the requests coming to Nile University start from places like Wuse 2, Gwarinpa, Jabi, Utako, Maitama, or around Lugbe and the Airport Road axis. Jabi Lake Mall and Utako Park are also very common pickup points.
-   
-   **Interviewer:** How do you normally decide where to meet someone?
-   
-   **SH-02:** I usually stick to whatever exact pin they drop on the app, or I ask them to wait at a clear landmark—like the main gate, a specific hostel entrance, or a well-known junction—so I'm not driving in circles looking for them.
-   
-   ​**Interviewer:** And how do you decide when to leave?
-   
-   **SH-02:** On the app, I head out as soon as I accept the ride. Once I arrive at the pickup spot, the app starts a timer, and I usually wait around five to ten minutes while calling or messaging them. If they still don't show up or pick up their phone, I cancel and move on.
-   
-   **​Interviewer:** How do you currently know who the other person is before agreeing to share a ride?
-   
-   **SH-02:** I only see what the app shows me before I accept—their first name, their passenger rating, and sometimes a pickup note. I don't really know anything else until I pull up and confirm their name before they get in the car.
-   
-   ​**Interviewer:** What affects your confidence when deciding whether to share a ride with another student or staff member?
-   
-   **SH-02:** Passenger rating makes a big difference, honestly. Also, if they answer their phone quickly, communicate clearly about where they are standing, and the pickup location is a safe, well-lit spot. With university students, I also feel better when they're respectful and don't try to squeeze too many people into the car.
-   
-   **​Interviewer:** How do you think the cost of a shared ride should be determined?
-   
-   **SH-02:** It should be according to the total distance, the current traffic, and fuel costs, as long as the total covers the driver's time and any extra stops along the way.
-   
-   **​Interviewer:** How should it be communicated before a trip?
-   
-   **SH-02:** Everyone should see the exact estimated fare upfront before confirming the ride, and if there's any extra charge for waiting or adding another stop, that should be known so there's no argument at the end of the trip.
-   
-   **​Interviewer:** How do you manage available seats, and what do you need to know about a passenger before accepting them?
-   
-   **SH-02:** My car takes up to four passengers comfortably—three in the back and one in front. Before accepting, I need to know the exact pickup and drop-off points, how many people are coming, and if they have heavy luggage that needs the boot.
-   
-   **​Interviewer:** What have I not asked you about?
-   
-   **SH-02:** Network issues. Sometimes around Nile, the mobile network is bad, which makes it hard to end the trip or confirm transfer.
 
  ---
 
