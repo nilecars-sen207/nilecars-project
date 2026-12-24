@@ -186,7 +186,7 @@ Thank you for taking the time to speak with us and share your experiences. Withi
    
    **​Interviewer:** Tell me about any experience you have had sharing a ride with another student or staff member to or from campus.
    
-   **SH-02:** I mostly do individual trips through the app, not formal carpooling, but sometimes a student will book a ride for themselves and ask if a friend going the same way can hop in and split the fare on their side. It's usually smooth as long as both of them are ready at the same spot and the extra stop is clearly updated on the app so the pricing stays fair.
+   **SH-02:** I mostly do individual trips, but sometimes a student will book a ride for themselves and ask if a friend going the same way can hop in and split the fare on their side. It's usually smooth as long as both of them are ready at the same spot and the extra stop is clearly updated on the app so the pricing stays fair.
    
    ​**Interviewer:** How do passengers normally find you when you offer rides?
    
