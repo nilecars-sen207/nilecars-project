@@ -2539,14 +2539,116 @@ These findings will help guide the development of the Nilecars application by en
 ---
 
 ## Prompt #08
-* **Date & Time:**
-* **Stage & Role:**
-* **Group Member:**
-* **AI Tool Used:**
+* **Date & Time:** 2026-12-24, 1:36 PM
+* **Stage & Role:** Stage 8, Specification Editor
+* **Group Member:** Fortune Denis-Egbe
+* **AI Tool Used:** ChatGPT
 * **Status:**
 
 **Prompt Issued:**
->
+>Here is my complete set of candidate requirements from all sources: 
+
+The following candidate requirements were identified from the interview conducted with SH-01. Each requirement is supported by an exact statement from the interviewee.
+
+**CR-01:** Support different transportation options.
+  * Exact words: “I travel using the bus from my off-campus going and coming back, but I also use Bolt, bike or keke to come back as well.”
+  * Classification: Implied.
+  * Explanation: The interviewee uses different means of transportation, suggesting that different commuting preferences should be considered.
+
+**CR-02:** Help users manage traffic-related travel difficulties.
+  * Exact words: “I experience traffics.”
+  * Classification: Inferred.
+  * Explanation: Traffic is one of the difficulties experienced by the interviewee. The system could consider ways of helping users coordinate their
+    journeys.
+
+**CR-03:** Allow users to coordinate departure times with other passengers.
+  * Exact words: “I have to wait extra in the bus because every other persons closing time for their lectures is different.”
+  * Classification: Implied.
+  * Explanation: Different lecture closing times affect passengers’ ability to travel together. The system should consider flexible departure
+    arrangements.
+
+**CR-04:** Allow students to find and share rides with friends or familiar people.
+  * Exact words: “I go with my friends.”
+  * Classification: Explicitly stated.
+  * Explanation: The interviewee normally finds people to share rides with through existing friendships.
+
+**CR-05:** Provide a way to handle ride cancellations or unexpected changes.
+  * Exact words: “Personally, I find my own ride if something happens with the person I’m suppose to share with.”
+  * Classification: Implied.
+  * Explanation: Passengers may need alternative transportation arrangements when a planned ride becomes unavailable.
+
+**CR-06:** Allow users to identify pickup locations using landmarks.
+  * Exact words: “Nile Flyover.”
+  * Classification: Explicitly stated.
+  * Explanation: The interviewee identifies Nile Flyover as a commonly used travel landmark.
+
+**CR-07:** Allow passengers and drivers to agree on meeting points.
+  * Exact words: “We’ll meet up where the driver said we should after we’ve discussed how to split the bill.”
+  * Classification: Explicitly stated.
+  * Explanation: Passengers and drivers should be able to communicate and agree on suitable meeting points before a journey.
+
+**CR-08:** Allow flexible departure arrangements.
+  * Exact words: “It depends.”
+  * Classification: Implied.
+  * Explanation: Departure times may depend on different circumstances, although the exact conditions were not established.
+
+**CR-09:** Allow users to identify other passengers before sharing a ride.
+  * Exact words: “Most of the time, it’s people in my department who are in the same off-campus as me.”
+  * Classification: Implied.
+  * Explanation: The interviewee prefers sharing rides with familiar people from the same department and residential area.
+
+**CR-10:** Provide information that helps users establish trust and safety before sharing rides.
+  * Exact words: “It’s not everyone you enter the car with. They have to feel trustworthy and I have to feel safe.”
+  * Classification: Explicitly stated.
+  * Explanation: Trust and personal safety are important considerations when choosing someone to share a ride with.
+
+**CR-11:** Calculate shared transportation costs based on the number of passengers.
+  * Exact words: “If it’s two people you divide by 2, if it’s three people, divide by 3. Quite simple.”
+  * Classification: Explicitly stated.
+  * Explanation: The interviewee expects the total transportation cost to be divided equally among passengers.
+
+**CR-12:** Allow passengers and drivers to agree on how transportation costs are communicated.
+  * Exact words: “Anyhow both sides agree on.”
+  * Classification: Explicitly stated.
+  * Explanation: The method of communicating transportation costs should be acceptable to both parties.
+
+**CR-13:** Display the vehicle registration plate number before confirming a seat request.
+  * Exact words: “The plate number.”
+  * Classification: Explicitly stated.
+  * Explanation: Passengers want to see the vehicle’s registration plate number before accepting a ride.
+
+**CR-14:** Display the vehicle colour before confirming a seat request.
+  * Exact words: “color.”
+  * Classification: Explicitly stated.
+  * Explanation: Passengers want to know the colour of the vehicle they will be travelling in.
+
+**CR-15:** Display the vehicle type before confirming a seat request.
+  * Exact words: “type of car.”
+  * Classification: Explicitly stated.
+  * Explanation: Passengers want to know the type of vehicle being used for the journey.
+
+**CR-16:** Display the driver’s profile picture before confirming a seat request.
+  * Exact words: “driver’s profile picture.”
+  * Classification: Explicitly stated.
+  * Explanation: Passengers want to see the driver’s photograph before agreeing to share a ride.
+
+**CR-17:** Display reviews about the driver’s driving quality.
+  * Exact words: “reviews from other people on how good of a driver he is.”
+  * Classification: Explicitly stated.
+  * Explanation: Passengers want to read reviews from other users to assess the driver’s driving ability and reliability.
+
+
+**(a) Classify each as:** functional requirement, quality (non-functional)requirement, constraint, business rule, design decision, or not a
+requirement at all. State the rule that decides each classification.
+
+(b) Find every conflict. For each, say whether it is a conflict of fact, of priority, or of values, and state who must resolve it — I cannot resolve a conflict of values myself.
+
+(c) Find every duplicate, and every statement that is really two requirements.
+
+(d) Prioritise with MoSCoW, then tell me which of those prioritisation decisions are not mine to make.
+
+(e) List every requirement with no identifiable stakeholder behind it.
+
 
 **AI Response:**
 >
@@ -2554,30 +2656,31 @@ These findings will help guide the development of the Nilecars application by en
 ---
 
 ## Prompt #09
-* **Date & Time:**
-* **Stage & Role:**
+* **Date & Time:** 
+* **Stage & Role:** 
 * **Group Member:**
-* **AI Tool Used:**
+* **AI Tool Used:** 
 * **Status:**
 
+
 **Prompt Issued:**
->
+>*
 
 **AI Response:**
 >
 
+
 ---
 
 ## Prompt #10
-* **Date & Time:**
-* **Stage & Role:**
-* **Group Member:**
-* **AI Tool Used:**
+* **Date & Time:** 2026-12-24, 2:58 PM
+* **Stage & Role:** Stage 8, Specification Editor
+* **Group Member:** Fortune Denis-Egbe
+* **AI Tool Used:** ChatGPT
 * **Status:**
 
 **Prompt Issued:**
 >
-
 **AI Response:**
 >
 
