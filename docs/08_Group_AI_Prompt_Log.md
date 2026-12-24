@@ -2651,7 +2651,258 @@ requirement at all. State the rule that decides each classification.
 
 
 **AI Response:**
->
+>|Your candidate requirements contain useful stakeholder evidence, but several are not yet valid requirements, and some need clarification before they can be approved. The important distinction is between what the interviewee experienced, what the interviewee actually needs, and what the proposed system should do.
+
+I would assess them as follows.
+
+**(a) Classification of each candidate requirement**
+
+The following rules determine the classification:
+
+| Classification | Decision rule |
+|----------------|---------------|
+| Functional requirement (FR) | Describes a service, action or behaviour the system must provide. |
+| Quality / non-functional requirement (NFR) | Describes how well the system must perform or a quality it must possess, such as safety, usability or reliability. |
+| Constraint | Restricts the solution through an external condition, standard, law, technology or organisational limitation. |
+| Business rule | Defines a policy, calculation or condition governing the business process. |
+| Design decision | Specifies how the system will be implemented or the particular solution chosen. |
+| Not a requirement |	Describes an experience, observation, assumption or vague statement without establishing a verifiable system need. |
+
+**Individual classifications**
+
+| ID |	Classification	| Reason |
+|----|------------------|--------|
+| CR-01	| Functional requirement	| Supporting different transportation options describes a system capability. |
+| CR-02	| Not a requirement (as written) | Experiencing traffic describes a problem, not a specific system behaviour. |
+| CR-03	| Functional requirement	| Coordinating departure times describes something the system should enable. |
+| CR-04	| Functional requirement	| Finding and sharing rides with friends requires system functionality. |
+| CR-05	| Functional requirement	| Providing alternative ride arrangements is a system capability. |
+| CR-06	| Not a requirement (as written)	| Naming Nile Flyover identifies a landmark but does not establish a system need. |
+| CR-07	| Functional requirement	| Agreeing on meeting points describes a system-supported interaction. |
+| CR-08	| Not a requirement	| """It depends"" is too vague to establish a system requirement." |
+| CR-09	| Functional requirement	| Identifying passengers by department and residential area requires matching functionality. |
+| CR-10	| Quality requirement (NFR), with an associated FR	| Trust and safety are quality concerns, although displaying trust information is a functional capability. |
+| CR-11	| Business rule |	Equal division of transportation costs establishes a calculation rule. |
+| CR-12	| Not a requirement (as written)	| The statement does not clearly establish what the system must do. |
+| CR-13	| Functional requirement |	Displaying vehicle registration details is a system capability. |
+| CR-14	| Functional requirement |	Displaying vehicle colour is a system capability. |
+| CR-15	| Functional requirement |	Displaying vehicle type is a system capability. |
+| CR-16	| Functional requirement |	Displaying a driver's profile photograph is a system capability. |
+| CR-17	| Functional requirement |	Displaying driver reviews is a system capability. |
+
+**Important observations:**
+ * CR-10 should eventually be decomposed into a functional requirement for displaying trust information and measurable safety/security requirements.
+ * CR-11 contains a business rule: the total fare is divided equally among passengers. The system functionality that implements the rule would be a separate functional requirement.
+ * CR-02, CR-06, CR-08 and CR-12 require further stakeholder clarification rather than being accepted as approved requirements.
+
+There are no clearly evidenced constraints or specific implementation design decisions in this set.
+
+**(b) Conflicts**
+A conflict occurs when two or more requirements cannot be satisfied together, or when stakeholders disagree about what the system should achieve.
+
+There are three relevant types:
+ * Conflict of fact: Stakeholders disagree about factual information or what is actually happening.
+ * Conflict of priority: Stakeholders disagree about which requirements should receive greater importance or resources.
+ * Conflict of values: Stakeholders have incompatible beliefs, interests, preferences or expectations.
+
+**Identified potential conflicts**
+
+| Requirements | Possible conflict |	Type |	Who should resolve it? |
+|--------------|-------------------|-------|-------------------------|
+| CR-03 and CR-08 |	Both concern departure arrangements, but the exact conditions affecting departure times are unclear. |	No established conflict; clarification needed. | SH-01 and the requirements analyst. |
+| CR-04 and CR-10 |	Sharing with friends may differ from accepting only people considered trustworthy and safe. |	Potential conflict of values, not established. |	SH-01 and other affected passengers. |
+| CR-09 and CR-10 |	Matching by department and residential area may not guarantee that passengers consider one another trustworthy. |	Potential conflict of values, not established. |	Passengers and the product owner. |
+| CR-11 and CR-12 |	Equal cost splitting might differ from another arrangement mutually accepted by passengers and drivers. |	Potential conflict of values, if CR-12 refers to cost-sharing arrangements. |	Passengers, drivers and the product owner. |
+
+**Are there confirmed conflicts?**
+
+No. The interview evidence does not establish an actual disagreement between stakeholders.
+
+It would be incorrect to report these potential tensions as confirmed conflicts.
+
+The analyst should investigate them through follow-up interviews. Conflicts of values must be resolved by the stakeholders whose interests and values are affected, not independently by the requirements analyst.
+
+**(c) Duplicates and requirements that need decomposition**
+
+1. Potential duplicates and overlapping requirements
+
+| Requirements |	Observation |	Recommended action |
+|--------------|--------------|--------------------|
+| CR-03 and CR-08 |	Both concern departure-time flexibility. |	Combine after clarification.
+| CR-04 and CR-09 |	Both concern identifying people with whom to share rides. |	Consider combining into a broader ride-matching requirement. |
+| CR-10 and CR-16 |	Both contribute to passenger confidence and trust. |	Keep separate because one concerns trust/safety and the other specifically concerns a photograph. |
+|CR-10 and CR-17 |	Both contribute to assessing driver trustworthiness. |	Keep separate because reviews are a distinct capability. |
+| CR-13, CR-14 and CR-15 |	All concern displaying vehicle information. |	Group under one parent requirement and retain separate child requirements. |
+
+These are mainly overlaps or related requirements, rather than exact duplicates.
+
+2. Requirements that should be decomposed
+**CR-01: Support different transportation options.**
+
+This could be separated into:
+ * Support bus transportation.
+ * Support Bolt transportation.
+ * Support motorcycle transportation.
+ * Support tricycle (keke) transportation.
+
+However, the interview does not establish that the proposed ride-sharing system must support all these options. Confirm the intended scope first.
+
+**CR-07: Agree on meeting points.**
+
+This could be decomposed into:
+ * Allow passengers to propose meeting points.
+ * Allow drivers to communicate proposed meeting points.
+ * Allow both parties to confirm an agreed meeting point.
+
+**CR-10: Trust and safety.**
+
+This could be decomposed into:
+ * Display relevant driver identity information.
+ * Provide access to driver reviews.
+ * Provide appropriate information for passengers to assess ride safety.
+
+**CR-11: Calculate shared transportation costs.**
+
+This could be decomposed into:
+ * Record the total transportation cost.
+ * Record the number of passengers sharing the journey.
+ * Calculate each passenger's equal share.
+ * Display each passenger's contribution.
+
+**CR-13 to CR-15: Vehicle information.**
+
+These should be grouped under a parent requirement:
+
+The system shall display the vehicle's identifying information before a passenger confirms a ride.
+
+Child requirements:
+ * Display vehicle registration number.
+ * Display vehicle colour.
+ * Display vehicle type.
+
+**CR-17: Driver reviews.**
+
+Potential decomposition:
+ * Allow passengers to view driver reviews.
+ * Display information about the driver's driving quality.
+
+Whether users should also be able to submit reviews needs separate stakeholder confirmation.
+
+**(d) MoSCoW prioritisation**
+MoSCoW means:
+ * Must have: Essential for the system to achieve its core objectives.
+ * Should have: Important but the system can operate without it temporarily.
+ * Could have: Desirable additional functionality.
+ * Won't have (this time): Not included in the current release.
+
+The following is a provisional prioritisation based on the interview evidence, not an approved stakeholder decision.
+
+| ID |	Requirement |	Priority |	Reason |
+|----|--------------|----------|---------|
+| CR-01 |	Different transportation options |	Should |	Supports flexibility but may extend system scope. |
+| CR-02	| Traffic-related assistance |	Could |	Useful, but the required functionality is unclear. |
+| CR-03 |	Coordinate departure times |	Should |	Addresses a specific commuting difficulty. |
+| CR-04 |	Find and share rides with friends |	Must |	Central to the proposed ride-sharing service. |
+| CR-05 |	Handle ride cancellations |	Must |	Important for service reliability and continuity. |
+| CR-06 |	Identify pickup locations using landmarks |	Could |	Potentially useful for locating passengers. |
+| CR-07 |	Agree on meeting points |	Must |	Necessary for coordinating shared journeys. |
+| CR-08 |	Flexible departure arrangements |	Should |	Relevant, but needs clarification. |
+| CR-09 |	Identify passengers by department and residence |	Should |	Supports relevant passenger matching. |
+| CR-10 |	Trust and safety information |	Must |	Essential consideration for a passenger-sharing service. |
+| CR-11 |	Equal cost calculation |	Must |	Supports the identified fare-sharing arrangement. |
+| CR-12 |	Agree on cost communication |	Could |	The actual system need remains unclear. |
+| CR-13 |	Display vehicle registration number |	Must |	Important for identifying the vehicle. |
+| CR-14 |	Display vehicle colour |	Should |	Helps passengers recognise their vehicle. |
+| CR-15 |	Display vehicle type |	Should |	Helps passengers identify their intended vehicle. |
+| CR-16 |	Display driver's profile picture |	Must |	Supports driver identification. |
+| CR-17 |	Display driver reviews |	Should |	Helps passengers assess driver reliability. |
+
+No requirement has been assigned Won't Have because there is insufficient evidence that any particular capability should be excluded from the project.
+
+**Which prioritisation decisions are not yours to make?**
+This is an important distinction in requirements engineering.
+
+As the requirements analyst, you can:
+ * Recommend priorities.
+ * Explain the implications of each priority.
+ * Identify dependencies.
+ * Highlight safety concerns.
+ * Facilitate prioritisation discussions.
+
+However, you should not independently make final decisions about:
+
+1. **Business priorities:** The product owner, project sponsor or authorised business representative should decide what delivers the greatest business value.
+
+2. **Budget and resource priorities:** The project sponsor or project manager should determine what can realistically be funded and delivered.
+
+3. **Stakeholder preference conflicts:** The affected stakeholders must negotiate and agree on competing expectations.
+
+4. **Safety priorities:** Relevant safety and security stakeholders must validate the necessary protections.
+
+5. **Release scope:** The authorised product owner or project decision-maker must approve what is included in each release.
+
+Your MoSCoW table should therefore be presented as a recommendation awaiting stakeholder validation.
+
+**(e) Requirements with no identifiable stakeholder behind them**
+
+This question is about traceability.
+
+A requirement should have an identifiable source or stakeholder who needs the functionality.
+
+SH-01 is the identifiable interview source, but being mentioned during an interview does not automatically mean that every proposed system requirement is genuinely requested by that person.
+
+I would flag the following:
+
+| ID |	Requirement |	Why no clear stakeholder need is established |
+|----|--------------|----------------------------------------------|
+| CR-02 |	Traffic-related travel assistance |	SH-01 mentions experiencing traffic but does not explicitly request a traffic-management feature. |
+| CR-06 |	Landmark-based pickup identification |	Nile Flyover is mentioned, but the interview does not establish a requirement for landmark-based identification. |
+| CR-08 |	Flexible departure arrangements |	"""It depends"" does not identify a specific need or the stakeholder's expected functionality." |
+| CR-12 |	Agreement on cost communication	 |The statement does not establish exactly what communication feature is required. |
+
+These four should be marked stakeholder attribution/validation required.
+
+There are also wider stakeholder gaps:
+ * Drivers have not been interviewed.
+ * Other passengers have not been interviewed.
+ * The university or accommodation representatives have not been interviewed.
+ * The organisation responsible for operating the system has not been identified in this evidence.
+
+Consequently, you cannot assume that SH-01's preferences represent all users.
+
+## Final assessment
+### Summary of the analysis
+<table>
+  <tr>
+    <td width="300">
+      <h1>17</h1>
+      Candidate requirements assessed
+    </td>
+    <td width="300">
+      <h1>13</h1>
+      Classified as FR or NFR/business rule
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h1>4</h1>
+      Not requirements as written
+    </td>
+    <td>
+      <h1>0</h1>
+      Confirmed conflicts
+    </td>
+  </tr>
+</table>
+
+ * Potential overlaps identified.
+ * Several requirements need decomposition.
+ * MoSCoW priorities are provisional.
+ * Four requirements need stakeholder validation.
+
+**My most important recommendation:** Do not treat all 17 candidate requirements as approved system requirements. Maintain the original interview statements as evidence, distinguish stakeholder needs from analyst interpretations, and obtain stakeholder confirmation before baselining the requirements.
+
+This will make your requirements analysis more defensible academically and professionally.
 
 ---
 
