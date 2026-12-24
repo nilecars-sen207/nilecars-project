@@ -2540,27 +2540,10 @@ These findings will help guide the development of the Nilecars application by en
 
 ## Prompt #08
 * **Date & Time:** 2026-12-23, 5:33 PM
-* **Stage & Role:** Stage 6, Domain & Documents Analyst
-* **Group Member:** Godspower Ivan
+* **Stage & Role:** Stage 6, 
+* **Group Member:** 
 * **AI Tool Used:** ChatGpt
 
-**Prompt Issued:** 
-Here is the transcript of my interview with a driver:
-
-
-
-
-
-Work ONLY from this transcript.
-(a) Extract every candidate requirement. For each one, quote the exact words it came from. 
-(b) Mark each as explicitly stated, implied, or inferred by you. 
-(c) List every place the interviewee used compressed language — "usually", "we just", "obviously", "normally", "it depends" — and tell me what rule might be hiding behind each. 
-(d) List the contradictions, within this interview and against the document findings I gave you earlier. 
-(e) List what I failed to ask. 
-(f) List everything you could NOT establish from this transcript. Any requirement you cannot quote a source for must be labelled [NOT FROM YOUR EVIDENCE] and placed in a separate list at the end. 
-
-
-**AI Response:**
 
 
 
