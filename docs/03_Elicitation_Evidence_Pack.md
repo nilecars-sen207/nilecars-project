@@ -34,8 +34,8 @@
 #### Named List of Stakeholders Selected for Interview
 | Interview ID | Real Name | Role (Category) | Confirmed Access Method | Target Interview Date |
 | :--- | :--- | :--- | :--- | :--- |
-| INT-01 |    | Student Rider (User) |     | 2026-12-18 |
-| INT-02 |    | Student Driver |    | 2026-12-19 |
+| INT-01 |    | Student Rider (User) | Whatsapp voice call | 2026-12-18 |
+| INT-02 |    | Student Driver | Phone call | 2026-12-19 |
 
 ### 1.3 Methods
 * **Interviews (Semi-structured)**
