@@ -247,15 +247,11 @@ Thank you for taking the time to speak with us and share your experiences. Withi
 | Vehicle Parking Permit Status | DOC-02 | Confirms whether a car is cleared for campus entry |
 
  ---
- 
- ## 5. Observation Notes
+
+ ## 5. Photographed Documents
 
  ---
 
- ## 6. Photographed Documents
-
- ---
-
- ## 7. Evidence Index for Traceability
+ ## 6. Evidence Index for Traceability
 
  ---
