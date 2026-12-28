@@ -2542,7 +2542,10 @@ These findings will help guide the development of the Nilecars application by en
 * **Date & Time:** 2026-12-23, 5:33 PM
 * **Stage & Role:** Stage 6, 
 * **Group Member:** 
-* **AI Tool Used:** ChatGpt
+* **AI Tool Used:** ChatGPT
+
+**Prompt Issued:**
+
 
 
 
