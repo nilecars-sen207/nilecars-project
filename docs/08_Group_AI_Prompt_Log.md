@@ -2545,11 +2545,31 @@ These findings will help guide the development of the Nilecars application by en
 * **AI Tool Used:** ChatGPT
 
 **Prompt Issued:**
+Here is the transcript of my interview with student driver:
 
 
 
 
 
+
+
+Work ONLY from this transcript.
+
+(a) Extract every candidate requirement. For each one, quote the exact words it came from.
+
+(b) Mark each as explicitly stated, implied, or inferred by you.
+
+(c) List every place the interviewee used compressed language — “usually”, “we just”, “obviously”, “normally”, “it depends” — and tell me what rule might be hiding behind each.
+
+(d) List the contradictions, within this interview and against the document findings I gave you earlier.
+
+(e) List what I failed to ask.
+
+(f) List everything you could NOT establish from this transcript.
+
+Any requirement you cannot quote a source for must be labelled [NOT FROM YOUR EVIDENCE] and placed in a separate list at the end.
+
+**AI Response:**
 
 ## Prompt #09
 * **Date & Time:** 2026-12-24, 1:36 PM
