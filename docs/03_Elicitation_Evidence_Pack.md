@@ -171,12 +171,58 @@ Thank you for taking the time to speak with us and share your experiences. Withi
    ### Transcript TR-02 - SH-02 (Private Car Driver)
    * **Date & Time:** 2026-12-19, 19:08 WAT
    * **Platform:** Phone Call
-   * **Interviewer:** 
-   * **Note-Taker:** 
+   * **Interviewer:** Ndiokwelu Chukwuebuka
+   * **Note-Taker:** Ndiokwelu Chukwuebuka
    * **Permission Given:** Yes
-   
 
-   
+     **Interviewer:** Can you describe how you normally travel to and from Nile University?
+     
+**SH_02:** I drive my own car to and from campus almost every weekday. Depending on my lecture schedule, I usually leave home early in the morning and head back late in the afternoon or early evening once my last class is done.
+
+​**Interviewer:** What difficulties, if any, do you experience when travelling to or from the university?
+
+**SH_02:** Traffic congestion around major junctions is horrible and fuel costs have also gone up quite a bit, so driving these days is expensive.
+
+​**Interviewer:** Tell me about any experience you have had sharing a ride with another student or staff member to or from campus.
+
+**SH_02:** Most of the time, I go out with a few friends from campus to different places, its nice.
+
+​**Interviewer:** How do passengers normally find you when you offer rides?
+
+**SH_02:** I usually just send messages letting people know what time I’m leaving and where I'm going, and anyone interested replies.
+
+​**Interviewer:** What usually happens when a ride arrangement changes or someone cancels?
+
+**SH_02:** I'll just leave on my own.
+
+​**Interviewer:** Which areas or landmarks do you commonly travel from when coming to the university?
+
+**SH_02:** I usually drive in from Maitama straight down
+
+​**Interviewer:** How do you normally decide where to meet someone? (Follow-up: And how do you decide when to leave?)
+
+**SH_02:** They send texts of where they are and then I meet them. Whenever I'm bored.
+
+​**Interviewer:** How do you currently know who the other person is before agreeing to share a ride?
+
+**SH_02:** I only take people I already know from class, my friends or friends of my close friends.
+
+​**Interviewer:** What affects your confidence when deciding whether to share a ride with another student or staff member?
+
+**SH_02:** Nothing does, honestly.
+
+​**Interviewer:** How do you think the cost of a shared ride should be determined? (Follow-up: How should it be communicated before a trip?)
+
+**SH_02:** I usually give free rides because they're my friends but if I were to charge, it would be based on distance of the place from where my car currently is at that time. We would agree before I start driving.
+
+​**Interviewer:** How do you manage available seats, and what do you need to know about a passenger before accepting them?
+
+**SH_02:** I go with my friends or alone if no one asks. I don't accept those I don't have connections with.
+
+​**Interviewer:** What have I not asked you about?
+
+**SH_02:** I don't know, you're the one doing the interview, I think that's all.
+  
 
  ---
 
