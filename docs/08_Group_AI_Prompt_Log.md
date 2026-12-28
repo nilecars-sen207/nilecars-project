@@ -2897,109 +2897,176 @@ The major findings include the driver’s weekday commute from Maitama tied to l
 ---
 
 ## Prompt #09
-* **Date & Time:** 2026-12-24, 1:36 PM
+* **Date & Time:** 2026-12-28, 1:06 PM
 * **Stage & Role:** Stage 8, Specification Editor
 * **Group Member:** Fortune Denis-Egbe
 * **AI Tool Used:** ChatGPT
 * **Status:**
 
 **Prompt Issued:**
->Here is my complete set of candidate requirements from all sources: 
+Here is my complete set of candidate requirements from all sources: 
+
+(Matric / Staff ID Number	(DOC-03)	- Used to verify university affiliation.
+
+Lecture Block Start/End Time	(DOC-01) - Informs peak morning/evening commute windows.
+
+Vehicle Parking Permit Status	 (DOC-02) - 	Confirms whether a car is cleared for campus entry.
 
 The following candidate requirements were identified from the interview conducted with SH-01. Each requirement is supported by an exact statement from the interviewee.
 
-**CR-01:** Support different transportation options.
-  * Exact words: “I travel using the bus from my off-campus going and coming back, but I also use Bolt, bike or keke to come back as well.”
-  * Classification: Implied.
-  * Explanation: The interviewee uses different means of transportation, suggesting that different commuting preferences should be considered.
+CR-01: Support different transportation options.
 
-**CR-02:** Help users manage traffic-related travel difficulties.
-  * Exact words: “I experience traffics.”
-  * Classification: Inferred.
-  * Explanation: Traffic is one of the difficulties experienced by the interviewee. The system could consider ways of helping users coordinate their
-    journeys.
+Exact words: “I travel using the bus from my off-campus going and coming back, but I also use Bolt, bike or keke to come back as well.”
+Classification: Implied.
+Explanation: The interviewee uses different means of transportation, suggesting that different commuting preferences should be considered.
+CR-02: Help users manage traffic-related travel difficulties.
 
-**CR-03:** Allow users to coordinate departure times with other passengers.
-  * Exact words: “I have to wait extra in the bus because every other persons closing time for their lectures is different.”
-  * Classification: Implied.
-  * Explanation: Different lecture closing times affect passengers’ ability to travel together. The system should consider flexible departure
-    arrangements.
+Exact words: “I experience traffics.”
+Classification: Inferred.
+Explanation: Traffic is one of the difficulties experienced by the interviewee. The system could consider ways of helping users coordinate their journeys.
+CR-03: Allow users to coordinate departure times with other passengers.
 
-**CR-04:** Allow students to find and share rides with friends or familiar people.
-  * Exact words: “I go with my friends.”
-  * Classification: Explicitly stated.
-  * Explanation: The interviewee normally finds people to share rides with through existing friendships.
+Exact words: “I have to wait extra in the bus because every other persons closing time for their lectures is different.”
+Classification: Implied.
+Explanation: Different lecture closing times affect passengers’ ability to travel together. The system should consider flexible departure arrangements.
+CR-04: Allow students to find and share rides with friends or familiar people.
 
-**CR-05:** Provide a way to handle ride cancellations or unexpected changes.
-  * Exact words: “Personally, I find my own ride if something happens with the person I’m suppose to share with.”
-  * Classification: Implied.
-  * Explanation: Passengers may need alternative transportation arrangements when a planned ride becomes unavailable.
+Exact words: “I go with my friends.”
+Classification: Explicitly stated.
+Explanation: The interviewee normally finds people to share rides with through existing friendships.
+CR-05: Provide a way to handle ride cancellations or unexpected changes.
 
-**CR-06:** Allow users to identify pickup locations using landmarks.
-  * Exact words: “Nile Flyover.”
-  * Classification: Explicitly stated.
-  * Explanation: The interviewee identifies Nile Flyover as a commonly used travel landmark.
+Exact words: “Personally, I find my own ride if something happens with the person I’m suppose to share with.”
+Classification: Implied.
+Explanation: Passengers may need alternative transportation arrangements when a planned ride becomes unavailable.
+CR-06: Allow users to identify pickup locations using landmarks.
 
-**CR-07:** Allow passengers and drivers to agree on meeting points.
-  * Exact words: “We’ll meet up where the driver said we should after we’ve discussed how to split the bill.”
-  * Classification: Explicitly stated.
-  * Explanation: Passengers and drivers should be able to communicate and agree on suitable meeting points before a journey.
+Exact words: “Nile Flyover.”
+Classification: Explicitly stated.
+Explanation: The interviewee identifies Nile Flyover as a commonly used travel landmark.
+CR-07: Allow passengers and drivers to agree on meeting points.
 
-**CR-08:** Allow flexible departure arrangements.
-  * Exact words: “It depends.”
-  * Classification: Implied.
-  * Explanation: Departure times may depend on different circumstances, although the exact conditions were not established.
+Exact words: “We’ll meet up where the driver said we should after we’ve discussed how to split the bill.”
+Classification: Explicitly stated.
+Explanation: Passengers and drivers should be able to communicate and agree on suitable meeting points before a journey.
+CR-08: Allow flexible departure arrangements.
 
-**CR-09:** Allow users to identify other passengers before sharing a ride.
-  * Exact words: “Most of the time, it’s people in my department who are in the same off-campus as me.”
-  * Classification: Implied.
-  * Explanation: The interviewee prefers sharing rides with familiar people from the same department and residential area.
+Exact words: “It depends.”
+Classification: Implied.
+Explanation: Departure times may depend on different circumstances, although the exact conditions were not established.
+CR-09: Allow users to identify other passengers before sharing a ride.
 
-**CR-10:** Provide information that helps users establish trust and safety before sharing rides.
-  * Exact words: “It’s not everyone you enter the car with. They have to feel trustworthy and I have to feel safe.”
-  * Classification: Explicitly stated.
-  * Explanation: Trust and personal safety are important considerations when choosing someone to share a ride with.
+Exact words: “Most of the time, it’s people in my department who are in the same off-campus as me.”
+Classification: Implied.
+Explanation: The interviewee prefers sharing rides with familiar people from the same department and residential area.
+CR-10: Provide information that helps users establish trust and safety before sharing rides.
 
-**CR-11:** Calculate shared transportation costs based on the number of passengers.
-  * Exact words: “If it’s two people you divide by 2, if it’s three people, divide by 3. Quite simple.”
-  * Classification: Explicitly stated.
-  * Explanation: The interviewee expects the total transportation cost to be divided equally among passengers.
+Exact words: “It’s not everyone you enter the car with. They have to feel trustworthy and I have to feel safe.”
+Classification: Explicitly stated.
+Explanation: Trust and personal safety are important considerations when choosing someone to share a ride with.
+CR-11: Calculate shared transportation costs based on the number of passengers.
 
-**CR-12:** Allow passengers and drivers to agree on how transportation costs are communicated.
-  * Exact words: “Anyhow both sides agree on.”
-  * Classification: Explicitly stated.
-  * Explanation: The method of communicating transportation costs should be acceptable to both parties.
+Exact words: “If it’s two people you divide by 2, if it’s three people, divide by 3. Quite simple.”
+Classification: Explicitly stated.
+Explanation: The interviewee expects the total transportation cost to be divided equally among passengers.
+CR-12: Allow passengers and drivers to agree on how transportation costs are communicated.
 
-**CR-13:** Display the vehicle registration plate number before confirming a seat request.
-  * Exact words: “The plate number.”
-  * Classification: Explicitly stated.
-  * Explanation: Passengers want to see the vehicle’s registration plate number before accepting a ride.
+Exact words: “Anyhow both sides agree on.”
+Classification: Explicitly stated.
+Explanation: The method of communicating transportation costs should be acceptable to both parties.
+CR-13: Display the vehicle registration plate number before confirming a seat request.
 
-**CR-14:** Display the vehicle colour before confirming a seat request.
-  * Exact words: “color.”
-  * Classification: Explicitly stated.
-  * Explanation: Passengers want to know the colour of the vehicle they will be travelling in.
+Exact words: “The plate number.”
+Classification: Explicitly stated.
+Explanation: Passengers want to see the vehicle’s registration plate number before accepting a ride.
+CR-14: Display the vehicle colour before confirming a seat request.
 
-**CR-15:** Display the vehicle type before confirming a seat request.
-  * Exact words: “type of car.”
-  * Classification: Explicitly stated.
-  * Explanation: Passengers want to know the type of vehicle being used for the journey.
+Exact words: “color.”
+Classification: Explicitly stated.
+Explanation: Passengers want to know the colour of the vehicle they will be travelling in.
+CR-15: Display the vehicle type before confirming a seat request.
 
-**CR-16:** Display the driver’s profile picture before confirming a seat request.
-  * Exact words: “driver’s profile picture.”
-  * Classification: Explicitly stated.
-  * Explanation: Passengers want to see the driver’s photograph before agreeing to share a ride.
+Exact words: “type of car.”
+Classification: Explicitly stated.
+Explanation: Passengers want to know the type of vehicle being used for the journey.
+CR-16: Display the driver’s profile picture before confirming a seat request.
 
-**CR-17:** Display reviews about the driver’s driving quality.
-  * Exact words: “reviews from other people on how good of a driver he is.”
-  * Classification: Explicitly stated.
-  * Explanation: Passengers want to read reviews from other users to assess the driver’s driving ability and reliability.
+Exact words: “driver’s profile picture.”
+Classification: Explicitly stated.
+Explanation: Passengers want to see the driver’s photograph before agreeing to share a ride.
+CR-17: Display reviews about the driver’s driving quality.
 
+Exact words: “reviews from other people on how good of a driver he is.”
+Classification: Explicitly stated.
+Explanation: Passengers want to read reviews from other users to assess the driver’s driving ability and reliability.
+⸻
 
-**(a) Classify each as:** functional requirement, quality (non-functional)requirement, constraint, business rule, design decision, or not a
-requirement at all. State the rule that decides each classification.
+The following candidate requirements were identified from the interview conducted with SH-02 (student driver). Each requirement is supported by an exact statement from the interviewee.
 
-(b) Find every conflict. For each, say whether it is a conflict of fact, of priority, or of values, and state who must resolve it — I cannot resolve a conflict of values myself.
+**CR-01:** Support weekday commuting schedules linked to lecture timetables.
+Exact words: “I drive my own car to and from campus almost every weekday. Depending on my lecture schedule, I usually leave home early in the morning and head back late in the afternoon or early evening once my last class is done.”
+Classification: Implied.
+Explanation: The driver’s travel times align with weekday lecture schedules, suggesting that the system should accommodate morning departures and afternoon/evening returns tied to class times.
+
+**CR-02:** Help users manage traffic-related travel difficulties and rising fuel costs.
+Exact words: “Traffic congestion around major junctions is horrible and fuel costs have also gone up quite a bit, so driving these days is expensive.”
+Classification: Inferred.
+Explanation: Traffic and fuel expenses are key pain points for the driver. The system could help mitigate costs through cost-sharing and consider ways of helping users plan around congestion.
+
+**CR-03:** Support ride-sharing with friends or familiar campus contacts.
+Exact words: “Most of the time, I go out with a few friends from campus to different places, its nice.”
+Classification: Explicitly stated.
+Explanation: The interviewee currently shares rides informally with campus friends.
+
+**CR-04:** Allow drivers to broadcast ride availability (departure time and destination) and receive passenger responses.
+Exact words: “I usually just send messages letting people know what time I’m leaving and where I'm going, and anyone interested replies.”
+Classification: Explicitly stated.
+Explanation: The interviewee uses an outbound messaging workflow to advertise trips and gauge passenger interest.
+
+**CR-05:** Allow drivers to proceed with their trip independently if a ride arrangement changes or a passenger cancels.
+Exact words: “I'll just leave on my own.”
+Classification: Implied.
+Explanation: When a ride arrangement falls through or someone cancels, the driver needs to be able to continue 
+their journey without being blocked by the cancellation.
+
+**CR-06:** Support origin/route identification from Maitama toward the university.
+Exact words: “I usually drive in from Maitama straight down”
+Classification: Explicitly stated.
+Explanation: Maitama is identified as the driver’s common starting area for trips to Nile University.
+
+**CR-07:** Allow passengers to share their location so drivers can decide where to meet them.
+Exact words: “They send texts of where they are and then I meet them.”
+Classification: Explicitly stated.
+Explanation: The interviewee relies on passengers sending their current location details before deciding on a meeting point.
+
+**CR-08:** Allow flexible, driver-determined departure times.
+Exact words: “Whenever I'm bored.”
+Classification: Implied.
+Explanation: Outside of lecture-driven commutes, the driver departs on an ad-hoc basis depending on personal preference.
+
+**CR-09:** Restrict accepted passengers to known contacts, classmates, friends, or friends of close friends.
+Exact words: “I only take people I already know from class, my friends or friends of my close friends.”
+Classification: Explicitly stated.
+Explanation: The driver establishes passenger identity and eligibility solely through existing personal and academic social networks.
+
+**CR-10:** Allow drivers to optionally offer free rides or charge based on distance from the vehicle’s current location.
+Exact words: “I usually give free rides because they're my friends but if I were to charge, it would be based on distance of the place from where my car currently is at that time.”
+Classification: Explicitly stated.
+Explanation: The driver currently offers free rides to friends, but specifies a distance-based pricing rule (calculated from the car's current position) if a fare were charged.
+
+**CR-11:** Require cost agreement between driver and passenger before the trip begins.
+Exact words: “We would agree before I start driving.”
+Classification: Explicitly stated.
+Explanation: Any fare or cost arrangement must be mutually confirmed prior to departure.
+
+**CR-12:** Allow drivers to manage seat availability by accepting only connected passengers or travelling alone if no one requests a seat.
+Exact words: “I go with my friends or alone if no one asks. I don't accept those I don't have connections with.”
+Classification: Explicitly stated.
+Explanation: The driver needs control over who occupies available seats, with the ability to reject unconnected passengers and travel alone when there are no requests.)
+
+(a) Classify each as: functional requirement, quality (non-functional) requirement, constraint, business rule, design decision, or not a requirement at all. State the rule that decides each classification.
+
+(b) Find every conflict. For each, say whether it is a conflict of fact, of priority, or of values, and state who must resolve it – I cannot resolve a conflict of values myself.
 
 (c) Find every duplicate, and every statement that is really two requirements.
 
@@ -3009,260 +3076,418 @@ requirement at all. State the rule that decides each classification.
 
 
 **AI Response:**
->|Your candidate requirements contain useful stakeholder evidence, but several are not yet valid requirements, and some need clarification before they can be approved. The important distinction is between what the interviewee experienced, what the interviewee actually needs, and what the proposed system should do.
+Analysis of the candidate requirements
+Your document contains 32 interview-derived candidate requirements (17 from SH-01 and 12 from SH-02? Correction: 17 + 12 = 29), plus 3 candidate data items from documentary sources (DOC-01, DOC-02 and DOC-03).
 
-I would assess them as follows.
+There is an important distinction to maintain throughout this analysis:
+* A stakeholder saying something does not automatically make it a system requirement.
+* A stakeholder describing a problem does not necessarily specify a solution.
+* A requirement can be functional while also expressing a safety or usability concern.
+* A candidate requirement should not become an approved requirement until its need, scope and priority have been validated.
 
-**(a) Classification of each candidate requirement**
+I will retain your original CR numbering, distinguishing SH-01 from SH-02.
 
-The following rules determine the classification:
+**(a) Classification of every candidate requirement**
 
-| Classification | Decision rule |
-|----------------|---------------|
-| Functional requirement (FR) | Describes a service, action or behaviour the system must provide. |
-| Quality / non-functional requirement (NFR) | Describes how well the system must perform or a quality it must possess, such as safety, usability or reliability. |
-| Constraint | Restricts the solution through an external condition, standard, law, technology or organisational limitation. |
-| Business rule | Defines a policy, calculation or condition governing the business process. |
-| Design decision | Specifies how the system will be implemented or the particular solution chosen. |
-| Not a requirement |	Describes an experience, observation, assumption or vague statement without establishing a verifiable system need. |
+**Classification rules**
 
-**Individual classifications**
+| Classification | Rule |
+|----------------|------|
+| Functional requirement (FR) |	Specifies something the system must do or a service it must provide. |
+| Quality/non-functional requirement (NFR) |	Specifies how well the system must perform or a quality it must possess, such as security, reliability or usability. |
+| Constraint |	Restricts the solution or its operation because of an external condition, policy, law or technical limitation. |
+| Business rule |	Specifies a policy, condition or rule governing the organisation or business process. |
+| Design decision |	Prescribes a particular implementation, technology, interface or solution approach. |
+| Not a requirement |	Describes background information, a problem, an observation or an unsupported assumption without establishing a system obligation. |
 
-| ID |	Classification	| Reason |
-|----|------------------|--------|
-| CR-01	| Functional requirement	| Supporting different transportation options describes a system capability. |
-| CR-02	| Not a requirement (as written) | Experiencing traffic describes a problem, not a specific system behaviour. |
-| CR-03	| Functional requirement	| Coordinating departure times describes something the system should enable. |
-| CR-04	| Functional requirement	| Finding and sharing rides with friends requires system functionality. |
-| CR-05	| Functional requirement	| Providing alternative ride arrangements is a system capability. |
-| CR-06	| Not a requirement (as written)	| Naming Nile Flyover identifies a landmark but does not establish a system need. |
-| CR-07	| Functional requirement	| Agreeing on meeting points describes a system-supported interaction. |
-| CR-08	| Not a requirement	| """It depends"" is too vague to establish a system requirement." |
-| CR-09	| Functional requirement	| Identifying passengers by department and residential area requires matching functionality. |
-| CR-10	| Quality requirement (NFR), with an associated FR	| Trust and safety are quality concerns, although displaying trust information is a functional capability. |
-| CR-11	| Business rule |	Equal division of transportation costs establishes a calculation rule. |
-| CR-12	| Not a requirement (as written)	| The statement does not clearly establish what the system must do. |
-| CR-13	| Functional requirement |	Displaying vehicle registration details is a system capability. |
-| CR-14	| Functional requirement |	Displaying vehicle colour is a system capability. |
-| CR-15	| Functional requirement |	Displaying vehicle type is a system capability. |
-| CR-16	| Functional requirement |	Displaying a driver's profile photograph is a system capability. |
-| CR-17	| Functional requirement |	Displaying driver reviews is a system capability. |
+**1.Documentary candidate requirements**
 
-**Important observations:**
- * CR-10 should eventually be decomposed into a functional requirement for displaying trust information and measurable safety/security requirements.
- * CR-11 contains a business rule: the total fare is divided equally among passengers. The system functionality that implements the rule would be a separate functional requirement.
- * CR-02, CR-06, CR-08 and CR-12 require further stakeholder clarification rather than being accepted as approved requirements.
+| Candidate |	Classification |	Reason |
+|-----------|----------------|---------|
+| Matric/Staff ID Number (DOC-03) |	Not a requirement yet |	It is a data item. Verification of university affiliation is a proposed purpose, but no confirmed verification obligation is established. |
+| Lecture Block Start/End Time (DOC-01) |	Not a requirement yet |	It is contextual timetable data. It could support scheduling functionality, but does not itself specify a system obligation. |
+| Vehicle Parking Permit Status (DOC-02) |	Business rule (provisional) |	It suggests a campus-entry eligibility rule. The university authority must confirm whether a valid permit is mandatory. |
 
-There are no clearly evidenced constraints or specific implementation design decisions in this set.
+**Important:** These three items should initially be recorded as candidate data requirements or business-rule evidence, rather than automatically accepted as system requirements.
 
-**(b) Conflicts**
-A conflict occurs when two or more requirements cannot be satisfied together, or when stakeholders disagree about what the system should achieve.
+**2.SH-01 candidate requirements**
 
-There are three relevant types:
- * Conflict of fact: Stakeholders disagree about factual information or what is actually happening.
- * Conflict of priority: Stakeholders disagree about which requirements should receive greater importance or resources.
- * Conflict of values: Stakeholders have incompatible beliefs, interests, preferences or expectations.
+| ID |	Classification |	Rule and explanation |
+|----|-----------------|-----------------------|
+| CR-01 |	Functional |	The system must support different transportation options. |
+| CR-02 |	Not a requirement |	Experiencing traffic describes a problem, not a specified system function. |
+| CR-03 |	Functional |	Coordinating departure times is a service the system could provide. |
+| CR-04 |	Functional |	Finding and sharing rides with friends is a system capability. |
+| CR-05 |	Functional |	Handling cancelled rides and alternative arrangements describes system behaviour. |
+| CR-06 |	Design decision (provisional) |	Using landmarks as a particular location-identification method prescribes a solution approach. The underlying need is location identification. |
+| CR-07 |	Functional |	Agreeing on meeting points is a system-supported activity. |
+| CR-08 |	Not a requirement yet |	"""It depends"" does not identify a sufficiently clear system obligation."
+| CR-09 |	Functional |	Identifying potential passengers is a system capability. |
+| CR-10 |	Quality requirement (safety), with functional elements |	Trust and safety describe desired qualities. The system features used to support them still need to be specified. |
+| CR-11 |	Business rule |	Equal sharing of the total transport cost among passengers establishes a cost-allocation policy. |
+| CR-12 |	Business rule |	Transportation cost arrangements must be acceptable to both parties. |
+| CR-13 |	Design decision |	Prescribes displaying a specific vehicle identifier before confirmation. |
+| CR-14 |	Design decision |	Prescribes displaying a particular vehicle attribute. |
+| CR-15 |	Design decision |	Prescribes displaying a particular vehicle attribute. |
+| CR-16 |	Design decision |	Prescribes a specific identification method: a profile photograph. |
+| CR-17 |	Functional |	Providing driver reviews is a system capability. |
 
-**Identified potential conflicts**
+A clarification about CR-10: The safety objective is a quality requirement, but providing driver information, identity checks or reviews would be functional requirements supporting that objective.
 
-| Requirements | Possible conflict |	Type |	Who should resolve it? |
-|--------------|-------------------|-------|-------------------------|
-| CR-03 and CR-08 |	Both concern departure arrangements, but the exact conditions affecting departure times are unclear. |	No established conflict; clarification needed. | SH-01 and the requirements analyst. |
-| CR-04 and CR-10 |	Sharing with friends may differ from accepting only people considered trustworthy and safe. |	Potential conflict of values, not established. |	SH-01 and other affected passengers. |
-| CR-09 and CR-10 |	Matching by department and residential area may not guarantee that passengers consider one another trustworthy. |	Potential conflict of values, not established. |	Passengers and the product owner. |
-| CR-11 and CR-12 |	Equal cost splitting might differ from another arrangement mutually accepted by passengers and drivers. |	Potential conflict of values, if CR-12 refers to cost-sharing arrangements. |	Passengers, drivers and the product owner. |
+**3.SH-02 candidate requirements**
 
-**Are there confirmed conflicts?**
+| ID |	Classification |	Rule and explanation |
+|----|-----------------|-----------------------|
+| CR-01 |	Functional |	Supporting lecture-related commuting schedules is a system capability. |
+| CR-02 |	Not a requirement |	Traffic and fuel expenses describe problems. Cost-sharing and route-planning solutions would need separate requirements. |
+| CR-03 |	Functional |	Supporting ride-sharing with familiar campus contacts is a system capability. |
+| CR-04 |	Functional |	Broadcasting ride availability and receiving responses describes system behaviour. |
+| CR-05 |	Functional |	Allowing a driver to continue a journey independently after cancellation describes system behaviour. |
+| CR-06 |	Not a requirement yet |	Maitama is contextual journey information, not a system obligation by itself. |
+| CR-07	Functional |	Sharing passenger locations and determining meeting points describes system behaviour. |
+| CR-08 |	Not a requirement yet |	"""Whenever I'm bored"" describes personal behaviour, not a sufficiently defined system requirement." |
+| CR-09 |	Business rule |	Restricting passengers to known contacts establishes an eligibility policy. |
+| CR-10 |	Business rule |	Offering free rides or charging according to distance establishes alternative pricing policies. |
+| CR-11 |	Business rule |	Requiring mutual agreement on cost before departure establishes a transaction condition. |
+| CR-12 |	Business rule |	Restricting passenger acceptance to connected people establishes an eligibility policy. The option to travel alone is a related functional capability. |
 
-No. The interview evidence does not establish an actual disagreement between stakeholders.
+**A note on design decisions:** CR-13 to CR-16 are not necessarily bad requirements. They are useful candidate features. However, they prescribe specific information-display solutions rather than expressing the underlying need. They should be rewritten as user needs and validated before the design is fixed.
 
-It would be incorrect to report these potential tensions as confirmed conflicts.
+**(b) Conflicts between candidate requirements**
 
-The analyst should investigate them through follow-up interviews. Conflicts of values must be resolved by the stakeholders whose interests and values are affected, not independently by the requirements analyst.
+A conflict occurs when two requirements cannot both be satisfied under the same circumstances, or when stakeholders have incompatible expectations.
 
-**(c) Duplicates and requirements that need decomposition**
+I have separated genuine conflicts from apparent conflicts that need clarification.
 
-1. Potential duplicates and overlapping requirements
+**Conflict 1: Equal cost sharing versus distance-based charging**
 
-| Requirements |	Observation |	Recommended action |
-|--------------|--------------|--------------------|
-| CR-03 and CR-08 |	Both concern departure-time flexibility. |	Combine after clarification.
-| CR-04 and CR-09 |	Both concern identifying people with whom to share rides. |	Consider combining into a broader ride-matching requirement. |
-| CR-10 and CR-16 |	Both contribute to passenger confidence and trust. |	Keep separate because one concerns trust/safety and the other specifically concerns a photograph. |
-|CR-10 and CR-17 |	Both contribute to assessing driver trustworthiness. |	Keep separate because reviews are a distinct capability. |
-| CR-13, CR-14 and CR-15 |	All concern displaying vehicle information. |	Group under one parent requirement and retain separate child requirements. |
+###Needs stakeholder resolution
 
-These are mainly overlaps or related requirements, rather than exact duplicates.
+| Source |	Position |
+|--------|-----------|
+| SH-01 CR-11 |	Total transportation cost should be divided equally among passengers. |
+| SH-02 CR-10 |	If charging, the driver may calculate the fare based on distance from the vehicle's current location. |
 
-2. Requirements that should be decomposed
-**CR-01: Support different transportation options.**
+**Conflict type:** Conflict of values/business policy.
 
-This could be separated into:
- * Support bus transportation.
- * Support Bolt transportation.
- * Support motorcycle transportation.
- * Support tricycle (keke) transportation.
+**Why:** The two stakeholders describe different approaches to calculating transportation costs.
 
-However, the interview does not establish that the proposed ride-sharing system must support all these options. Confirm the intended scope first.
+**Who resolves it:** The student project sponsor/product owner, with SH-01 and SH-02 participating in validation.
 
-**CR-07: Agree on meeting points.**
+I cannot decide which pricing philosophy should govern the application.
 
-This could be decomposed into:
- * Allow passengers to propose meeting points.
- * Allow drivers to communicate proposed meeting points.
- * Allow both parties to confirm an agreed meeting point.
+**Conflict 2: Free rides versus paid rides**
 
-**CR-10: Trust and safety.**
+| Source |	Position |
+|--------|-----------|
+| SH-02 CR-10 |	The driver usually gives friends free rides but may charge in other circumstances. |
+| SH-01 CR-11 |	Shared transportation costs should be divided among passengers. |
 
-This could be decomposed into:
- * Display relevant driver identity information.
- * Provide access to driver reviews.
- * Provide appropriate information for passengers to assess ride safety.
+**Conflict type:** Potential conflict of values.
 
-**CR-11: Calculate shared transportation costs.**
+**Why:** One stakeholder describes voluntary free rides, while the other expects shared expenses.
 
-This could be decomposed into:
- * Record the total transportation cost.
- * Record the number of passengers sharing the journey.
- * Calculate each passenger's equal share.
- * Display each passenger's contribution.
+**Who resolves it:** SH-01, SH-02 and the project sponsor/product owner.
 
-**CR-13 to CR-15: Vehicle information.**
+This may not be a genuine contradiction if the application supports both free and paid rides. That possibility must be confirmed rather than assumed.
 
-These should be grouped under a parent requirement:
+**Conflict 3: Familiar passengers versus broader passenger access**
 
-The system shall display the vehicle's identifying information before a passenger confirms a ride.
+| Source |	Position |
+|--------|-----------|
+| SH-01 CR-09 |	Prefers passengers from the same department and residential area. |
+| SH-02 CR-09 and CR-12 |	Accepts only known contacts, classmates, friends or friends of close friends. |
 
-Child requirements:
- * Display vehicle registration number.
- * Display vehicle colour.
- * Display vehicle type.
+**Conflict type:** Potential conflict of values.
 
-**CR-17: Driver reviews.**
+**Why:** Both stakeholders favour familiarity, but SH-02 expresses a stricter restriction on passenger acceptance.
 
-Potential decomposition:
- * Allow passengers to view driver reviews.
- * Display information about the driver's driving quality.
+**Who resolves it:** SH-01, SH-02 and the project sponsor/product owner.
 
-Whether users should also be able to submit reviews needs separate stakeholder confirmation.
+The project owner must establish whether the application should support wider university-community ride matching or restrict participation to existing social connections.
+
+**Conflict 4: Scheduled departures versus flexible departures**
+
+| Source |	Position |
+|--------|-----------|
+| SH-01 CR-03 and CR-08 |	Departure arrangements depend on other passengers and circumstances. |
+| SH-02 CR-01 and CR-08 |	Departures may follow lecture schedules or be determined by the driver's personal preference. |
+
+**Conflict type:** No confirmed conflict; possible operational priority conflict.
+
+**Why:** Both requirements can coexist if the system accommodates scheduled and flexible journeys.
+
+**Who resolves it:** Product owner and both interviewees should validate the intended scheduling policy.
+
+**Conflict 5: Different transport modes versus a private-car ride-sharing model**
+
+| Source |	Position |
+|--------|-----------|
+| SH-01 CR-01 |	Uses buses, Bolt, bikes and keke. |
+| SH-02 CR-04 and CR-10 |	Describes offering available seats in a personal car. |
+
+**Conflict type:** Potential conflict of scope and priorities.
+
+**Why:** SH-01's travel experience covers several transportation modes, while SH-02 describes private-car ride-sharing.
+
+**Who resolves it:** Project sponsor/product owner.
+
+The project scope must determine whether the application is specifically for private-car sharing or for coordinating multiple transportation options.
+
+**Conflict 6: Cost agreement and cost calculation**
+
+| Source |	Position |
+|--------|-----------|
+| SH-01 CR-12 |	Both parties should agree on the cost arrangement. |
+| SH-02 CR-11 |	Both parties should agree before departure. |
+
+**Conflict type:** No conflict.
+
+These requirements are compatible. SH-02 provides a clearer timing condition for the agreement.
+
+**Conflict 7: Passenger safety and driver passenger restrictions**
+
+| Source |	Position |
+| SH-01 CR-10 |	Passengers must feel safe and trust the driver. |
+| SH-02 CR-09 and CR-12 |	Drivers accept only people they know or have connections with. |
+
+**Conflict type:** No direct conflict.
+
+Both express a preference for trust and familiarity, although the precise safety policy still requires agreement.
+
+**Conflict of fact versus conflict of values**
+
+No definite conflict of fact can be established from the supplied evidence.
+
+A conflict of fact would arise if, for example, two sources made incompatible claims about the same verifiable condition. The different travel experiences described here are not necessarily contradictory facts.
+
+The main unresolved issues are policy, scope and stakeholder priorities.
+
+**(c) Duplicates and compound requirements**
+
+This section is important because duplicates can inflate the requirement count, while compound requirements make implementation and testing difficult.
+
+**1. Duplicates and overlapping requirements**
+
+I would distinguish exact duplicates from related requirements that should be consolidated.
+
+| Requirements |	Relationship |	Recommended action |
+|--------------|---------------|---------------------|
+| SH-01 CR-04 and SH-02 CR-03 |	Both concern sharing rides with friends or familiar campus contacts. |	Consolidate into one requirement, retaining both stakeholder references. |
+| SH-01 CR-07 and SH-02 CR-07 |	Both concern agreeing on meeting points. SH-02 adds passenger location sharing.| |	Consolidate the meeting-point requirement; retain location sharing as a separate function.
+| SH-01 CR-09 and SH-02 CR-09 |	Both concern identifying or selecting familiar passengers. |	Consolidate, but preserve the difference in how restrictive each stakeholder's preference is. |
+| SH-01 CR-11 and SH-02 CR-10 |	Both concern transportation cost arrangements. |	Consolidate under cost management, with separate pricing policies pending resolution. |
+| SH-01 CR-12 and SH-02 CR-11 |	Both require agreement between driver and passenger on costs. |	Consolidate into one cost-agreement requirement. |
+| SH-01 CR-03 and SH-01 CR-08 |	Both concern flexible departure arrangements. |	Merge after clarifying what circumstances influence departure times. |
+| SH-01 CR-05 and SH-02 CR-05 |	Both concern what happens when ride arrangements change. |	Treat as related requirements, not exact duplicates: one concerns the passenger finding another ride, the other concerns the driver continuing independently. |
+| SH-01 CR-10 and SH-02 CR-09 |	Both express a concern about trust and familiarity. |	Related requirements, but not duplicates. One concerns passenger safety; the other establishes driver eligibility rules. |
+
+**2. Statements containing more than one requirement**
+
+These are compound statements because they combine multiple capabilities or rules that can be specified and tested separately.
+
+| Original requirement |	Separate requirements |
+|----------------------|------------------------|
+| SH-01 CR-01 |	1. Support bus transportation. 2. Support Bolt transportation. 3. Support bike transportation. 4. Support keke transportation. |
+| SH-01 CR-10 |	1. Provide driver trust information. 2. Provide information supporting passenger safety decisions. |
+| SH-01 CR-11 |	1. Calculate the total transportation cost. 2. Divide the cost equally among passengers. |
+| SH-02 CR-01 |	1. Support weekday commuting. 2. Support morning departures. 3. Support afternoon/evening returns. 4. Accommodate lecture schedules. |
+| SH-02 CR-02 |	1. Help users manage traffic difficulties. 2. Help users address transportation expenses arising from fuel costs. |
+| SH-02 CR-04 |	1. Allow drivers to publish departure times. 2. Allow drivers to publish destinations. 3. Allow interested passengers to respond. |
+| SH-02 CR-05 |	1. Allow drivers to continue their journeys after a cancellation. 2. Allow drivers to proceed without passengers. |
+| SH-02 CR-07 |	1. Allow passengers to share their current locations. 2. Allow drivers to use those locations to determine meeting points. |
+| SH-02 CR-10 |	1. Allow drivers to offer free rides. 2. Allow drivers to charge fares. 3. Calculate fares using distance from the vehicle's current location. |
+| SH-02 CR-12 |	1. Allow drivers to accept connected passengers. 2. Allow drivers to reject unconnected passengers. 3. Allow drivers to travel alone when no passenger requests a seat. |
+
+**Additional observation:** SH-01 CR-13, CR-14, CR-15 and CR-16 are correctly separated into individual requirements. They concern four distinct vehicle/driver information attributes and should not be combined into one untestable statement.
+
+**Recommended consolidated requirement groups**
+
+After removing duplication, I recommend organising the requirements into these groups:
+
+1. User registration and identity verification.
+2. Ride creation and availability.
+3. Passenger and driver matching.
+4. Scheduling and departure coordination.
+5. Location identification and meeting points.
+6. Ride cancellation and alternative arrangements.
+7. Fare calculation and cost agreement.
+8. Driver and vehicle identification.
+9. Trust and safety.
+10. Passenger eligibility and access restrictions.
+11. Traffic and journey coordination.
+
+These are requirement groups, not yet approved final requirements.
 
 **(d) MoSCoW prioritisation**
+
 MoSCoW means:
- * Must have: Essential for the system to achieve its core objectives.
- * Should have: Important but the system can operate without it temporarily.
- * Could have: Desirable additional functionality.
- * Won't have (this time): Not included in the current release.
 
-The following is a provisional prioritisation based on the interview evidence, not an approved stakeholder decision.
+* Must have: Essential for the system to achieve its primary purpose.
+* Should have: Important, but the system can still operate without it initially.
+* Could have: Useful additional functionality.
+* Won't have (this time): Excluded from the current project scope, potentially considered in a future version.
 
-| ID |	Requirement |	Priority |	Reason |
-|----|--------------|----------|---------|
-| CR-01 |	Different transportation options |	Should |	Supports flexibility but may extend system scope. |
-| CR-02	| Traffic-related assistance |	Could |	Useful, but the required functionality is unclear. |
-| CR-03 |	Coordinate departure times |	Should |	Addresses a specific commuting difficulty. |
-| CR-04 |	Find and share rides with friends |	Must |	Central to the proposed ride-sharing service. |
-| CR-05 |	Handle ride cancellations |	Must |	Important for service reliability and continuity. |
-| CR-06 |	Identify pickup locations using landmarks |	Could |	Potentially useful for locating passengers. |
-| CR-07 |	Agree on meeting points |	Must |	Necessary for coordinating shared journeys. |
-| CR-08 |	Flexible departure arrangements |	Should |	Relevant, but needs clarification. |
-| CR-09 |	Identify passengers by department and residence |	Should |	Supports relevant passenger matching. |
-| CR-10 |	Trust and safety information |	Must |	Essential consideration for a passenger-sharing service. |
-| CR-11 |	Equal cost calculation |	Must |	Supports the identified fare-sharing arrangement. |
-| CR-12 |	Agree on cost communication |	Could |	The actual system need remains unclear. |
-| CR-13 |	Display vehicle registration number |	Must |	Important for identifying the vehicle. |
-| CR-14 |	Display vehicle colour |	Should |	Helps passengers recognise their vehicle. |
-| CR-15 |	Display vehicle type |	Should |	Helps passengers identify their intended vehicle. |
-| CR-16 |	Display driver's profile picture |	Must |	Supports driver identification. |
-| CR-17 |	Display driver reviews |	Should |	Helps passengers assess driver reliability. |
+The following is a preliminary prioritisation based on the stated ride-sharing purpose. It is not a stakeholder-approved priority list.
 
-No requirement has been assigned Won't Have because there is insufficient evidence that any particular capability should be excluded from the project.
+**Must have**
 
-**Which prioritisation decisions are not yours to make?**
-This is an important distinction in requirements engineering.
+MUST
 
-As the requirements analyst, you can:
- * Recommend priorities.
- * Explain the implications of each priority.
- * Identify dependencies.
- * Highlight safety concerns.
- * Facilitate prioritisation discussions.
+| Requirement |	Reason |
+|-------------|--------|
+| SH-01 CR-04 – Find and share rides. |	Core purpose of the application. |
+| SH-02 CR-04 – Drivers publish ride availability and receive responses. |	Essential for connecting drivers and passengers. |
+| SH-01 CR-07 – Agree on meeting points. |	Needed to coordinate a journey. |
+| SH-02 CR-07 – Share passenger locations. |	Supports pickup coordination. |
+| SH-01 CR-11 – Calculate shared costs. |	Supports the stated cost-sharing purpose, subject to pricing-policy agreement. |
+| SH-02 CR-11 – Agree on costs before departure. |	Prevents uncertainty about payment arrangements. |
+| SH-01 CR-13 – Display vehicle registration number. |	Supports vehicle identification. |
+| SH-01 CR-15 – Display vehicle type. |	Helps passengers identify their intended vehicle. |
+| SH-01 CR-10 – Support passenger trust and safety. |	Important for a system involving shared journeys. |
 
-However, you should not independently make final decisions about:
+**Should have**
 
-1. **Business priorities:** The product owner, project sponsor or authorised business representative should decide what delivers the greatest business value.
+SHOULD
 
-2. **Budget and resource priorities:** The project sponsor or project manager should determine what can realistically be funded and delivered.
+| Requirement |	Reason |
+|-------------|--------|
+| SH-01 CR-01 – Different transportation options. |	Useful, but depends on the agreed project scope. |
+| SH-01 CR-03 – Coordinate departure times. |	Improves journey coordination. |
+| SH-01 CR-05 – Handle ride cancellations. |	Improves reliability. |
+| SH-01 CR-09 – Identify other passengers. |	Helps users make informed matching decisions. |
+| SH-01 CR-14 – Display vehicle colour. |	Provides additional vehicle identification. |
+| SH-01 CR-16 – Display driver's profile picture. |	Supports identification and confidence. |
+| SH-01 CR-17 – Display driver reviews. |	Helps passengers evaluate drivers. |
+| SH-02 CR-01 – Support lecture-related schedules. |	Useful for the university commuting context. |
+| SH-02 CR-05 – Allow drivers to continue independently after cancellations. |	Supports driver flexibility. |
+| SH-02 CR-09 – Restrict passengers to known contacts. |	Important to the interviewed driver's preferred operating policy, but requires scope agreement. |
 
-3. **Stakeholder preference conflicts:** The affected stakeholders must negotiate and agree on competing expectations.
+**Could have**
 
-4. **Safety priorities:** Relevant safety and security stakeholders must validate the necessary protections.
+COULD
 
-5. **Release scope:** The authorised product owner or project decision-maker must approve what is included in each release.
+| Requirement |	Reason |
+|-------------|--------|
+| SH-01 CR-06 – Identify pickup points using landmarks. |	An additional location-identification option. |
+| SH-01 CR-12 – Flexible cost communication arrangements. |	Could improve communication, although agreement itself should be retained. |
+| SH-02 CR-03 – Support sharing rides with familiar campus contacts. |	Useful enhancement, overlapping with SH-01 CR-04 |
+| SH-02 CR-08 – Flexible driver-determined departures. |	Could accommodate non-routine journeys. |
+| SH-02 CR-10 – Free rides and distance-based charging. |	Depends on the final pricing policy. |
+| SH-02 CR-12 – Driver control over seat availability. |	Useful additional control, subject to the passenger eligibility policy. |
 
-Your MoSCoW table should therefore be presented as a recommendation awaiting stakeholder validation.
+**Won't have for the current scope**
+
+I would provisionally place the following outside the current scope:
+
+| Candidate |	Reason |
+|-----------|--------|
+| SH-01 CR-02 – Manage traffic difficulties. |	The interview establishes traffic as a problem, but does not establish a specific solution. |
+| SH-02 CR-02 – Manage traffic and fuel costs. |	Requires further investigation before a system capability can be defined. |
+| SH-02 CR-06 – Maitama route identification. |	A particular origin location is not necessarily a general system requirement. |
+| "SH-01 CR-08 – ""It depends.""" |	Too vague to prioritise as a requirement.
+| "SH-02 CR-08 – ""Whenever I'm bored.""" |	Personal behaviour rather than an established system need.
+
+This does not mean that traffic management or these locations can never be included. It means there is insufficient evidence to commit to them now.
+
+**Which MoSCoW decisions are not yours to make?**
+
+This is a crucial distinction in requirements engineering.
+
+You can make a preliminary recommendation, but you cannot independently approve priorities that involve stakeholder disagreements, organisational policies or project resources.
+
+| Decision |	Who should decide? |
+|----------|---------------------|
+| Whether rides are free, equally shared or distance-based |	SH-01, SH-02 and project sponsor/product owner. |
+| Whether passengers must be known contacts |	Project sponsor/product owner, drivers and passenger representatives. |
+| Whether the application supports multiple transport modes |	Project sponsor/product owner. |
+| Whether driver reviews and profile photographs are mandatory |	Product owner and relevant stakeholders, considering privacy and safety. |
+| Whether traffic management is included |	Project sponsor/product owner, based on scope and feasibility. |
+| Whether lecture timetable integration is essential |	Students, university representatives and product owner. |
+| Whether location sharing is mandatory or optional |	Passengers, drivers and product owner, considering privacy. |
+| Whether parking permit verification is mandatory |	University/campus administration. |
+| Whether university identity verification is mandatory |	University administration and project sponsor. |
+| Whether a feature can be delivered within the available budget and time |	Project sponsor and development team. |
+
+**Your responsibility as the requirements analyst:** Identify the options, document the evidence, expose conflicts, recommend priorities and facilitate agreement. Do not make decisions that belong to the stakeholders or project authority.
 
 **(e) Requirements with no identifiable stakeholder behind them**
 
-This question is about traceability.
+A requirement has no identifiable stakeholder when the source does not establish who actually needs, requests or authorises it.
 
-A requirement should have an identifiable source or stakeholder who needs the functionality.
+Based strictly on your document, the following items need further stakeholder identification.
 
-SH-01 is the identifiable interview source, but being mentioned during an interview does not automatically mean that every proposed system requirement is genuinely requested by that person.
+| Candidate |	Source |	Why stakeholder identification is missing |
+|-----------|--------|--------------------------------------------|
+| Matric/Staff ID Number |	DOC-03 |	The document does not identify who requested university-affiliation verification. |
+| Lecture Block Start/End Time |	DOC-01 |	The document does not identify who requires timetable information to determine commuting windows. |
+| Vehicle Parking Permit Status |	DOC-02 |	The university authority responsible for the parking policy is not identified. |
+| SH-01 CR-02 – Traffic management |	SH-01 |	SH-01 reports traffic difficulties, but the suggested system solution is inferred by the analyst. |
+| SH-02 CR-02 – Traffic and fuel management |	SH-02 |	SH-02 identifies traffic and fuel expenses, but does not explicitly request the proposed system functionality. |
 
-I would flag the following:
+There are also two vague statements that cannot yet be traced to a sufficiently clear system need:
 
-| ID |	Requirement |	Why no clear stakeholder need is established |
-|----|--------------|----------------------------------------------|
-| CR-02 |	Traffic-related travel assistance |	SH-01 mentions experiencing traffic but does not explicitly request a traffic-management feature. |
-| CR-06 |	Landmark-based pickup identification |	Nile Flyover is mentioned, but the interview does not establish a requirement for landmark-based identification. |
-| CR-08 |	Flexible departure arrangements |	"""It depends"" does not identify a specific need or the stakeholder's expected functionality." |
-| CR-12 |	Agreement on cost communication	 |The statement does not establish exactly what communication feature is required. |
+* SH-01 CR-08 – "It depends."
+* SH-02 CR-08 – "Whenever I'm bored."
 
-These four should be marked stakeholder attribution/validation required.
+Their interviewees are identifiable, but the underlying system requirements are not.
 
-There are also wider stakeholder gaps:
- * Drivers have not been interviewed.
- * Other passengers have not been interviewed.
- * The university or accommodation representatives have not been interviewed.
- * The organisation responsible for operating the system has not been identified in this evidence.
+**Important distinction:** These candidates have identifiable sources, but not necessarily identifiable stakeholders who have approved the proposed system requirements.
 
-Consequently, you cannot assume that SH-01's preferences represent all users.
+The documentary sources identify DOC-01, DOC-02 and DOC-03, but the people or authorities responsible for those documents are not named.
 
-## Final assessment
-### Summary of the analysis
-<table>
-  <tr>
-    <td width="300">
-      <h1>17</h1>
-      Candidate requirements assessed
-    </td>
-    <td width="300">
-      <h1>13</h1>
-      Classified as FR or NFR/business rule
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h1>4</h1>
-      Not requirements as written
-    </td>
-    <td>
-      <h1>0</h1>
-      Confirmed conflicts
-    </td>
-  </tr>
-</table>
+**Final findings and recommendations**
 
- * Potential overlaps identified.
- * Several requirements need decomposition.
- * MoSCoW priorities are provisional.
- * Four requirements need stakeholder validation.
+There are a few corrections I recommend making before submitting your requirements analysis.
 
-**My most important recommendation:** Do not treat all 17 candidate requirements as approved system requirements. Maintain the original interview statements as evidence, distinguish stakeholder needs from analyst interpretations, and obtain stakeholder confirmation before baselining the requirements.
+**1. Reconsider some classifications.**
 
-This will make your requirements analysis more defensible academically and professionally.
+I would correct the following classifications in the earlier table:
 
----
+* SH-01 CR-06 (landmarks): Functional requirement, because the system is expected to support location identification through landmarks.
+* SH-01 CR-13 (registration plate): Functional requirement, because displaying vehicle identification information is system behaviour.
+* SH-01 CR-14 (vehicle colour): Functional requirement.
+* SH-01 CR-15 (vehicle type): Functional requirement.
+* SH-01 CR-16 (driver profile picture): Functional requirement.
+
+Displaying information is not automatically a design decision. It becomes a design decision when a particular technical or interface implementation is prescribed.
+
+**2. Do not automatically approve inferred requirements.**
+
+SH-01 CR-02 and SH-02 CR-02 should remain candidate requirements until the stakeholders explain what they actually expect the application to do about traffic and fuel expenses.
+
+**3. Keep stakeholder disagreements documented.**
+
+Especially:
+
+* Equal cost sharing versus distance-based charging.
+* Free rides versus paid rides.
+* Open university-community matching versus known-contact restrictions.
+
+Do not resolve these independently.
+
+**4. Keep the original interview references.**
+
+When consolidating duplicates, retain both original IDs. This ensures traceability back to SH-01 and SH-02.
+
+**Overall assessment**
+
+**Requirements analysis checklist**
+Classification of candidate requirements = Covered
+
+Conflict identification = Covered
+
+Duplicate identification = Covered
+
+Compound requirements = Covered
+
+MoSCoW prioritisation = Provisional
+
+Stakeholder identification gaps = Covered
+
+**My strongest recommendation:** Before converting these into your final Software Requirements Specification (SRS), validate the pricing policy, passenger eligibility rules and project scope with the actual stakeholders. These are the most significant unresolved decisions in your evidence.
+
+The purpose of your requirements analysis is not simply to produce a long list of features. It is to establish which needs are genuine, who owns them, which ones conflict, and which ones have actually been agreed upon.
 
 ## Prompt #10
 * **Date & Time:** 
