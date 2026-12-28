@@ -3248,6 +3248,7 @@ These requirements are compatible. SH-02 provides a clearer timing condition for
 **Conflict 7: Passenger safety and driver passenger restrictions**
 
 | Source |	Position |
+|--------|-----------|
 | SH-01 CR-10 |	Passengers must feel safe and trust the driver. |
 | SH-02 CR-09 and CR-12 |	Drivers accept only people they know or have connections with. |
 
