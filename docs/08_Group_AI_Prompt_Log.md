@@ -2540,12 +2540,22 @@ These findings will help guide the development of the Nilecars application by en
 
 ## Prompt #08
 * **Date & Time:** 2026-12-23, 5:33 PM
-* **Stage & Role:** Stage 6, 
-* **Group Member:** 
+* **Stage & Role:** Stage 6, Domain and Documents Analyst
+* **Group Member:** Godspower Ivan
 * **AI Tool Used:** ChatGPT
 
 **Prompt Issued:**
+
 Here is the transcript of my interview with student driver (SH-02):
+Date & Time: 2026-12-19, 19:08 WAT
+
+Platform: Phone Call
+
+Interviewer: NDIOKWELU CHUKWUEBUKA
+
+Note-Taker: NDIOKWELU CHUKWUEBUKA
+
+Permission Given: Yes
 
 Interviewer: Can you describe how you normally travel to and from Nile University?
 
@@ -2612,6 +2622,279 @@ Work ONLY from this transcript.
 Any requirement you cannot quote a source for must be labelled [NOT FROM YOUR EVIDENCE] and placed in a separate list at the end.
 
 **AI Response:**
+
+# Stakeholder Interview Analysis: SH-02 (Student Driver)
+
+## A) Extract Every Candidate Requirement
+
+The following candidate requirements were identified from the interview conducted with SH-02 (student driver). Each requirement is supported by an exact statement from the interviewee.
+
+### CR-01: Support weekday commuting schedules linked to lecture timetables.
+* **Exact words:** “I drive my own car to and from campus almost every weekday. Depending on my lecture schedule, I usually leave home early in the morning and head back late in the afternoon or early evening once my last class is done.”
+* **Classification:** Implied.
+* **Explanation:** The driver’s travel times align with weekday lecture schedules, suggesting that the system should accommodate morning departures and afternoon/evening returns tied to class times.
+
+### CR-02: Help users manage traffic-related travel difficulties and rising fuel costs.
+* **Exact words:** “Traffic congestion around major junctions is horrible and fuel costs have also gone up quite a bit, so driving these days is expensive.”
+* **Classification:** Inferred.
+* **Explanation:** Traffic and fuel expenses are key pain points for the driver. The system could help mitigate costs through cost-sharing and consider ways of helping users plan around congestion.
+
+### CR-03: Support ride-sharing with friends or familiar campus contacts.
+* **Exact words:** “Most of the time, I go out with a few friends from campus to different places, its nice.”
+* **Classification:** Explicitly stated.
+* **Explanation:** The interviewee currently shares rides informally with campus friends.
+
+### CR-04: Allow drivers to broadcast ride availability (departure time and destination) and receive passenger responses.
+* **Exact words:** “I usually just send messages letting people know what time I’m leaving and where I'm going, and anyone interested replies.”
+* **Classification:** Explicitly stated.
+* **Explanation:** The interviewee uses an outbound messaging workflow to advertise trips and gauge passenger interest.
+
+### CR-05: Allow drivers to proceed with their trip independently if a ride arrangement changes or a passenger cancels.
+* **Exact words:** “I'll just leave on my own.”
+* **Classification:** Implied.
+* **Explanation:** When a ride arrangement falls through or someone cancels, the driver needs to be able to continue their journey without being blocked by the cancellation.
+
+### CR-06: Support origin/route identification from Maitama toward the university.
+* **Exact words:** “I usually drive in from Maitama straight down”
+* **Classification:** Explicitly stated.
+* **Explanation:** Maitama is identified as the driver’s common starting area for trips to Nile University.
+
+### CR-07: Allow passengers to share their location so drivers can decide where to meet them.
+* **Exact words:** “They send texts of where they are and then I meet them.”
+* **Classification:** Explicitly stated.
+* **Explanation:** The interviewee relies on passengers sending their current location details before deciding on a meeting point.
+
+### CR-08: Allow flexible, driver-determined departure times.
+* **Exact words:** “Whenever I'm bored.”
+* **Classification:** Implied.
+* **Explanation:** Outside of lecture-driven commutes, the driver departs on an ad-hoc basis depending on personal preference.
+
+### CR-09: Restrict accepted passengers to known contacts, classmates, friends, or friends of close friends.
+* **Exact words:** “I only take people I already know from class, my friends or friends of my close friends.”
+* **Classification:** Explicitly stated.
+* **Explanation:** The driver establishes passenger identity and eligibility solely through existing personal and academic social networks.
+
+### CR-10: Allow drivers to optionally offer free rides or charge based on distance from the vehicle’s current location.
+* **Exact words:** “I usually give free rides because they're my friends but if I were to charge, it would be based on distance of the place from where my car currently is at that time.”
+* **Classification:** Explicitly stated.
+* **Explanation:** The driver currently offers free rides to friends, but specifies a distance-based pricing rule (calculated from the car's current position) if a fare were charged.
+
+### CR-11: Require cost agreement between driver and passenger before the trip begins.
+* **Exact words:** “We would agree before I start driving.”
+* **Classification:** Explicitly stated.
+* **Explanation:** Any fare or cost arrangement must be mutually confirmed prior to departure.
+
+### CR-12: Allow drivers to manage seat availability by accepting only connected passengers or travelling alone if no one requests a seat.
+* **Exact words:** “I go with my friends or alone if no one asks. I don't accept those I don't have connections with.”
+* **Classification:** Explicitly stated.
+* **Explanation:** The driver needs control over who occupies available seats, with the ability to reject unconnected passengers and travel alone when there are no requests.
+
+---
+
+## (b) Classification of Requirements
+
+The candidate requirements are classified into three categories based on how they were expressed during the interview.
+
+### Explicitly Stated Requirements
+*These are requirements directly mentioned by the interviewee.*
+
+* **CR-03:** Supporting ride-sharing with friends or familiar campus contacts.
+* **CR-04:** Broadcasting ride availability (departure time and destination) and receiving replies.
+* **CR-06:** Identifying Maitama as a travel origin area.
+* **CR-07:** Allowing passengers to send their location to arrange a meeting point.
+* **CR-09:** Restricting passengers to classmates, friends, or friends of close friends.
+* **CR-10:** Offering free rides or charging based on distance from the car's current location.
+* **CR-11:** Agreeing on trip cost before driving begins.
+* **CR-12:** Accepting only connected passengers or travelling alone if no one asks.
+
+### Implied Requirements
+*These are requirements suggested by the interviewee’s experiences and responses.*
+
+* **CR-01:** Supporting weekday commuting schedules linked to lecture timetables.
+* **CR-05:** Allowing drivers to leave independently when arrangements change or someone cancels.
+* **CR-08:** Supporting flexible, driver-determined departure times.
+
+### Inferred Requirements
+*These are possible requirements interpreted from the interview but not directly requested.*
+
+* **CR-02:** Helping users manage traffic-related travel difficulties and rising fuel costs.
+
+---
+
+## (c) Compressed Language and Hidden Rules
+
+The interviewee used expressions that may contain additional meanings, expectations, or rules that were not fully explained.
+
+1. **“Almost every weekday”**
+   * **Context:** “I drive my own car to and from campus almost every weekday.”
+   * **Possible hidden rule:** The driver follows a regular weekday routine, though exceptions exist (e.g., no lectures, off days, or alternative plans).
+
+2. **“Depending on my lecture schedule”**
+   * **Context:** “Depending on my lecture schedule, I usually leave home early in the morning and head back late in the afternoon or early evening once my last class is done.”
+   * **Possible hidden rule:** Departure and return times change based on the specific day's timetable and final class end time.
+
+3. **“Usually” (used 5 times)**
+   * **Context:** “I usually leave home early in the morning...”, “I usually just send messages...”, “I usually drive in from Maitama straight down”, “I usually give free rides...”
+   * **Possible hidden rule:** These reflect default habits rather than strict rules; exceptions occur depending on circumstances, destination, or who is riding.
+
+4. **“Around major junctions”**
+   * **Context:** “Traffic congestion around major junctions is horrible...”
+   * **Possible hidden rule:** Specific bottlenecks affect commute timing and route reliability, though the exact junctions were not named.
+
+5. **“Quite a bit”**
+   * **Context:** “...and fuel costs have also gone up quite a bit, so driving these days is expensive.”
+   * **Possible hidden rule:** Rising operating costs are a significant factor, even though the driver currently gives free rides to friends.
+
+6. **“Most of the time”**
+   * **Context:** “Most of the time, I go out with a few friends from campus to different places, its nice.”
+   * **Possible hidden rule:** The driver’s ride-sharing experience is primarily social/casual rather than strictly commuting to/from home, and sometimes involves travelling alone or with non-campus friends.
+
+7. **“Just”**
+   * **Context:** “I usually just send messages...” / “I'll just leave on my own.”
+   * **Possible hidden rule:** The driver prefers a low-effort, informal workflow without complex coordination or waiting penalties.
+
+8. **“Anyone interested”**
+   * **Context:** “...and anyone interested replies.”
+   * **Possible hidden rule:** Only people within the broadcast message group can see and respond to the offer, implying an implicit pre-filtered audience.
+
+9. **“Straight down”**
+   * **Context:** “I usually drive in from Maitama straight down”
+   * **Possible hidden rule:** The driver prefers a direct route without major detours, though it is unclear if minor pickups along the route are acceptable.
+
+10. **“Whenever I'm bored”**
+    * **Context:** “Whenever I'm bored.”
+    * **Possible hidden rule:** For non-lecture outings, departure times are completely spontaneous and lack a fixed schedule.
+
+11. **“Close friends”**
+    * **Context:** “...my friends or friends of my close friends.”
+    * **Possible hidden rule:** Trust extends to a second-degree social circle only if vouched for by a close friend, not casual acquaintances.
+
+12. **“Nothing does, honestly”**
+    * **Context:** “What affects your confidence when deciding whether to share a ride with another student or staff member?” -> “Nothing does, honestly.”
+    * **Possible hidden rule:** The driver feels no hesitation because they already strictly filter out strangers—or they are indifferent as long as their connection rule is satisfied.
+
+13. **“Connections”**
+    * **Context:** “I don't accept those I don't have connections with.”
+    * **Possible hidden rule:** Mutual acquaintances, shared classes, or personal relationships act as an informal verification mechanism.
+
+*Note: These expressions should be investigated further during subsequent interviews because they may reveal additional system requirements and business rules.*
+
+---
+
+## (d) Contradictions
+
+### 1. Contradictions Within the Interview
+
+* **Confidence vs. Strict Passenger Filtering:** The driver stated “Nothing does, honestly” when asked what affects their confidence in sharing a ride. However, twice in the same interview they stated they strictly restrict passengers: “I only take people I already know from class, my friends or friends of my close friends” and “I don't accept those I don't have connections with.” This suggests confidence is actually heavily dependent on pre-existing personal connections, even if the driver did not frame it that way.
+* **Commute-Driven vs. Ad-Hoc Departure Times:** Earlier, the driver stated departure depends on their lecture schedule (“early in the morning and head back late in the afternoon or early evening once my last class is done”). Later, when asked how they decide when to leave, they answered “Whenever I'm bored.” This creates ambiguity between scheduled weekday commutes and spontaneous leisure trips.
+* **High Fuel Costs vs. Giving Free Rides:** The driver complained that “fuel costs have also gone up quite a bit, so driving these days is expensive,” yet later stated “I usually give free rides because they're my friends.”
+* **Outbound Campus Trips vs. Campus Commuting:** When asked about sharing rides to or from campus, the driver answered about going “out with a few friends from campus to different places” rather than daily commuting to and from home.
+
+### 2. Contradictions Against Earlier Document Findings
+
+#### A. Student Identity Card (University-Issued Identification)
+* **Earlier finding:** A university-issued identification document containing student identity and academic information.
+* **Interview finding:** The driver verifies passengers informally through class familiarity, friendships, or friends of close friends, without mentioning student ID cards.
+* **Result:** Partial contradiction / gap in practice. The driver relies on personal social networks rather than formal university-issued ID verification.
+
+#### B. Lecture Timetable (2026/2027 First Semester)
+* **Earlier finding:** A document showing scheduled lectures, days, times, courses, sections, and classroom locations for the 2026/2027 first semester.
+* **Interview finding:** The driver stated their weekday commute depends on their lecture schedule, leaving early in the morning and returning after their last class.
+* **Result:** No contradiction. This directly aligns with the Lecture Timetable document, though the driver's later comment (“Whenever I'm bored”) deviates from timetable-driven scheduling.
+
+#### C. Nile University Parking Policy (Section 27)
+* **Earlier finding:** A policy document describing campus parking arrangements, vehicle registration, parking permits, and parking violations.
+* **Interview finding:** The driver owns and drives their car to campus almost every weekday, but did not mention campus parking arrangements, vehicle registration, parking permits, or violations.
+* **Result:** No direct contradiction, but an important omission. The interview neither confirms nor contradicts whether the driver complies with Section 27 or experiences parking-related issues.
+
+**Overall Conclusion:** Within the interview, there are notable tensions between claimed confidence and strict filtering, scheduled vs. ad-hoc departures, and complaining about fuel costs while giving free rides. Against earlier documents, the interview aligns with the Lecture Timetable but does not reflect formal ID verification or the Parking Policy.
+
+---
+
+## (e) What I Failed to Ask
+
+The following questions were not asked during the interview but could have provided additional information about the requirements of the Nilecars application.
+
+1. How many passenger seats are normally available in your car?
+2. Which specific messaging platform(s) do you use to let people know you are leaving?
+3. What specific “major junctions” cause the worst traffic congestion on your route from Maitama?
+4. Do you hold a valid Nile University parking permit and have your vehicle registered as required by Section 27 of the Parking Policy?
+5. Do you experience any difficulties finding parking on campus?
+6. How do you distinguish between weekday campus commutes and going out with friends for leisure?
+7. What do you mean by “Whenever I'm bored”—does that apply only to weekend/social outings or campus commutes too?
+8. Would you be willing to give rides to students you do not know personally if their Nile University ID was verified by an app?
+9. What specific information do you want to see about a passenger before accepting a request?
+10. What should happen when you have to cancel a ride you already agreed to offer?
+11. How long are you willing to wait at a meeting point if a passenger is late?
+12. What specific route or landmarks do you pass between Maitama and Nile University?
+13. How should distance from your car's current location be measured if you were to charge passengers?
+14. Would you prefer to accept cash or electronic/in-app payments if you started charging?
+15. How do you handle multiple replies when more people want a ride than you have available seats?
+16. Should the system enforce a first-come, first-served rule, or should you manually choose who gets a seat?
+17. Do you ever share rides with staff members, and would you be comfortable doing so?
+18. How do you feel about using your lecture timetable directly to automatically suggest your recurring commute trips?
+19. What should happen in the event of a breakdown, accident, or emergency during a shared ride?
+20. Should you be able to block or report a passenger after a bad experience?
+
+---
+
+## (f) Everything I Could NOT Establish From This Transcript
+
+The following information could not be established from the interview because the interviewee did not provide sufficient details.
+
+1. The number of seats available in the driver’s car.
+2. The specific car model, colour, or registration plate number.
+3. Whether the driver holds a valid driver’s licence.
+4. Whether the vehicle is roadworthy.
+5. Whether the vehicle is registered with Nile University or has a valid parking permit under Section 27.
+6. The exact morning departure time and afternoon/evening return times.
+7. The specific major junctions where traffic congestion occurs.
+8. Which messaging platform is currently used to advertise rides.
+9. How the driver handles competing requests when seats are limited.
+10. Whether the driver is willing to take detours off the direct Maitama–Nile University route.
+11. Whether the driver would ever accept verified strangers if the platform verified Student Identity Cards.
+12. What constitutes a valid “connection” (e.g., how many degrees of separation are acceptable).
+13. The exact pricing formula or rate per kilometre for distance-based charges.
+14. Whether the cost is split among multiple passengers or charged per individual.
+15. The preferred payment method (cash, bank transfer, or in-app).
+16. Whether passengers can reserve seats in advance.
+17. Whether the driver wants in-app messaging or live GPS location sharing instead of texting.
+18. How long the driver is willing to wait for a passenger at a meeting point.
+19. What happens if the driver (not the passenger) cancels the ride.
+20. Whether the driver wants to see passenger ratings or reviews before accepting.
+21. Whether the driver wants to share rides with university staff members.
+22. Whether campus parking availability or parking violations affect the driver.
+23. Any emergency, safety, or SOS expectations.
+24. Any non-functional requirements (performance, security, privacy, availability).
+
+---
+
+## Additional List: Requirements Not Supported by the Evidence
+
+The following are possible system requirements or features that cannot be directly established from SH-02’s interview. They should not be treated as confirmed requirements.
+
+1. [NOT FROM YOUR EVIDENCE] The system shall automatically verify students using their Nile University Student Identity Card.
+2. [NOT FROM YOUR EVIDENCE] The system shall automatically import the driver’s Lecture Timetable to generate recurring rides.
+3. [NOT FROM YOUR EVIDENCE] The system shall verify the driver’s campus parking permit against Section 27 of the Parking Policy.
+4. [NOT FROM YOUR EVIDENCE] The system shall display live GPS tracking of the driver’s car.
+5. [NOT FROM YOUR EVIDENCE] The system shall automatically calculate distance-based fares using a built-in map API.
+6. [NOT FROM YOUR EVIDENCE] The system shall process online/in-app payments from passengers to drivers.
+7. [NOT FROM YOUR EVIDENCE] The system shall send push notifications when a passenger cancels a seat.
+8. [NOT FROM YOUR EVIDENCE] The system shall assign available seats on a first-come, first-served basis.
+9. [NOT FROM YOUR EVIDENCE] The system shall allow drivers to rate and review passengers after a trip.
+10. [NOT FROM YOUR EVIDENCE] The system shall provide real-time traffic rerouting around major junctions.
+11. [NOT FROM YOUR EVIDENCE] The system shall provide an SOS emergency button.
+
+*Note: These features may be investigated during subsequent interviews, but they cannot be presented as requirements confirmed by this interview.*
+
+---
+
+## Conclusion
+
+The interview with SH-02 provided useful insights into the commuting habits, informal ride-sharing workflow, and passenger-filtering preferences of a Nile University student driver.
+
+The major findings include the driver’s weekday commute from Maitama tied to lecture schedules
+---
 
 ## Prompt #09
 * **Date & Time:** 2026-12-24, 1:36 PM
