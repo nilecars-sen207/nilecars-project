@@ -3491,18 +3491,729 @@ Stakeholder identification gaps = Covered
 The purpose of your requirements analysis is not simply to produce a long list of features. It is to establish which needs are genuine, who owns them, which ones conflict, and which ones have actually been agreed upon.
 
 ## Prompt #10
-* **Date & Time:** 
-* **Stage & Role:** 
-* **Group Member:**
-* **AI Tool Used:** 
+* **Date & Time:** 2026-12-29, 4:16 PM
+* **Stage & Role:** Stage 9, Specification Editor
+* **Group Member:** Fortune Denis-Egbe
+* **AI Tool Used:** ChatGPT
 * **Status:**
 
 
 **Prompt Issued:**
->*
+>Rewrite the following requirements so that each one can be tested: 
+**1. Functional Requirements (FR)**
+Functional requirements describe what the system must do.
+
+**Must Have**
+FR-01: The system shall allow drivers to post available rides, destinations and departure times.
+
+Source: SH-02 CR-04
+
+FR-02: The system shall allow passengers to search for available rides.
+
+Source: SH-01 CR-04; SH-02 CR-03
+
+FR-03: The system shall allow passengers to respond to ride offers.
+
+Source: SH-02 CR-04
+
+FR-04: The system shall allow drivers and passengers to agree on pickup points.
+
+Source: SH-01 CR-07; SH-02 CR-07
+
+FR-05: The system shall allow passengers to share their locations for pickup.
+
+Source: SH-02 CR-07
+
+FR-06: The system shall allow drivers and passengers to agree on transportation costs before departure.
+
+Source: SH-01 CR-12; SH-02 CR-11
+
+FR-07: The system shall display vehicle registration numbers.
+
+Source: SH-01 CR-13
+
+FR-08: The system shall display vehicle types.
+
+Source: SH-01 CR-15
+
+FR-09: The system shall provide driver and vehicle information before ride confirmation.
+
+Source: SH-01 CR-10; CR-13–CR-16
+
+**Should Have**
+FR-10: The system shall allow users to coordinate departure times.
+
+Source: SH-01 CR-03
+
+FR-11: The system shall support lecture-related travel schedules.
+
+Source: SH-02 CR-01
+
+FR-12: The system shall allow users to identify potential passengers.
+
+Source: SH-01 CR-09; SH-02 CR-09
+
+FR-13: The system shall allow users to identify pickup points using landmarks.
+
+Source: SH-01 CR-06
+
+FR-14: The system shall display vehicle colours.
+
+Source: SH-01 CR-14
+
+FR-15: The system shall display drivers' profile pictures.
+
+Source: SH-01 CR-16
+
+FR-16: The system shall allow passengers to view driver reviews.
+
+Source: SH-01 CR-17
+
+FR-17: The system shall allow users to manage ride cancellations and alternative arrangements.
+
+Source: SH-01 CR-05
+
+FR-18: The system shall allow drivers to continue their journeys after passenger cancellations.
+
+Source: SH-02 CR-05
+
+**Could Have**
+FR-19: The system shall support different transportation options.
+
+Source: SH-01 CR-01
+
+FR-20: The system shall allow drivers to offer free or paid rides.
+
+Source: SH-02 CR-10
+
+FR-21: The system shall support distance-based fare calculation.
+
+Source: SH-02 CR-10
+
+FR-22: The system shall allow drivers to control passenger acceptance and available seats.
+
+Source: SH-02 CR-12
+
+FR-23: The system shall support flexible departure times.
+
+Source: SH-02 CR-08
+
+**2. Non-Functional Requirements (NFR)**
+
+Non-functional requirements describe the quality expected of the system.
+
+**Must Have**
+NFR-01 – Safety: The system shall provide driver and vehicle information to support passenger safety.
+
+Source: SH-01 CR-10
+
+NFR-02 – Trust: The system shall provide information that helps passengers assess driver credibility.
+
+Source: SH-01 CR-10; CR-17
+
+**Should Have**
+NFR-03 – Usability: The system shall be easy to use when posting, searching for and accepting rides.
+
+Source: SH-01 CR-04; SH-02 CR-04
+
+NFR-04 – Privacy: The system shall protect passengers' location information from unauthorised access.
+
+Source: SH-02 CR-07
+
+For each FUNCTIONAL requirement supply all five parts: trigger, precondition, behaviour, output or effect, exception.
+
+For each QUALITY requirement supply a metric, a target value, and the measurement condition.
+
+**CRITICAL INSTRUCTION ON TARGETS:** do not invent target values. Where a target is needed, write TARGET_TO_BE_AGREED and then tell me:
+
+(i) which stakeholder has the authority to set it,
+
+(ii) what evidence I should bring them so the number is grounded rather than guessed, and
+
+(iii) a defensible range with your reasoning — clearly labelled as your suggestion, not as the requirement.
+
 
 **AI Response:**
->
+>**Testable Functional and Non-Functional Requirements**
+The main objective is to rewrite each requirement so that a tester can determine objectively whether the system satisfies it.
+
+I will preserve your original FR/NFR numbering, MoSCoW priorities and source references.
+
+Two principles will guide the rewrite:
+
+**1. Functional requirements:** Each requirement will have five parts: trigger, precondition, behaviour, output/effect and exception.
+**2. Quality requirements:** Each requirement will have a metric, target value and measurement condition. Where your evidence does not establish a target, I will use TARGET_TO_BE_AGREED, rather than inventing a mandatory value.
+
+One important distinction: the suggested numerical ranges below are recommendations for stakeholder discussion, not approved requirements.
+
+**1. Functional Requirements (FR)**
+
+**Must Have**
+
+**FR-01: Post available rides**
+
+**Rewritten requirement:**
+
+The system shall allow an authenticated driver to create and publish a ride offer by entering the destination, departure date and time, and available seats.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver selects the option to post a ride. |
+| Precondition |	Driver is authenticated and has access to the ride-posting function. |
+| Behaviour |	The system shall accept the destination, departure date, departure time and available-seat information and validate the required fields. |
+| Output/effect |	A successfully submitted ride shall appear in the list of available rides with its details. |
+| Exception |	If mandatory information is missing or invalid, the system shall reject the submission and identify the fields requiring correction. |
+
+Source: SH-02 CR-04.
+
+**FR-02: Search for available rides**
+**Rewritten requirement:**
+
+The system shall allow an authenticated passenger to search for available rides using a specified destination and travel date.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger submits a ride-search request. |
+| Precondition |	Passenger is authenticated and the ride-search function is available. |
+| Behaviour |	The system shall compare the search criteria against published rides and identify matching available rides. |
+| Output/effect |	The system shall display matching rides with their available ride details. |
+| Exception |	If no matching rides exist, the system shall display a message indicating that no available rides match the search criteria. |
+
+Source: SH-01 CR-04; SH-02 CR-03.
+
+**FR-03: Respond to ride offers**
+**Rewritten requirement:**
+
+The system shall allow an authenticated passenger to submit a response to an available ride offer.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger selects a published ride and submits a response. |
+| Precondition |	Passenger is authenticated and the selected ride is published and available. |
+| Behaviour |	The system shall record the passenger's response and associate it with the selected ride. |
+| Output/effect |	The system shall display confirmation of the submitted response and make the response available to the driver. |
+| Exception |	If the ride is no longer available or the response cannot be submitted, the system shall notify the passenger and shall not record a successful response. |
+
+Source: SH-02 CR-04.
+
+**FR-04: Agree on pickup points**
+**Rewritten requirement:**
+
+The system shall allow a driver and a passenger to propose and confirm a pickup point for a selected ride.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	A driver or passenger submits a proposed pickup point for a ride. |
+| Precondition |	The ride exists and the driver and passenger are associated with the ride. |
+| Behaviour |	The system shall allow the proposed pickup point to be communicated to the other party and allow either party to confirm or propose an alternative. |
+| Output/effect |	The system shall display the mutually confirmed pickup point to both parties. |
+| Exception |	If the parties have not agreed on a pickup point, the system shall indicate that the pickup point remains unconfirmed. |
+
+Source: SH-01 CR-07; SH-02 CR-07.
+
+**FR-05: Share passenger locations**
+**Rewritten requirement:**
+
+The system shall allow an authenticated passenger to submit their current location to the driver associated with a selected ride for pickup coordination.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger selects the option to share their location. |
+| Precondition |	Passenger is authenticated, associated with the selected ride and has granted the necessary location permission. |
+| Behaviour |	The system shall obtain or accept the passenger's location and make it available to the associated driver. |
+| Output/effect |	The driver shall be able to view the shared passenger location. |
+| Exception |	If location permission is denied or location information cannot be obtained, the system shall notify the passenger and allow another location-sharing method, if supported. |
+
+Source: SH-02 CR-07.
+
+**Clarification required:** SH-02 described sending location details through text messages. Confirm whether the intended system must provide GPS-based location sharing, manually entered locations, or both.
+
+**FR-06: Agree on transportation costs**
+**Rewritten requirement:**
+
+The system shall allow a driver to propose a transportation cost for a ride and allow the associated passenger to accept or reject the proposed cost before departure.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver submits a proposed transportation cost. |
+| Precondition |	A ride has been created and a passenger has expressed interest in joining it. |
+| Behaviour |	The system shall display the proposed cost and allow the passenger to accept or reject it. |
+| Output/effect |	The system shall record the cost agreement status and make it visible to both parties. |
+| Exception |	If the passenger rejects the proposed cost or no agreement is reached, the system shall indicate that the cost remains unconfirmed. |
+
+Source: SH-01 CR-12; SH-02 CR-11.
+
+**FR-07: Display vehicle registration numbers**
+**Rewritten requirement:**
+
+The system shall display the registration number associated with a driver's vehicle on the ride details screen before the passenger confirms a seat request.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger opens the details of an available ride. |
+| Precondition |	The ride has an associated vehicle registration number. |
+| Behaviour |	The system shall retrieve and display the vehicle registration number. |
+| Output/effect |	The passenger shall be able to view the registration number before confirming the seat request. |
+| Exception |	If the registration number is unavailable, the system shall indicate that the vehicle identification information is incomplete and prevent the ride from being confirmed until the required information is provided. |
+
+Source: SH-01 CR-13.
+
+**FR-08: Display vehicle types**
+**Rewritten requirement:**
+
+The system shall display the type of vehicle associated with an available ride on the ride details screen before the passenger confirms a seat request.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger opens an available ride's details. |
+| Precondition |	The ride has an associated vehicle type. |
+| Behaviour |	The system shall retrieve and display the vehicle type. |
+| Output/effect |	The passenger shall be able to identify the vehicle type before confirming a seat request. |
+| Exception |	If vehicle type information is unavailable, the system shall display an appropriate information-unavailable message. |
+
+Source: SH-01 CR-15.
+
+**FR-09: Display driver and vehicle information**
+**Rewritten requirement:**
+
+The system shall display the driver's profile picture, vehicle registration number, vehicle colour and vehicle type on the ride details screen before the passenger confirms a seat request.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger opens the details of an available ride. |
+| Precondition |	The ride is associated with a driver and a registered vehicle record. |
+| Behaviour |	The system shall retrieve and display the available driver and vehicle information. |
+| Output/effect |	The passenger shall be able to view the driver's profile picture and the specified vehicle information before confirming a seat request. |
+| Exception |	If any required information is missing, the system shall identify the missing information and prevent confirmation until the required information is available. |
+
+Source: SH-01 CR-10; CR-13–CR-16.
+
+**Important:** FR-09 overlaps with FR-07, FR-08 and the later FR-14 and FR-15. For a final SRS, I recommend treating FR-09 as a parent requirement and retaining the individual requirements as its detailed, separately testable child requirements, rather than counting them as independent features.
+
+**Should Have**
+
+**FR-10: Coordinate departure times**
+**Rewritten requirement:**
+
+The system shall allow drivers and passengers associated with a ride to propose and agree on a departure time before the ride begins.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	A driver or passenger submits a proposed departure time. |
+| Precondition |	A ride has been published and passengers have expressed interest. |
+| Behaviour |	The system shall communicate the proposed departure time to the other associated party and allow confirmation or submission of an alternative time. |
+| Output/effect |	The system shall display the agreed departure time to the driver and participating passengers. |
+| Exception |	If no agreement is reached, the system shall indicate that the departure time remains unconfirmed. |
+
+Source: SH-01 CR-03.
+
+**FR-11: Support lecture-related travel schedules**
+**Rewritten requirement:**
+
+The system shall allow users to enter or select travel times corresponding to their lecture schedules when searching for or publishing rides.
+
+|Part |	Specification |
+|-----|---------------|
+| Trigger |	A driver or passenger enters travel-schedule information. |
+| Precondition |	The user is authenticated and has access to the ride-posting or searching function. |
+| Behaviour |	The system shall accept the specified travel date and time and use them when identifying or publishing matching rides. |
+| Output/effect |	The system shall display rides matching the specified travel schedule. |
+| Exception |	If no rides match the specified schedule, the system shall display a no-matching-rides message. |
+
+Source: SH-02 CR-01.
+
+**Clarification required:** The interview supports lecture-related schedules but does not establish automatic access to university timetables. This version therefore uses manually entered or selected times.
+
+**FR-12: Identify potential passengers**
+**Rewritten requirement:**
+
+The system shall allow a driver to view the identity and university affiliation information of passengers who have responded to the driver's ride offer, subject to the agreed passenger eligibility rules.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver opens the passenger responses associated with a ride. |
+| Precondition |	At least one passenger has responded to the ride offer. |
+| Behaviour |	The system shall retrieve and display the available identifying information for each responding passenger. |
+| Output/effect |	The driver shall be able to view the list of responding passengers and their available identification information. |
+| Exception |	If no passengers have responded, the system shall display an empty-response message. |
+
+Source: SH-01 CR-09; SH-02 CR-09.
+
+**Clarification required:** The original requirement does not establish which identity details should be displayed or whether passengers should be restricted to friends, classmates or friends of friends.
+
+**FR-13: Identify pickup points using landmarks**
+**Rewritten requirement:**
+
+The system shall allow users to enter a recognised landmark as a pickup location when proposing a meeting point.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver or passenger enters a pickup location. |
+| Precondition |	A ride exists and the user is authorised to propose a pickup point. |
+| Behaviour |	The system shall accept and store the landmark entered as the proposed pickup location. |
+| Output/effect |	The proposed landmark shall be displayed in the ride's pickup-point information. |
+| Exception |	If the location cannot be accepted or is incomplete, the system shall request a valid location entry. |
+
+Source: SH-01 CR-06.
+
+**FR-14: Display vehicle colours**
+**Rewritten requirement:**
+
+The system shall display the registered colour of the vehicle associated with an available ride before a passenger confirms a seat request.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger opens the ride details. |
+| Precondition |	The ride has an associated vehicle record containing its colour. |
+| Behaviour |	The system shall retrieve and display the vehicle colour. |
+| Output/effect |	The passenger shall be able to view the vehicle colour before confirming a seat request. |
+| Exception |	If the colour is unavailable, the system shall indicate that the information is unavailable. |
+
+Source: SH-01 CR-14.
+
+**FR-15: Display drivers' profile pictures**
+**Rewritten requirement:**
+
+The system shall display the profile picture associated with a driver on the ride details screen before the passenger confirms a seat request.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger opens an available ride's details. |
+| Precondition |	The driver has an associated profile picture. |
+| Behaviour |	The system shall retrieve and display the driver's profile picture. |
+| Output/effect |	The passenger shall be able to view the driver's profile picture. |
+| Exception |	If the profile picture is unavailable, the system shall display an appropriate placeholder and indicate that the picture is unavailable. |
+
+Source: SH-01 CR-16.
+
+**FR-16: View driver reviews**
+**Rewritten requirement:**
+
+The system shall allow passengers to view submitted reviews associated with a driver before confirming a seat request.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger selects the driver's reviews option. |
+| Precondition |	The driver has at least one submitted review. |
+| Behaviour |	The system shall retrieve and display the reviews associated with the selected driver. |
+| Output/effect |	The passenger shall be able to read the available driver reviews. |
+| Exception |	If the driver has no reviews, the system shall display a message indicating that no reviews are available. |
+
+Source: SH-01 CR-17.
+
+**FR-17: Manage ride cancellations and alternative arrangements**
+**Rewritten requirement:**
+
+The system shall allow a passenger to cancel an accepted ride arrangement and record the cancellation status.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Passenger selects the cancel-ride option. |
+| Precondition |	The passenger has an accepted ride arrangement that has not yet started. |
+| Behaviour |	The system shall update the passenger's ride status to cancelled and notify the associated driver. |
+| Output/effect |	The system shall display the updated cancellation status and make the driver aware of the cancellation. |
+| Exception |	If the ride has already started or cancellation is not permitted under the applicable rules, the system shall reject the request and display the reason. |
+
+Source: SH-01 CR-05.
+
+**Clarification required:** Finding an alternative ride is a separate function. The interviewee said she finds her own ride, not that she expects the application to find one automatically. I would not include automatic alternative-ride matching without further stakeholder confirmation.
+
+**FR-18: Allow drivers to continue journeys after cancellations**
+**Rewritten requirement:**
+
+The system shall allow a driver to retain an active ride offer or proceed with the journey after a passenger cancels their participation, provided the driver has not cancelled the ride.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	A passenger cancels their participation in a ride. |
+| Precondition |	The driver has an active ride and the journey has not been cancelled by the driver. |
+| Behaviour |	The system shall update the affected passenger's status without automatically cancelling the driver's ride. |
+| Output/effect |	The driver shall be able to view the updated ride status and continue with the journey. |
+| Exception |	If the driver cancels the ride or the journey cannot proceed under the applicable rules, the system shall update the ride status and notify affected passengers. |
+
+Source: SH-02 CR-05.
+
+**Could Have**
+
+**FR-19: Support different transportation options**
+
+**Rewritten requirement:**
+
+The system shall allow users to select a transportation option from the transport modes supported by the application when creating or searching for a journey.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	User selects the transportation option when creating or searching for a journey. |
+| Precondition |	User is authenticated and the transportation-selection function is available. |
+| Behaviour |	The system shall display the supported transportation options and allow the user to select one. |
+| Output/effect |	The selected transportation option shall be associated with the journey or search request. |
+| Exception |	If the selected option is not supported, the system shall notify the user and request another selection. |
+
+Source: SH-01 CR-01.
+
+**Clarification required:** The interview mentions bus, Bolt, bike and keke. The project sponsor must confirm whether all four modes are within the application's scope. Supporting them is not necessarily the same as facilitating shared rides for all of them.
+
+**FR-20: Allow drivers to offer free or paid rides**
+**Rewritten requirement:**
+
+The system shall allow a driver to specify whether a published ride is free or paid when creating a ride offer.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver selects the ride-pricing option when creating a ride. |
+| Precondition |	Driver is authenticated and has initiated the ride-posting process. |
+| Behaviour |	The system shall allow the driver to select either free or paid and record the selected pricing category. |
+| Output/effect |	The selected pricing category shall be displayed in the published ride details. |
+| Exception |	If the driver does not select a pricing category, the system shall request the missing information before publishing the ride. |
+
+Source: SH-02 CR-10.
+
+**FR-21: Calculate distance-based fares**
+**Rewritten requirement:**
+
+The system shall calculate the proposed transportation fare using the distance between the vehicle's current location and the passenger's specified destination, based on an approved fare-calculation rule.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver requests a distance-based fare calculation. |
+| Precondition |	The vehicle's current location, passenger's destination and approved fare-calculation rule are available. |
+| Behaviour |	The system shall determine the relevant distance and apply the approved fare-calculation rule. |
+| Output/effect |	The system shall display the calculated proposed fare to the driver for review and communication to the passenger. |
+| Exception |	If location information or the approved fare-calculation rule is unavailable, the system shall not generate a calculated fare and shall notify the driver. |
+
+Source: SH-02 CR-10.
+
+**Important clarification:** The interview identifies distance as a basis for charging but does not provide a rate per kilometre, minimum fare or other pricing formula. These must be agreed before this requirement can be fully verified.
+
+**FR-22: Control passenger acceptance and available seats**
+**Rewritten requirement:**
+
+The system shall allow a driver to specify the number of available passenger seats and accept or reject passenger requests for those seats.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver creates a ride or receives a passenger request. |
+| Precondition |	Driver is authenticated and has an active ride offer. |
+| Behaviour |	The system shall allow the driver to specify available seats and accept or reject passenger requests, subject to the approved passenger eligibility rules. |
+| Output/effect |	The system shall update the available-seat count and display the passenger request status. |
+| Exception |	If a request exceeds the remaining available seats or violates the eligibility rules, the system shall prevent acceptance and notify the driver. |
+
+Source: SH-02 CR-12.
+
+**FR-23: Support flexible departure times**
+**Rewritten requirement:**
+
+The system shall allow a driver to specify a departure date and time of their choice when publishing a ride offer, rather than requiring the departure time to follow a fixed lecture schedule.
+
+| Part |	Specification |
+|------|----------------|
+| Trigger |	Driver enters the departure details when creating a ride. |
+| Precondition |	Driver is authenticated and has initiated the ride-posting process. |
+| Behaviour |	The system shall accept a valid departure date and time specified by the driver. |
+| Output/effect |	The selected departure date and time shall be displayed in the published ride details. |
+| Exception |	If the departure date or time is invalid or does not satisfy the agreed scheduling rules, the system shall reject the entry and request correction. |
+
+Source: SH-02 CR-08.
+
+**Clarification required:** "Whenever I'm bored" does not establish a specific scheduling rule. The rewritten requirement represents the more general idea of driver-controlled departure times, which should be validated with SH-02.
+
+**2. Non-Functional Requirements (NFR)**
+Unlike functional requirements, quality requirements need measurable acceptance criteria.
+
+I have separated each requirement into:
+* Metric: What will be measured?
+* Target: What level must be achieved?
+* Measurement condition: Under what circumstances will it be tested?
+
+**Must Have**
+
+**NFR-01: Safety**
+**Rewritten requirement:**
+
+The system shall make the required driver and vehicle identification information available to passengers before they confirm a seat request.
+
+| Element |	Specification |
+|---------|---------------|
+| Quality | attribute	Safety |
+| Metric |	Percentage of eligible ride listings displaying all mandatory driver and vehicle identification fields. |
+| Target value |	TARGET_TO_BE_AGREED |
+| Measurement | condition	Test all eligible ride listings before seat confirmation and verify the presence of the required identification information. |
+
+**Stakeholder authority (i):**
+* Project sponsor/product owner.
+* Passenger representatives.
+* University transport or campus security representatives, where applicable.
+
+**Evidence to bring (ii):**
+**1.** SH-01's interview statement about feeling safe and trusting the driver.
+**2.** SH-01's request for registration number, vehicle colour, vehicle type and driver profile picture.
+**3.** SH-01's request for driver reviews.
+**4.** Feedback from other potential passengers about the minimum information they need before accepting a ride.
+**5.** Any applicable university transport or campus safety policies.
+
+**Defensible suggested range (iii):**
+Suggestion only
+95%–100% of eligible ride listings should display all mandatory identification fields.
+
+Reasoning: This is a safety-related information requirement. Missing identification information could prevent passengers from identifying the vehicle they intend to enter. The target should therefore be very high.
+
+However, the product owner must agree on the acceptable threshold and what happens when a listing is incomplete.
+
+**NFR-02: Trust**
+**Rewritten requirement:**
+
+The system shall make available the driver's verified identification information and submitted driving reviews, where available, before a passenger confirms a seat request.
+
+| Element |	Specification |
+|---------|---------------|
+| Quality attribute |	Trust and transparency |
+| Metric |	Percentage of eligible driver profiles for which the required identification and available review information can be successfully retrieved and displayed. |
+| Target value |	TARGET_TO_BE_AGREED |
+| Measurement | condition	Test a representative sample of driver profiles, including profiles with reviews and profiles without reviews, before seat confirmation. |
+
+**Stakeholder authority (i):**
+* Project sponsor/product owner.
+* SH-01 as the passenger representative.
+* Drivers, particularly regarding the accuracy and use of their information.
+
+**Evidence to bring (ii):**
+**1.** SH-01's exact statement: "They have to feel trustworthy and I have to feel safe."
+**2.** SH-01's request for reviews from other people about the driver's driving quality.
+**3.** The proposed driver-profile and review fields.
+**4.** Feedback from passengers about which information helps them assess a driver.
+**5.** Driver feedback concerning review accuracy and profile verification.
+
+**Defensible suggested range (iii):**
+
+90%–100% successful retrieval and display of the required information for eligible profiles.
+
+Reasoning: A high availability rate is important because passengers depend on the information when making decisions. However, a driver with no submitted reviews should not automatically fail the requirement. The system should clearly show that no reviews are available.
+
+**Important:** Displaying reviews does not prove that a driver is trustworthy. The application should present reviews as user feedback, not as a guarantee of safety.
+
+**Should Have**
+
+**NFR-03: Usability**
+**Rewritten requirement:**
+
+The system shall enable users to complete the ride-posting, ride-searching and ride-response tasks using the available interface without requiring assistance from another person.
+
+| Element |	Specification |
+|---------|---------------|
+| Quality attribute |	Usability |
+| Metric 1 |	Percentage of users who successfully complete each specified task without assistance. |
+| Metric 2 |	Time taken to complete each specified task. |
+| Target value |	TARGET_TO_BE_AGREED for both metrics. |
+| Measurement | condition	Conduct usability tests with representative student drivers and passengers performing ride posting, ride searching and ride responding. |
+
+**Stakeholder authority (i):**
+* Project sponsor/product owner.
+* Student representatives (SH-01 and SH-02).
+* Usability testers or the project team responsible for interface evaluation.
+
+**Evidence to bring (ii):**
+**1.** SH-01's description of how she currently finds and shares rides.
+**2.** SH-02's description of posting ride information through messages.
+**3.** The proposed interface designs or prototypes.
+**4.** Results from pilot usability tests.
+**5.** Observations of users attempting to complete the three tasks.
+
+**Defensible suggested ranges (iii):**
+| Metric |	Suggested range |
+|--------|------------------|
+| Task completion rate |	85%–95% |
+| Ride-search completion time |	30–90 seconds |
+| Ride-posting completion time |	1–3 minutes |
+| Ride-response completion time |	15–60 seconds |
+
+These are proposed starting points for usability testing, not requirements established by the interviews.
+
+Reasoning: Ride-sharing tasks should be relatively straightforward. However, users may need time to enter destinations, departure times and other information. Actual testing should determine realistic targets.
+
+**NFR-04: Privacy**
+**Rewritten requirement:**
+
+The system shall restrict access to passengers' shared location information to the driver associated with the relevant ride and other users explicitly authorised to access that information.
+
+| Element |	Specification |
+|---------|---------------|
+| Quality attribute |	Privacy and access control |
+| Metric 1 |	Number of successful unauthorised attempts to access passenger location information. |
+| Metric 2 |	Percentage of authorised location-access requests successfully processed. |
+| Target value |	TARGET_TO_BE_AGREED for authorised access; zero successful unauthorised access attempts as the proposed security acceptance criterion. |
+| Measurement condition |	Conduct access-control tests using authorised drivers, unrelated drivers, unrelated passengers and unauthenticated users attempting to access shared location information. |
+
+**Stakeholder authority (i):**
+* Project sponsor/product owner.
+* Passengers who provide their location information.
+* University data protection or information security representatives, where applicable.
+* The development team's security specialist.
+
+**Evidence to bring (ii):**
+**1.** SH-02's interview statement about passengers sending their locations.
+**2.** The proposed location-sharing workflow.
+**3.** A list of user roles and their access permissions.
+**4.** A data-flow diagram showing where location information is stored, transmitted and accessed.
+**5.** Relevant data-protection requirements and security-testing results.
+
+**Defensible suggested range (iii):**
+| Metric |	Suggested range |
+|--------|------------------|
+| Successful unauthorised access |	0 successful attempts in the defined security test suite |
+| Successful authorised access |	95%–100% |
+
+**Reasoning:** Unauthorised access to passenger location information should not be accepted. At the same time, legitimate users should be able to access information they are authorised to see.
+
+The zero-unauthorised-access target is a proposed security acceptance criterion, not evidence that every possible security vulnerability has been eliminated.
+
+**3. Summary of targets requiring stakeholder approval**
+Here is a consolidated record you can use during requirements validation.
+
+| NFR |	Metric |	Requirement target |	Suggested range |
+|-----|--------|---------------------|------------------|
+| NFR-01 | Safety |	Complete driver/vehicle information displayed |	TARGET_TO_BE_AGREED	95%–100% |
+| NFR-02 | Trust |	Required driver information successfully displayed |	TARGET_TO_BE_AGREED	90%–100% |
+| NFR-03 | Usability |	Successful task completion |	TARGET_TO_BE_AGREED	85%–95% |
+| NFR-03 | Usability |	Task completion time |	TARGET_TO_BE_AGREED	Task-specific ranges above |
+| NFR-04 | Privacy |	Successful unauthorised access |	TARGET_TO_BE_AGREED	0 successful attempts in the defined test suite |
+| NFR-04 | Privacy |	Successful authorised access |	TARGET_TO_BE_AGREED	95%–100% |
+
+**4. Important corrections before finalising your SRS**
+There are five things I would pay attention to.
+
+1. **Avoid duplicated requirements.**
+
+FR-09 overlaps with FR-07, FR-08, FR-14 and FR-15. You can retain FR-09 as a parent requirement, but do not count the same functionality twice when evaluating implementation.
+
+2. **Do not confuse a feature with a quality attribute.**
+
+For example:
+* Displaying a driver's profile picture is a functional requirement.
+* Ensuring that passengers can access the information before confirmation is a functional condition.
+* Ensuring that the information is accurate and consistently available is a quality concern.
+
+3. **Do not introduce unsupported functionality.**
+
+GPS tracking, automatic timetable integration, automatic alternative-ride matching and driver identity verification have not been established by the original interviews. They require further stakeholder validation.
+
+4. **Agree on measurable definitions.**
+
+For example, before approving NFR-03, agree on what counts as successful task completion and whether the test includes first-time users.
+
+5. **Record approval of targets.**
+
+Do not replace TARGET_TO_BE_AGREED with my suggested numbers until the relevant stakeholder approves them.
+
+**5. My recommendation for your requirements validation meeting**
+I recommend taking these four questions to your project sponsor and stakeholders:
+1. What information must passengers see before confirming a ride?
+2. Should transportation costs be equally shared, distance-based, or determined by agreement between both parties?
+3. Should drivers accept only familiar passengers, or should the application allow wider university-community matching?
+4. What measurable usability, safety and privacy standards should the application meet?
+
+These decisions will help you turn the candidate requirements into an approved, testable SRS.
+
+**Final note:** The five-part functional structure and the measurable NFR structure above provide a basis for writing acceptance tests. They do not mean every underlying policy has already been approved. Keep unresolved decisions in your requirements validation and traceability records.
 
 
 ---
