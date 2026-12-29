@@ -178,16 +178,16 @@
 
 | Candidate | Source | Why Stakeholder Ownership Is Missing | Action Taken |
 | :--- | :--- | :--- | :--- |
-| Student ID Number | DOC-03 | Does not identify who requested verification | |
-| Lecture Start/End Time | DOC-01 | Does not identify who requires timetable integration | |
-| Vehicle Parking Permit Status | DOC-02 | Responsible university authority not named | Kept Provisional |
-| Traffic / Fuel Management | SH-01 CR-02, SH-02 CR-02 | Problem reported, but solution inferred by analyst | Deleted from committed scope |
-| Vague Statements | SH-01 CR-08, SH-02 CR-08 | *"It depends"* / *"Whenever I'm bored"* | Excluded - insufficient requirement |
+| Student ID Number | `DOC-03` | Does not identify who requested verification | |
+| Lecture Start/End Time | `DOC-01` | Does not identify who requires timetable integration | |
+| Vehicle Parking Permit Status |` DOC-02` | Responsible university authority not named | Kept Provisional |
+| Traffic / Fuel Management | `SH-01 CR-02`,` SH-02 CR-02` | Problem reported, but solution inferred by analyst | Deleted from committed scope |
+| Vague Statements | `SH-01 CR-08`, `SH-02 CR-08` | *"It depends"* / *"Whenever I'm bored"* | Excluded - insufficient requirement |
 
 ---
 
 ## 6. Stage 8 Interrogation & Review Notes
-* **Reclassifications made:** Overrode AI's initial *"Design decision"* labels on SH-01 CR-06 (landmarks) and CR-13 - CR-16 (vehicle plate, color, type, driver photo) to **Functional Requirements** because identifying required information is system behavior, not an implementation choice.
+* **Reclassifications made:** Overrode AI's initial *"Design decision"* labels on `SH-01 CR-06` (landmarks) and `CR-13` - `CR-16` (vehicle plate, color, type, driver photo) to **Functional Requirements** because displaying/identifying required information is system behavior, not an implementation choice.
 * **Traceability preserved:** All consolidated items retain their original IDs.
 
 
