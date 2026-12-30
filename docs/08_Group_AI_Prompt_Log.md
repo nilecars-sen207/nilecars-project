@@ -4522,41 +4522,45 @@ Part---Specification
 3.4 Quality (Non-Functional) Requirements
 
 **NFR-01: Safety (Must Have)**
-Statement: The system shall make the required driver and vehicle identification information available to passengers before they confirm a seat request.
-Source Trace: SH-01 CR-10, CR-13–CR-16
-Element	Specification
-Quality Attribute	Safety
-Metric	Percentage of eligible ride listings displaying all mandatory driver and vehicle identification fields.
-Target Value	TARGET_TO_BE_AGREED
-Measurement Condition	Test all eligible ride listings before seat confirmation and verify the presence of the required identification information.
+* Statement: The system shall make the required driver and vehicle identification information available to passengers before they confirm a seat request.
+* Source Trace: SH-01 CR-10, CR-13–CR-16
+
+Element---Specification
+Quality: Attribute	Safety
+Metric:	Percentage of eligible ride listings displaying all mandatory driver and vehicle identification fields.
+Target Value:	TARGET_TO_BE_AGREED
+Measurement: Condition	Test all eligible ride listings before seat confirmation and verify the presence of the required identification information.
 
 **NFR-02: Trust and Transparency (Must Have)**
-Statement: The system shall make available the driver's verified identification information and submitted driving reviews, where available, before a passenger confirms a seat request.
-Source Trace: SH-01 CR-10, CR-17
-Element	Specification
-Quality Attribute	Trust and transparency
-Metric	Percentage of eligible driver profiles for which the required identification and available review information can be successfully retrieved and displayed.
-Target Value	TARGET_TO_BE_AGREED
-Measurement Condition	Test a representative sample of driver profiles, including profiles with reviews and profiles without reviews, before seat confirmation.
+* Statement: The system shall make available the driver's verified identification information and submitted driving reviews, where available, before a passenger confirms a seat request.
+* Source Trace: SH-01 CR-10, CR-17
+
+Element---Specification
+Quality: Attribute	Trust and transparency
+Metric:	Percentage of eligible driver profiles for which the required identification and available review information can be successfully retrieved and displayed.
+Target Value:	TARGET_TO_BE_AGREED
+Measurement: Condition	Test a representative sample of driver profiles, including profiles with reviews and profiles without reviews, before seat confirmation.
 
 **NFR-03: Usability (Should Have)**
-Statement: The system shall enable users to complete the ride-posting, ride-searching and ride-response tasks using the available interface without requiring assistance from another person.
-Source Trace: SH-01; SH-02
+* Statement: The system shall enable users to complete the ride-posting, ride-searching and ride-response tasks using the available interface without requiring assistance from another person.
+* Source Trace: SH-01; SH-02
+
 Element	Specification
-Quality Attribute	Usability
-Metric 1	Percentage of users who successfully complete each specified task without assistance.
-Metric 2	Time taken to complete each specified task.
-Target Value	TARGET_TO_BE_AGREED (for both metrics)
-Measurement Condition	Conduct usability tests with representative student drivers and passengers performing ride posting, ride searching and ride responding.
+Quality---Attribute	Usability
+Metric 1:	Percentage of users who successfully complete each specified task without assistance.
+Metric 2:	Time taken to complete each specified task.
+Target Value:	TARGET_TO_BE_AGREED (for both metrics)
+Measurement: Condition	Conduct usability tests with representative student drivers and passengers performing ride posting, ride searching and ride responding.
 
 **NFR-04: Privacy and Access Control (Should Have)**
-Statement: The system shall restrict access to passengers' shared location information to the driver associated with the relevant ride and other users explicitly authorised to access that information.
-Source Trace: SH-02 CR-07
+* Statement: The system shall restrict access to passengers' shared location information to the driver associated with the relevant ride and other users explicitly authorised to access that information.
+* Source Trace: SH-02 CR-07
+
 Element	Specification
-Quality Attribute	Privacy and access control
-Metric 1	Number of successful unauthorised attempts to access passenger location information.
-Metric 2	Percentage of authorised location-access requests successfully processed.
-Target Value	TARGET_TO_BE_AGREED (for both metrics)
+Quality Attribute---Privacy and access control
+Metric 1:	Number of successful unauthorised attempts to access passenger location information.
+Metric 2:	Percentage of authorised location-access requests successfully processed.
+Target Value:	TARGET_TO_BE_AGREED (for both metrics)
 Measurement Condition	Conduct access-control tests using authorised drivers, unrelated drivers, unrelated passengers and unauthenticated users attempting to access shared location information.
 
 , produce:
@@ -4570,8 +4574,778 @@ Measurement Condition	Conduct access-control tests using authorised drivers, unr
 (d) Three user stories with Given-When-Then acceptance criteria.
 
 Cite the requirement ID behind every element. Anything you produce with no requirement behind it must be listed separately under "Elements with no requirement" – I will either find the requirement or delete the element.
+
 **AI Response:**
->
+># 3.5 Use Case Model, Scenarios, Data Model and User Stories
+
+The following specification is derived from FR-01 to FR-23 and NFR-01 to NFR-04. Each use case, scenario detail, data attribute and acceptance criterion is linked to its supporting requirement ID.
+
+**Traceability Note:** Where a requirement does not define a particular field, rule or system behaviour, it has been marked as requiring confirmation rather than treating it as an approved requirement. The concrete scenarios below are realistic illustrative instances with specific names, places and times; they are not claims about actual users or journeys.
+
+---
+
+## (a) Use Cases
+
+### UC-01: Post an Available Ride
+
+**Requirement Trace:** FR-01, FR-20, FR-22, FR-23.
+
+**Primary Actor:** Driver
+
+**Preconditions:**
+1. The driver is authenticated. (FR-01)
+2. The driver can access the ride-posting function. (FR-01)
+
+**Main Success Scenario:**
+1. The driver selects *Post a Ride*. (FR-01)
+2. The system displays the ride-posting fields. (FR-01)
+3. The driver enters the destination, departure date, departure time and available seats. (FR-01, FR-22, FR-23)
+4. The driver selects whether the ride is free or paid. (FR-20)
+5. The system validates the required information. (FR-01)
+6. The system publishes the ride and displays it among available rides. (FR-01)
+
+**Exception Paths:**
+- **E1:** If mandatory ride information is missing or invalid, the system rejects the submission and identifies the fields requiring correction. (FR-01)
+- **E2:** If the driver does not select a free or paid pricing category, the system requests the missing selection before publication. (FR-20)
+- **E3:** If the departure date or time does not satisfy agreed scheduling rules, the system rejects the entry and requests correction. (FR-23)
+
+**Postcondition:** A successfully submitted ride is published with its ride details. (FR-01, FR-20, FR-22, FR-23)
+
+---
+
+### UC-02: Search for Available Rides
+
+**Requirement Trace:** FR-02, FR-11, FR-19.
+
+**Primary Actor:** Passenger
+
+**Preconditions:**
+1. The passenger is authenticated. (FR-02)
+2. The ride-search function is available. (FR-02)
+
+**Main Success Scenario:**
+1. The passenger opens the ride-search function. (FR-02)
+2. The passenger enters a destination and travel date. (FR-02)
+3. The passenger enters or selects a travel time corresponding to their schedule, where applicable. (FR-11)
+4. The passenger selects a supported transportation option, where applicable. (FR-19)
+5. The system compares the search criteria with published rides. (FR-02)
+6. The system displays matching available rides. (FR-02, FR-11)
+
+**Exception Paths:**
+- **E1:** If no published ride matches the search criteria, the system displays a no-matching-rides message. (FR-02, FR-11)
+- **E2:** If the selected transportation option is unsupported, the system notifies the passenger and requests another selection. (FR-19)
+
+**Postcondition:** Matching available rides are displayed, or the system displays that no matching rides were found. (FR-02, FR-11, FR-19)
+
+---
+
+### UC-03: Respond to a Ride Offer
+
+**Requirement Trace:** FR-03, FR-22.
+
+**Primary Actor:** Passenger
+
+**Supporting Actor:** Driver
+
+**Preconditions:**
+1. The passenger is authenticated. (FR-03)
+2. The selected ride is published and available. (FR-03)
+
+**Main Success Scenario:**
+1. The passenger selects an available ride. (FR-03)
+2. The passenger submits a response to the ride offer. (FR-03)
+3. The system records the response against the selected ride. (FR-03)
+4. The system confirms the response to the passenger. (FR-03)
+5. The system makes the response available to the driver. (FR-03)
+6. The driver reviews the response and accepts or rejects the passenger request, subject to available seats and eligibility rules. (FR-22)
+
+**Exception Paths:**
+- **E1:** If the ride is no longer available, the system notifies the passenger and does not record a successful response. (FR-03)
+- **E2:** If the response cannot be submitted, the system notifies the passenger and does not display a successful submission. (FR-03)
+- **E3:** If the request exceeds the remaining available seats or violates the approved eligibility rules, the system prevents the driver from accepting it. (FR-22)
+
+**Postcondition:** The passenger's response is recorded and its status is available to the driver. If accepted, the system updates the available-seat count. (FR-03, FR-22)
+
+---
+
+### UC-04: Agree on a Pickup Point
+
+**Requirement Trace:** FR-04, FR-13.
+
+**Primary Actors:** Driver and Passenger
+
+**Preconditions:**
+1. The ride exists. (FR-04)
+2. The driver and passenger are associated with the ride. (FR-04)
+
+**Main Success Scenario:**
+1. Either party proposes a pickup point. (FR-04)
+2. The proposing party enters a location or recognised landmark. (FR-13)
+3. The system communicates the proposed pickup point to the other party. (FR-04)
+4. The other party confirms the point or proposes an alternative. (FR-04)
+5. The parties agree on the pickup point. (FR-04)
+6. The system displays the mutually confirmed point to both parties. (FR-04)
+
+**Exception Paths:**
+- **E1:** If the entered location is incomplete or cannot be accepted, the system requests a valid location entry. (FR-13)
+- **E2:** If the parties do not agree, the system indicates that the pickup point remains unconfirmed. (FR-04)
+
+**Postcondition:** A mutually confirmed pickup point is recorded and displayed to both parties, or the pickup point remains unconfirmed. (FR-04, FR-13)
+
+---
+
+### UC-05: Share a Passenger's Location
+
+**Requirement Trace:** FR-05, NFR-04.
+
+**Primary Actor:** Passenger
+
+**Supporting Actor:** Associated Driver
+
+**Preconditions:**
+1. The passenger is authenticated and associated with the selected ride. (FR-05)
+2. The passenger has granted the necessary location permission if GPS is used. (FR-05)
+
+**Main Success Scenario:**
+1. The passenger selects *Share Location*. (FR-05)
+2. The system obtains or accepts the passenger's location. (FR-05)
+3. The system makes the location available to the driver associated with the ride. (FR-05, NFR-04)
+4. The associated driver views the shared location. (FR-05)
+
+**Exception Paths:**
+- **E1:** If location permission is denied, the system notifies the passenger. (FR-05)
+- **E2:** If the location cannot be obtained, the system notifies the passenger and offers another supported sharing method, if available. (FR-05)
+- **E3:** If an unrelated or unauthenticated user attempts to access the location, the system denies access. (NFR-04)
+
+**Postcondition:** The shared location is available to authorised users associated with the ride only. (FR-05, NFR-04)
+
+---
+
+### UC-06: Agree on Transportation Costs
+
+**Requirement Trace:** FR-06, FR-20, FR-21.
+
+**Primary Actors:** Driver and Passenger
+
+**Preconditions:**
+1. A ride has been created. (FR-06)
+2. A passenger has expressed interest in joining the ride. (FR-06)
+
+**Main Success Scenario:**
+1. The driver enters a proposed transportation cost. (FR-06)
+2. The system displays the proposed cost to the passenger. (FR-06)
+3. The passenger accepts the proposed cost. (FR-06)
+4. The system records the cost agreement status. (FR-06)
+5. The system makes the agreed status visible to both parties. (FR-06)
+
+**Exception Paths:**
+- **E1:** If the passenger rejects the proposed cost, the system records that the cost has not been agreed. (FR-06)
+- **E2:** If no agreement is reached before departure, the system continues to display the cost as unconfirmed. (FR-06)
+- **E3:** If a distance-based fare is requested but the location information or approved fare rule is unavailable, the system does not generate a calculated fare. (FR-21)
+
+**Postcondition:** The transportation cost is recorded as agreed or remains unconfirmed. (FR-06)
+
+---
+
+### UC-07: View Driver and Vehicle Information
+
+**Requirement Trace:** FR-07, FR-08, FR-09, FR-14, FR-15, NFR-01, NFR-02.
+
+**Primary Actor:** Passenger
+
+**Precondition:** The passenger opens the details of an available ride. (FR-09)
+
+**Main Success Scenario:**
+1. The passenger opens the ride details. (FR-09)
+2. The system retrieves the driver's profile picture. (FR-09, FR-15)
+3. The system retrieves the vehicle registration number. (FR-07)
+4. The system retrieves the vehicle type. (FR-08)
+5. The system retrieves the vehicle colour. (FR-14)
+6. The system displays the available driver and vehicle information before the passenger confirms a seat request. (FR-09, NFR-01)
+
+**Exception Paths:**
+- **E1:** If the registration number is unavailable, the system identifies the missing vehicle information and prevents confirmation until the required information is supplied. (FR-07)
+- **E2:** If the vehicle type or colour is unavailable, the system displays an information-unavailable message. (FR-08, FR-14)
+- **E3:** If the driver's profile picture is unavailable, the system displays a placeholder and indicates that the picture is unavailable. (FR-15)
+
+**Postcondition:** The passenger has access to the available driver and vehicle identification information before confirming a seat request. (FR-09, NFR-01, NFR-02)
+
+---
+
+### UC-08: View Driver Reviews
+
+**Requirement Trace:** FR-16, NFR-02.
+
+**Primary Actor:** Passenger
+
+**Precondition:** The passenger has opened the selected driver's information or ride details. (FR-16)
+
+**Main Success Scenario:**
+1. The passenger selects the driver's reviews option. (FR-16)
+2. The system retrieves the reviews associated with the driver. (FR-16)
+3. The system displays the available reviews. (FR-16, NFR-02)
+
+**Exception Paths:**
+- **E1:** If the driver has no submitted reviews, the system displays a message indicating that no reviews are available. (FR-16)
+- **E2:** If the reviews cannot be retrieved, the system informs the passenger that the reviews are temporarily unavailable. (FR-16)
+
+**Postcondition:** The passenger can view the available reviews or is informed that none are available. (FR-16, NFR-02)
+
+---
+
+### UC-09: Identify Potential Passengers
+
+**Requirement Trace:** FR-12.
+
+**Primary Actor:** Driver
+
+**Precondition:** At least one passenger has responded to the driver's ride offer. (FR-12)
+
+**Main Success Scenario:**
+1. The driver opens the passenger responses for a ride. (FR-12)
+2. The system retrieves the responding passengers' available identification and university-affiliation information. (FR-12)
+3. The system displays the responding passengers and their available information to the driver. (FR-12)
+
+**Exception Paths:**
+- **E1:** If no passenger has responded, the system displays an empty-response message. (FR-12)
+- **E2:** If identifying information is unavailable for a responding passenger, the system indicates that the information is unavailable. (FR-12)
+
+**Postcondition:** The driver can view the available identification information for responding passengers. (FR-12)
+
+---
+
+### UC-10: Coordinate Departure Times
+
+**Requirement Trace:** FR-10, FR-11, FR-23.
+
+**Primary Actors:** Driver and Passenger
+
+**Preconditions:**
+1. A ride has been published. (FR-10)
+2. A passenger has expressed interest in the ride. (FR-10)
+
+**Main Success Scenario:**
+1. The driver or passenger proposes a departure time. (FR-10)
+2. The system communicates the proposed time to the other party. (FR-10)
+3. The other party confirms the time or proposes an alternative. (FR-10)
+4. The parties agree on a departure time. (FR-10)
+5. The system displays the agreed time to the driver and participating passengers. (FR-10)
+
+**Exception Paths:**
+- **E1:** If no agreement is reached, the system indicates that the departure time remains unconfirmed. (FR-10)
+- **E2:** If the entered date or time is invalid or violates the agreed scheduling rules, the system rejects it and requests correction. (FR-23)
+
+**Postcondition:** The agreed departure time is displayed, or the departure time remains unconfirmed. (FR-10, FR-23)
+
+---
+
+### UC-11: Cancel a Passenger's Ride Arrangement
+
+**Requirement Trace:** FR-17, FR-18.
+
+**Primary Actor:** Passenger
+
+**Supporting Actor:** Driver
+
+**Precondition:** The passenger has an accepted ride arrangement that has not yet started. (FR-17)
+
+**Main Success Scenario:**
+1. The passenger selects the cancel-ride option. (FR-17)
+2. The system updates the passenger's ride status to cancelled. (FR-17)
+3. The system notifies the associated driver. (FR-17)
+4. The system retains the driver's active ride offer unless the driver cancels it. (FR-18)
+5. The driver views the updated ride status and can continue with the journey. (FR-18)
+
+**Exception Paths:**
+- **E1:** If the ride has already started, the system rejects the cancellation request and displays the reason. (FR-17)
+- **E2:** If cancellation is not permitted under the applicable rules, the system rejects the request and displays the reason. (FR-17)
+- **E3:** If the driver cancels the ride, the system updates the ride status and notifies affected passengers. (FR-18)
+
+**Postcondition:** The passenger's cancellation is recorded and the driver is notified; the driver's ride remains active unless the driver cancels it. (FR-17, FR-18)
+
+---
+
+### UC-12: Select a Transportation Option
+
+**Requirement Trace:** FR-19.
+
+**Primary Actor:** User (Driver or Passenger)
+
+**Precondition:** The user is authenticated and the transportation-selection function is available. (FR-19)
+
+**Main Success Scenario:**
+1. The user starts creating a ride or searching for a journey. (FR-19)
+2. The system displays the transportation options supported by the application. (FR-19)
+3. The user selects an option. (FR-19)
+4. The system associates the selected option with the ride or search request. (FR-19)
+
+**Exception Paths:**
+- **E1:** If the selected option is unsupported, the system notifies the user. (FR-19)
+- **E2:** If the user does not select an option where one is required, the system requests a selection. (FR-19)
+
+**Postcondition:** The selected transportation option is associated with the ride or search request. (FR-19)
+
+---
+
+### UC-13: Calculate a Distance-Based Fare
+
+**Requirement Trace:** FR-21.
+
+**Primary Actor:** Driver
+
+**Preconditions:**
+1. The driver has initiated a distance-based fare calculation. (FR-21)
+2. The vehicle's current location, passenger's destination and approved fare-calculation rule are available. (FR-21)
+
+**Main Success Scenario:**
+1. The driver requests a distance-based fare calculation. (FR-21)
+2. The system determines the relevant distance between the vehicle's current location and the passenger's destination. (FR-21)
+3. The system applies the approved fare-calculation rule. (FR-21)
+4. The system displays the proposed fare to the driver. (FR-21)
+
+**Exception Paths:**
+- **E1:** If the vehicle's current location is unavailable, the system does not calculate the fare and notifies the driver. (FR-21)
+- **E2:** If the passenger's destination is unavailable, the system does not calculate the fare and notifies the driver. (FR-21)
+- **E3:** If the approved fare-calculation rule is unavailable, the system does not generate a calculated fare. (FR-21)
+
+**Postcondition:** A proposed fare is displayed to the driver, or the system reports why it could not calculate one. (FR-21)
+
+---
+
+### UC-14: Manage Passenger Seats and Requests
+
+**Requirement Trace:** FR-22.
+
+**Primary Actor:** Driver
+
+**Supporting Actor:** Passenger
+
+**Preconditions:**
+1. The driver is authenticated. (FR-22)
+2. The driver has an active ride offer. (FR-22)
+
+**Main Success Scenario:**
+1. The driver specifies the number of available passenger seats. (FR-22)
+2. A passenger submits a request to join the ride. (FR-03, FR-22)
+3. The driver reviews the request. (FR-22)
+4. The driver accepts or rejects the request. (FR-22)
+5. If accepted, the system updates the available-seat count. (FR-22)
+6. The system displays the passenger's request status. (FR-22)
+
+**Exception Paths:**
+- **E1:** If the request exceeds the remaining available seats, the system prevents acceptance. (FR-22)
+- **E2:** If the passenger violates the approved eligibility rules, the system prevents acceptance. (FR-22)
+
+**Postcondition:** The passenger request has an updated status and the available-seat count reflects accepted requests. (FR-22)
+
+---
+
+## (b) Three Concrete Scenarios for the Most Important Use Cases
+
+The three selected use cases are **posting a ride, searching for a ride and responding to a ride offer**. They form the basic sequence through which a driver makes a ride available and a passenger finds and requests it.
+
+The particulars below are illustrative examples.
+
+### Scenario 1: A Driver Posts an Available Ride
+
+**Use Case:** UC-01 – Post an Available Ride
+
+**Requirement Trace:** FR-01, FR-20, FR-22, FR-23.
+
+| Field | Details |
+|---|---|
+| Driver | Chinedu Okafor, a student driver |
+| Destination | University of Port Harcourt, Abuja Campus |
+| Departure Date | 12 January 2027 |
+| Departure Time | 7:30 a.m. |
+| Available Seats | 3 |
+| Pricing Category | Paid |
+
+**Scenario Description:**
+
+Chinedu logs into the ride-sharing application and selects *Post a Ride*. He enters University of Port Harcourt, Abuja Campus, as his destination and selects 12 January 2027 at 7:30 a.m. as his departure date and time. He indicates that three passenger seats are available and selects the paid-ride option.
+
+The system validates the information and publishes the ride. The ride then appears in the available-rides list for passengers to find.
+
+**Expected Result:** The ride is successfully published with its destination, departure date, departure time, available seats and paid-ride category. (FR-01, FR-20, FR-22, FR-23)
+
+---
+
+### Scenario 2: A Passenger Searches for an Available Ride
+
+**Use Case:** UC-02 – Search for Available Rides
+
+**Requirement Trace:** FR-02, FR-11, FR-19.
+
+| Field | Details |
+|---|---|
+| Passenger | Amaka Eze, a student |
+| Destination | University of Port Harcourt, Abuja Campus |
+| Travel Date | 12 January 2027 |
+| Preferred Travel Time | 7:30 a.m. |
+| Transportation Option | Car ride, if supported by the application |
+
+**Scenario Description:**
+
+Amaka logs into the application and opens the ride-search function. She enters University of Port Harcourt, Abuja Campus, as her destination and selects 12 January 2027 as her travel date. She enters 7:30 a.m. as her preferred travel time and selects the supported car transportation option.
+
+The system compares her search details with published ride offers. It finds Chinedu's ride, which matches her destination and travel date, and displays the available ride details.
+
+**Expected Result:** Chinedu's ride appears in Amaka's search results because it matches the specified destination and date. (FR-02, FR-11, FR-19)
+
+---
+
+### Scenario 3: A Passenger Responds to a Ride Offer
+
+**Use Case:** UC-03 – Respond to a Ride Offer
+
+**Requirement Trace:** FR-03, FR-06, FR-09, FR-22.
+
+| Field | Details |
+|---|---|
+| Passenger | Amaka Eze |
+| Driver | Chinedu Okafor |
+| Selected Ride | Chinedu's ride to University of Port Harcourt, Abuja Campus |
+| Departure Date | 12 January 2027 |
+| Departure Time | 7:30 a.m. |
+
+**Scenario Description:**
+
+After finding Chinedu's ride, Amaka opens the ride details. She views the driver's profile picture, vehicle registration number, vehicle type and vehicle colour before confirming her seat request.
+
+Amaka submits a response indicating that she wants to join the ride. The system records her response and makes it available to Chinedu.
+
+Chinedu reviews the request and accepts it because a seat is available and the request satisfies the applicable eligibility rules. He proposes a transportation cost, which the system displays to Amaka. Amaka accepts the proposed cost, and the system records the cost agreement.
+
+**Expected Result:** Amaka's response is recorded, Chinedu can view it, the passenger request is accepted, and the transportation cost is recorded as agreed. (FR-03, FR-06, FR-09, FR-22)
+
+---
+
+## (c) Data Model
+
+The proposed data model identifies the main entities required to support the stated functional requirements. Each attribute is linked to the requirement that justifies it.
+
+**Important:** An attribute is included only where a requirement supports its purpose. Where a technical identifier is needed to distinguish records but is not explicitly specified in the requirements, it is identified separately under *Elements with no requirement*.
+
+### 1. User Entity
+
+Stores information about people who use the application as drivers or passengers.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| UserID | Identifies each user record. | No explicit requirement; see Elements with no requirement. |
+| UserRole | Identifies whether the user is acting as a driver or passenger. | FR-01, FR-02, FR-03 |
+| AuthenticationStatus | Indicates whether the user is authenticated. | FR-01, FR-02, FR-03, FR-19, FR-22 |
+| UniversityAffiliation | Stores the user's available university affiliation information. | FR-12 |
+| ProfilePicture | Stores the driver's profile picture. | FR-09, FR-15 |
+
+### 2. Vehicle Entity
+
+Stores vehicle details associated with a driver and ride.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| VehicleID | Identifies each vehicle record. | No explicit requirement; see Elements with no requirement. |
+| DriverID | Identifies the driver associated with the vehicle. | FR-09 |
+| RegistrationNumber | Stores the vehicle registration number. | FR-07, FR-09, NFR-01 |
+| VehicleType | Stores the type of vehicle. | FR-08, FR-09, NFR-01 |
+| VehicleColour | Stores the registered vehicle colour. | FR-14, FR-09, NFR-01 |
+
+### 3. Ride Entity
+
+Stores information about rides published by drivers.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| RideID | Identifies each ride offer. | No explicit requirement; see Elements with no requirement. |
+| DriverID | Identifies the driver who publishes the ride. | FR-01, FR-09 |
+| Destination | Stores the intended ride destination. | FR-01, FR-02 |
+| DepartureDate | Stores the planned departure date. | FR-01, FR-02, FR-11, FR-23 |
+| DepartureTime | Stores the planned departure time. | FR-01, FR-10, FR-11, FR-23 |
+| AvailableSeats | Stores the number of passenger seats available. | FR-01, FR-22 |
+| PricingCategory | Indicates whether the ride is free or paid. | FR-20 |
+| RideStatus | Indicates whether the ride is available, active or cancelled. | FR-03, FR-17, FR-18 |
+
+### 4. Passenger Response Entity
+
+Stores passenger responses to published ride offers.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| ResponseID | Identifies each passenger response. | No explicit requirement; see Elements with no requirement. |
+| RideID | Identifies the ride being responded to. | FR-03 |
+| PassengerID | Identifies the passenger submitting the response. | FR-03, FR-12 |
+| ResponseStatus | Records the response or request status. | FR-03, FR-22 |
+| CancellationStatus | Records whether the passenger has cancelled an accepted ride arrangement. | FR-17 |
+| ResponseDateTime | Records when the response was submitted. | No explicit requirement; see Elements with no requirement. |
+
+### 5. Pickup Point Entity
+
+Stores proposed and confirmed pickup information.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| PickupPointID | Identifies each pickup-point record. | No explicit requirement; see Elements with no requirement. |
+| RideID | Identifies the ride associated with the pickup point. | FR-04 |
+| ProposedLocation | Stores the location proposed by the driver or passenger. | FR-04, FR-13 |
+| Landmark | Stores a recognised landmark entered as the pickup location. | FR-13 |
+| ConfirmationStatus | Indicates whether the pickup point has been mutually confirmed. | FR-04 |
+
+### 6. Shared Location Entity
+
+Stores location information submitted by passengers for pickup coordination.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| LocationID | Identifies each shared-location record. | No explicit requirement; see Elements with no requirement. |
+| PassengerID | Identifies the passenger sharing the location. | FR-05 |
+| RideID | Identifies the associated ride. | FR-05 |
+| LocationDetails | Stores the passenger's submitted location information. | FR-05 |
+| AuthorisedDriverID | Identifies the driver authorised to view the shared location. | FR-05, NFR-04 |
+
+### 7. Cost Agreement Entity
+
+Stores proposed transportation costs and passenger agreement.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| CostAgreementID | Identifies each cost-agreement record. | No explicit requirement; see Elements with no requirement. |
+| RideID | Identifies the ride associated with the proposed cost. | FR-06 |
+| DriverID | Identifies the driver proposing the cost. | FR-06 |
+| PassengerID | Identifies the passenger responding to the proposed cost. | FR-06 |
+| ProposedCost | Stores the transportation cost proposed by the driver. | FR-06 |
+| AgreementStatus | Indicates whether the passenger accepted or rejected the proposed cost, or whether it remains unconfirmed. | FR-06 |
+
+### 8. Driver Review Entity
+
+Stores reviews associated with drivers.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| ReviewID | Identifies each review record. | No explicit requirement; see Elements with no requirement. |
+| DriverID | Identifies the driver being reviewed. | FR-16 |
+| ReviewContent | Stores the submitted review. | FR-16 |
+| ReviewAvailability | Indicates whether reviews are available for display. | FR-16, NFR-02 |
+
+### 9. Transportation Option Entity
+
+Stores the transportation options supported by the application.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| TransportOptionID | Identifies each transportation option. | No explicit requirement; see Elements with no requirement. |
+| TransportOptionName | Stores the name of the selected transportation option. | FR-19 |
+
+### 10. Fare Calculation Entity
+
+Stores information used to calculate a distance-based proposed fare.
+
+| Attribute | Description | Requirement Justification |
+|---|---|---|
+| FareCalculationID | Identifies each fare-calculation record. | No explicit requirement; see Elements with no requirement. |
+| RideID | Identifies the ride associated with the calculation. | FR-21 |
+| VehicleCurrentLocation | Stores the vehicle's current location used in the calculation. | FR-21 |
+| PassengerDestination | Stores the passenger's specified destination. | FR-21 |
+| RelevantDistance | Stores the distance determined by the system. | FR-21 |
+| CalculatedFare | Stores the calculated proposed fare. | FR-21 |
+| FareCalculationRule | Identifies the approved rule applied to calculate the fare. | FR-21 |
+
+### Relationships Between Entities
+
+The following Entity Relationship Diagram (ERD) illustrates the proposed relationships between the entities.
+
+```mermaid
+erDiagram
+    USER ||--o{ RIDE : publishes
+    USER ||--o| VEHICLE : associated_with
+    RIDE ||--o{ PASSENGER_RESPONSE : receives
+    USER ||--o{ PASSENGER_RESPONSE : submits
+    RIDE ||--o{ PICKUP_POINT : has
+    RIDE ||--o{ SHARED_LOCATION : involves
+    USER ||--o{ SHARED_LOCATION : shares
+    RIDE ||--o{ COST_AGREEMENT : has
+    USER ||--o{ COST_AGREEMENT : participates_in
+    USER ||--o{ DRIVER_REVIEW : receives
+    RIDE }o--o| TRANSPORT_OPTION : uses
+    RIDE ||--o{ FARE_CALCULATION : has
+```
+
+**Relationship Explanations:**
+
+1. One driver can publish many rides. (FR-01)
+2. A user acting as a driver can be associated with a vehicle record. (FR-09)
+3. One ride can receive many passenger responses. (FR-03)
+4. One passenger can submit responses to different rides. (FR-03)
+5. One ride can have proposed pickup-point records before a point is confirmed. (FR-04)
+6. A passenger can share location information for an associated ride. (FR-05)
+7. A ride can have cost-agreement records involving its driver and interested passengers. (FR-06)
+8. A driver can have multiple submitted reviews. (FR-16)
+9. A ride or search request can be associated with a transportation option. (FR-19)
+10. A ride can have a distance-based fare calculation. (FR-21)
+
+**Data-Model Qualification:** The relationship cardinalities and separate record structures above are proposed modelling choices. The requirements establish the information and functions, but do not specify database cardinalities, table structures or whether a driver can have multiple vehicles. These details should be validated during detailed system design.
+
+---
+
+## (d) Three User Stories with Given-When-Then Acceptance Criteria
+
+### User Story 1: Posting an Available Ride
+
+**Requirement Trace:** FR-01, FR-20, FR-22, FR-23.
+
+**User Story:**
+
+As a student driver, I want to publish a ride with my destination, departure date, departure time, available seats and pricing category so that interested passengers can find and respond to my ride.
+
+**Acceptance Criteria:**
+
+**1. Successful ride publication**
+
+- **Given** that the driver is authenticated,
+- **When** the driver enters a valid destination, departure date, departure time and available-seat count and submits the ride,
+- **Then** the system shall publish the ride and display its details in the available-rides list. (FR-01)
+
+**2. Pricing category selection**
+
+- **Given** that the driver is creating a ride,
+- **When** the driver selects either the free or paid pricing category,
+- **Then** the system shall record and display the selected category in the ride details. (FR-20)
+
+**3. Missing mandatory information**
+
+- **Given** that the driver has not entered all mandatory ride information,
+- **When** the driver attempts to publish the ride,
+- **Then** the system shall reject the submission and identify the fields requiring correction. (FR-01)
+
+---
+
+### User Story 2: Searching for Available Rides
+
+**Requirement Trace:** FR-02, FR-11, FR-19.
+
+**User Story:**
+
+As a student passenger, I want to search for rides using my destination, travel date, preferred travel time and supported transportation option so that I can identify rides that match my travel requirements.
+
+**Acceptance Criteria:**
+
+**1. Searching for rides**
+
+- **Given** that the passenger is authenticated,
+- **When** the passenger enters a destination and travel date and submits a search,
+- **Then** the system shall display published rides matching the specified criteria. (FR-02)
+
+**2. Using preferred travel time**
+
+- **Given** that the passenger enters or selects a travel time,
+- **When** the passenger submits the search,
+- **Then** the system shall use the specified travel time when identifying matching rides. (FR-11)
+
+**3. No matching rides**
+
+- **Given** that no published rides match the passenger's search criteria,
+- **When** the search is completed,
+- **Then** the system shall display a message indicating that no matching rides are available. (FR-02)
+
+**4. Unsupported transportation option**
+
+- **Given** that the passenger selects a transportation option,
+- **When** the selected option is not supported by the application,
+- **Then** the system shall notify the passenger and request another selection. (FR-19)
+
+---
+
+### User Story 3: Responding to a Ride Offer
+
+**Requirement Trace:** FR-03, FR-06, FR-09, FR-22.
+
+**User Story:**
+
+As a student passenger, I want to view the available ride and driver information, submit a request to join the ride and agree on the transportation cost so that I can arrange my journey with the driver.
+
+**Acceptance Criteria:**
+
+**1. Responding to a ride offer**
+
+- **Given** that the passenger is authenticated and has selected an available ride,
+- **When** the passenger submits a response to the ride offer,
+- **Then** the system shall record the response and make it available to the driver. (FR-03)
+
+**2. Viewing driver and vehicle information**
+
+- **Given** that the passenger opens the ride details,
+- **When** the ride information is retrieved,
+- **Then** the system shall display the available driver profile picture, vehicle registration number, vehicle type and vehicle colour before seat confirmation. (FR-09)
+
+**3. Accepting a passenger request**
+
+- **Given** that the driver has received a passenger request and has an available seat,
+- **When** the driver accepts the request,
+- **Then** the system shall update the passenger's request status and the available-seat count. (FR-22)
+
+**4. Agreeing on transportation costs**
+
+- **Given** that the driver has proposed a transportation cost,
+- **When** the passenger accepts or rejects the proposed cost,
+- **Then** the system shall record the cost agreement status and make it visible to both parties. (FR-06)
+
+---
+
+## Elements with No Requirement
+
+The following elements were introduced to make the use cases and data model workable, but they are **not explicitly justified by the current requirement set**. They should either be supported by additional requirements or removed.
+
+| No. | Element Introduced | Where It Appears | Why No Requirement Currently Supports It |
+|---|---|---|---|
+| 1 | UserID | User entity | The requirements do not explicitly specify a unique user identifier. |
+| 2 | VehicleID | Vehicle entity | The requirements request vehicle information but do not specify a unique vehicle record identifier. |
+| 3 | RideID | Ride entity and related entities | The requirements imply that rides must be distinguishable, but do not explicitly require a unique ride identifier. |
+| 4 | ResponseID | Passenger response entity | No requirement specifies a unique identifier for each response. |
+| 5 | ResponseDateTime | Passenger response entity | No requirement specifies that the time a passenger submits a response must be stored. |
+| 6 | PickupPointID | Pickup point entity | No requirement specifies a unique pickup-point identifier. |
+| 7 | LocationID | Shared location entity | No requirement specifies a unique shared-location identifier. |
+| 8 | CostAgreementID | Cost agreement entity | No requirement specifies a unique cost-agreement identifier. |
+| 9 | ReviewID | Driver review entity | No requirement specifies a unique review identifier. |
+| 10 | TransportOptionID | Transportation option entity | No requirement specifies a unique transportation-option identifier. |
+| 11 | FareCalculationID | Fare calculation entity | No requirement specifies a unique fare-calculation identifier. |
+| 12 | RideStatus | Ride entity | The requirements refer to available and active rides and cancellation, but do not define a complete ride-status model or its permitted values. |
+| 13 | UserRole | User entity | The system has driver and passenger actors, but the requirements do not explicitly specify a stored role attribute or role-management function. |
+| 14 | ConfirmationStatus | Pickup point entity | FR-04 requires confirmation of a pickup point, but does not explicitly state that the status must be stored as a database attribute. |
+| 15 | ReviewAvailability | Driver review entity | FR-16 requires the system to show a message when no reviews exist, but does not specify a separate availability attribute. |
+| 16 | SearchRequest entity and its stored records | Search function | FR-02 and FR-11 require searching, but do not specify that searches must be saved as records. |
+| 17 | Notifications as a separate entity | Response, cancellation and other use cases | FR-03, FR-17 and FR-18 require notifications or communication of information, but do not specify a notification-history database. |
+| 18 | A separate driver-vehicle association | User and Vehicle entities | FR-09 refers to a vehicle associated with a driver, but does not define whether drivers can register multiple vehicles or how that association is maintained. |
+
+---
+
+## Additional Points Requiring Stakeholder Clarification
+
+These are not necessarily unsupported additions; they are areas where the existing requirements need more detail.
+
+| Issue | Relevant Requirement | Clarification Needed |
+|---|---|---|
+| Passenger identification | FR-12 | Which identity and university-affiliation fields should the driver see? |
+| Location sharing | FR-05, NFR-04 | Should passengers share GPS locations, manually entered locations, or both? |
+| Fare calculation | FR-21 | What distance source, fare rate and calculation formula should the system use? |
+| Transport options | FR-19 | Are bus, Bolt, bike and keke all within the application scope? |
+| Passenger eligibility | FR-12, FR-22 | Who qualifies to join a ride, and how will eligibility be checked? |
+| Ride status | FR-17, FR-18 | What exact statuses should a ride and a passenger request have? |
+| Driver and vehicle information | FR-07 to FR-09 | Must all identification fields be present before a ride can be published, or only before a passenger confirms a seat? |
+| Cost sharing | FR-06 | Does the system need to calculate equal cost-sharing between passengers, as originally mentioned in SH-01 CR-11, or only record a driver's proposed cost? |
+
+### Important Requirement Gap
+
+SH-01 CR-11 specifically mentioned dividing shared transport costs equally by the number of passengers. The current FR-06 only covers a driver proposing a cost and a passenger accepting or rejecting it.
+
+Therefore, the data model and user stories above do not claim that automatic equal cost-sharing has been implemented. That functionality would need an additional or revised requirement.
+
+---
+
+## Overall Summary
+
+The use cases cover the major functions in the supplied requirement set, the three scenarios demonstrate the main ride-sharing workflow, the data model identifies the information needed to support those functions, and the user stories provide testable acceptance criteria.
+
+The elements listed separately should be reviewed before the requirements and data model are treated as final.
 
 ---
 
