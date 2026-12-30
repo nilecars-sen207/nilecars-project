@@ -1,7 +1,6 @@
 # Analysis Pack - NileCars (v1.0)
 
 * **Course / Project:** SEN 207 Group Project (2026/27) - NileCars
-* **Source Evidence:** 03_Elicitation_Evidence_Pack
 
 ---
 
