@@ -99,7 +99,7 @@
 | Conflict ID | Sources | Position A | Position B | Conflict Type | Resolution Owner | Status |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | `CF-01` | `SH-01 CR-11` vs `SH-02 CR-10` | Total cost divided equally among passengers | Fare calculated by distance from vehicle location | Conflict of values / business policy | Project owner + `SH-01`, `SH-02` | Unresolved |
-| `CF-02` | `SH-02 CR-10` vs `SH-01 CR-11` | Free rides for friends, optional charging | Shared expenses divided among passengers | Potential conflict of values | Project owner + `SH-01`, `SH-02` | Unresolved |
+| `CF-02` | `SH-02 CR-10` vs `SH-01 CR-11` | Free rides for friends, optional charging | Shared expenses divided among passengers | Potential conflict of values | Project owner + `SH-01`, `SH-02` | Resolved |
 | `CF-03` | `SH-01 CR-09` vs `SH-02 CR-09/12` | Same department and residential area | Known contacts / friends of close friends only | Potential conflict of values | Project owner + `SH-01`, `SH-02` | Unresolved |
 | `CF-04` | `SH-01 CR-03/08` vs `SH-02 CR-01/08` | Flexible, passenger-dependent departures | Lecture-schedule or driver-preference departures | Possible operational priority conflict | Product owner + `SH-01`, `SH-02` | Needs validation |
 | `CF-05` | `SH-01 CR-01` vs `SH-02 CR-04/10` | Buses, Bolt, bikes, keke | Private-car seat sharing only | Potential conflict of scope / priorities | Project owner | Resolved |
