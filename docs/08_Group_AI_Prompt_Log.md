@@ -7710,6 +7710,7 @@ The following matters remain unresolved. They should be investigated before the 
 
 **16.1 Requirement clarification register**
 | No. |	Issue |	Related requirement |	Question to resolve |	Authority/stakeholder |	Status |
+|-------------|---------------------|---------------------|-----------------------|--------|
 | GAP-01 |	Passenger identification |	FR-12 |	Which identity and university-affiliation fields should drivers see? |	Project sponsor/product owner and SH-02 |	Pending |
 | GAP-02 |	Location sharing |	FR-05, NFR-04 |	Should passengers share GPS locations, manually entered locations, or both? |	Project sponsor/product owner, SH-01 and SH-02 |	Pending |
 | GAP-03 |	Fare calculation |	FR-21 |	What distance source, fare rate and calculation formula should be used? |	Project sponsor/product owner and SH-02 |	Pending |
@@ -7798,6 +7799,7 @@ Before treating this document as the approved requirements baseline, the team sh
 
 **17.1 Requirement quality checks**
 The team should verify that:
+
 1. Every requirement has a unique and stable identifier.
 2. Every requirement has a source stakeholder or document.
 3. Every requirement has a rationale.
@@ -7808,20 +7810,24 @@ The team should verify that:
 8. No unsupported system capability is presented as an established requirement.
 9. Parent and child requirements are traceable without double-counting features.
 10. Every assumption and unresolved issue is recorded.
-17.2 Approval
-Approval role	Name	Signature	Date	Status
-Project sponsor/product owner	GAP – not yet elicited	GAP	GAP	Pending
-Specification Editor	GAP – not yet elicited	GAP	GAP	Pending
-Stakeholder representative – SH-01	GAP – not yet elicited	GAP	GAP	Pending
-Stakeholder representative – SH-02	GAP – not yet elicited	GAP	GAP	Pending
-18. Draft status and GAP count
+
+**17.2 Approval**
+| Approval role |	Name |	Signature |	Date |	Status |
+|---------------|------|------------|------|---------|
+| Project sponsor/product owner |	GAP – not yet elicited |	GAP |	GAP |	Pending |
+| Specification Editor |	GAP – not yet elicited |	GAP |	GAP |	Pending |
+| Stakeholder representative – SH-01 |	GAP – not yet elicited |	GAP |	GAP |	Pending |
+| Stakeholder representative – SH-02 |	GAP – not yet elicited |	GAP |	GAP |	Pending |
+
+**18. Draft status and GAP count**
 Draft v0.1 – Not approved
 This document is a working SRS based on the project material currently available. It should not yet be treated as a final or approved requirements baseline.
 
 The explicit unresolved-question register contains 20 GAP items, numbered GAP-01 to GAP-20. Other sections also contain GAP markers for missing platform, interface, operating-environment, approval and quality information.
 
 The number of gaps is intentional: the project has not yet obtained all the evidence needed to make those decisions.
-Main matters to resolve before SRS approval
+
+**Main matters to resolve before SRS approval**
 1. Confirm the system's scope: private-car ride-sharing only or multiple transportation modes.
 2. Agree on the pricing policy, including whether equal cost-sharing is required.
 3. Establish passenger eligibility and identity-verification rules.
@@ -7829,7 +7835,8 @@ Main matters to resolve before SRS approval
 5. Confirm the mandatory driver and vehicle information.
 6. Establish measurable quality targets.
 7. Identify the project sponsor and formal approval authority.
-End of SRS Draft v0.1.
+
+**End of SRS Draft v0.1.**
 
 ---
 
