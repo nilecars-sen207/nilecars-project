@@ -435,7 +435,7 @@
   * **E2:** If the passenger violates the approved eligibility rules, the system prevents acceptance (`FR-22`).
 * **Postcondition:** The passenger request has an updated status and the available-seat count reflects accepted requests (`FR-22`).
 
-## 8. Concrete Scenarios — Stage 10
+## 8. Concrete Scenarios
 
 > **Illustrative Note:** The particulars below are realistic illustrative examples for modelling and walkthroughs; they do not represent real-world claims about actual users or trips.
 
@@ -484,7 +484,7 @@
 
 ---
 
-## 9. Conceptual Data Model & Relationships — Stage 10
+## 9. Conceptual Data Model & Relationships 
 
 > **Data-Model Qualification:** The entity structures, attributes, and relationship cardinalities below are proposed modelling choices derived from `FR-01`–`FR-23` and `NFR-01`–`NFR-04`. Technical record identifiers (`*ID`) and unverified structural choices (such as whether a driver may register multiple vehicles) are explicitly flagged in **Section 11.1 (`Elements with No Requirement`)** rather than treated as approved requirements.
 
