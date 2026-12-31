@@ -20,8 +20,8 @@
 #### Stakeholder Register
 | Stakeholder Role | Category | Wants / Needs | Fears / Risks | Unique Requirement Supplied | Reachable (YES/NO) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Undergraduate Commuter Rider | User | Affordable, predictable seat to campus | Being stranded or riding with unverified drivers | View verified driver status and remaining seats | YES |
-| Private Car Driver | User | Offset high commute/fuel expenses by sharing rides | Liability and Accidents |   | YES |
+| Undergraduate Commuter Rider (SH-01) | User | Affordable, predictable seat to campus | Being stranded or riding with unverified drivers | View verified driver status and remaining seats | YES |
+| Private Car Driver (SH-02) | User | Offset high commute/fuel expenses by sharing rides | Liability and Accidents |   | YES |
 
 #### Influence-Interest Grid & Engagement Strategy
 | Quadrant | Stakeholders | Engagement Strategy |
