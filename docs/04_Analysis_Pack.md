@@ -193,7 +193,7 @@
 
 ---
 
-## 7. Use Cases (`UC-01` – `UC-14`) — Stage 10
+## 7. Use Cases (`UC-01` – `UC-14`) 
 
 * **Traceability Rule:** Every use case, precondition, flow step, exception, and postcondition links back to `FR-01`–`FR-23` or `NFR-01`–`NFR-04`.
 
