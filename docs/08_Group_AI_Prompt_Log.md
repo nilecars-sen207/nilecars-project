@@ -6246,6 +6246,7 @@ Stores information used to calculate a distance-based proposed fare.
 
 mermaid
 erDiagram
+```
     USER ||--o{ RIDE : publishes
     USER ||--o| VEHICLE : associated_with
     RIDE ||--o{ PASSENGER_RESPONSE : receives
@@ -6258,7 +6259,7 @@ erDiagram
     USER ||--o{ DRIVER_REVIEW : receives
     RIDE }o--o| TRANSPORT_OPTION : uses
     RIDE ||--o{ FARE_CALCULATION : has
-
+```
 ---
 
 ## 10. User Stories with Given–When–Then Acceptance Criteria — Stage 10
@@ -7285,7 +7286,7 @@ The following conceptual relationships are proposed:
 **Invalid or unsupported diagram**
 
 erDiagram
-    
+```
     USER ||--o{ RIDE : publishes
     USER ||--o| VEHICLE : associated_with
     RIDE ||--o{ PASSENGER_RESPONSE : receives
@@ -7298,7 +7299,7 @@ erDiagram
     USER ||--o{ DRIVER_REVIEW : receives
     RIDE }o--o| TRANSPORT_OPTION : uses
     RIDE ||--o{ FARE_CALCULATION : has
-
+```
 **Data-model qualification:** The relationship cardinalities and table divisions are conceptual modelling proposals. The requirements do not establish the final database schema or whether a driver may register multiple vehicles. These matters require validation during detailed design.
 
 **11. Use case model**
