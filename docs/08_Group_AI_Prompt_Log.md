@@ -6527,6 +6527,7 @@ The following details have not been established:
 **2.5 Design and implementation constraints**
 The project material identifies these constraints:
 | ID |	Constraint |	Source |
+|----|-------------|---------|
 | CON-01 |	The project follows a remote-first student group workflow for SEN 207 (2026/2027). |	Project material |
 | CON-02 |	The SRS must follow the structure and traceability expectations of ISO/IEC/IEEE 29148. |	Project material |
 | CON-03 |	Unconfirmed information must not be presented as an approved requirement. |	Project material |
@@ -6836,6 +6837,7 @@ Each requirement below has a unique identifier, source, rationale and priority. 
 
 **8.2 Should Have**
 | ID |	Requirement |	Source |	Rationale |	Priority |
+|----|--------------|--------|------------|----------|
 | FR-10 |	Coordinate departure times |	SH-01 CR-03 |	Allows drivers and passengers to coordinate departure arrangements. |	Should |
 | FR-11 |	Support lecture-related travel schedules |	SH-02 CR-01 |	Supports users whose commuting times are influenced by lecture schedules. |	Should |
 | FR-12 |	Identify potential passengers |	SH-01 CR-09; SH-02 CR-09 |	Helps drivers view information about passengers responding to ride offers. |	Should |
@@ -7266,7 +7268,9 @@ The entities below are a conceptual model derived from the current requirements.
 | FareCalculationRule |	Identifies the approved rule applied to calculate the fare. |	FR-21 |
 
 **10.4 Entity relationships**
+
 The following conceptual relationships are proposed:
+
 1. One driver can publish many rides. (FR-01)
 2. A user acting as a driver can be associated with a vehicle record. (FR-09)
 3. One ride can receive many passenger responses. (FR-03)
@@ -7281,6 +7285,7 @@ The following conceptual relationships are proposed:
 **Invalid or unsupported diagram**
 
 erDiagram
+    
     USER ||--o{ RIDE : publishes
     USER ||--o| VEHICLE : associated_with
     RIDE ||--o{ PASSENGER_RESPONSE : receives
@@ -7293,14 +7298,6 @@ erDiagram
     USER ||--o{ DRIVER_REVIEW : receives
     RIDE }o--o| TRANSPORT_OPTION : uses
     RIDE ||--o{ FARE_CALCULATION : has
-
-
-
-
-
-
-
-
 
 **Data-model qualification:** The relationship cardinalities and table divisions are conceptual modelling proposals. The requirements do not establish the final database schema or whether a driver may register multiple vehicles. These matters require validation during detailed design.
 
@@ -7710,7 +7707,7 @@ The following matters remain unresolved. They should be investigated before the 
 
 **16.1 Requirement clarification register**
 | No. |	Issue |	Related requirement |	Question to resolve |	Authority/stakeholder |	Status |
-|-------------|---------------------|---------------------|-----------------------|--------|
+|-----|-------|---------------------|---------------------|-----------------------|--------|
 | GAP-01 |	Passenger identification |	FR-12 |	Which identity and university-affiliation fields should drivers see? |	Project sponsor/product owner and SH-02 |	Pending |
 | GAP-02 |	Location sharing |	FR-05, NFR-04 |	Should passengers share GPS locations, manually entered locations, or both? |	Project sponsor/product owner, SH-01 and SH-02 |	Pending |
 | GAP-03 |	Fare calculation |	FR-21 |	What distance source, fare rate and calculation formula should be used? |	Project sponsor/product owner and SH-02 |	Pending |
