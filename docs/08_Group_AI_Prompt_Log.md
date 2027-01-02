@@ -6244,9 +6244,9 @@ Stores information used to calculate a distance-based proposed fare.
 
 > *Scope Note:* The cardinalities and table splits above are conceptual design proposals. The requirements establish the data and behaviour needed, not the final database schema or whether a driver may register multiple vehicles. These points must be validated during detailed system design.
 
-mermaid
+```mermaid
 erDiagram
-```
+
     USER ||--o{ RIDE : publishes
     USER ||--o| VEHICLE : associated_with
     RIDE ||--o{ PASSENGER_RESPONSE : receives
@@ -7285,8 +7285,9 @@ The following conceptual relationships are proposed:
 
 **Invalid or unsupported diagram**
 
+```mermaid
 erDiagram
-```
+
     USER ||--o{ RIDE : publishes
     USER ||--o| VEHICLE : associated_with
     RIDE ||--o{ PASSENGER_RESPONSE : receives
